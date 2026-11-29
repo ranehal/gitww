@@ -415,15 +415,15 @@
   },
   {
     "name": "rallencs2",
-    "points": 23660,
-    "last_activity": 1795983209000,
-    "gain_24h": 0,
-    "gain_total": 42800,
+    "points": 23970,
+    "last_activity": 1795985961000,
+    "gain_24h": 310,
+    "gain_total": 43110,
     "start_points": 38250,
-    "events_count": 37,
+    "events_count": 39,
     "active_today": true,
     "breakdown": {
-      "Watch": 37,
+      "Watch": 39,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -541,15 +541,15 @@
   },
   {
     "name": "activelyboss",
-    "points": 15790,
-    "last_activity": 1795983188000,
-    "gain_24h": 460,
-    "gain_total": 43890,
+    "points": 15800,
+    "last_activity": 1795986101000,
+    "gain_24h": 470,
+    "gain_total": 44350,
     "start_points": 13520,
-    "events_count": 75,
+    "events_count": 77,
     "active_today": true,
     "breakdown": {
-      "Watch": 73,
+      "Watch": 75,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -846,6 +846,24 @@
     }
   },
   {
+    "name": "the_office_nerd",
+    "points": 8300,
+    "last_activity": 1795986234000,
+    "gain_24h": 410,
+    "gain_total": 41950,
+    "start_points": 16960,
+    "events_count": 70,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 69,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "respawn_verified",
     "points": 8220,
     "last_activity": 1793604016000,
@@ -913,24 +931,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "the_office_nerd",
-    "points": 7890,
-    "last_activity": 1795983238000,
-    "gain_24h": 0,
-    "gain_total": 41540,
-    "start_points": 16960,
-    "events_count": 69,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 68,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

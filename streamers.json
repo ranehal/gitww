@@ -363,7 +363,7 @@
     "name": "original_stump",
     "points": 110280,
     "last_activity": 1795983174000,
-    "gain_24h": 710,
+    "gain_24h": 0,
     "gain_total": 110830,
     "start_points": 51750,
     "events_count": 252,
@@ -1350,6 +1350,24 @@
     }
   },
   {
+    "name": "vulture5x",
+    "points": 41060,
+    "last_activity": 1795987217000,
+    "gain_24h": 1440,
+    "gain_total": 40740,
+    "start_points": 320,
+    "events_count": 34,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 34,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "jemplfg",
     "points": 41000,
     "last_activity": 1795983067000,
@@ -1363,24 +1381,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "vulture5x",
-    "points": 40600,
-    "last_activity": 1795983563000,
-    "gain_24h": 980,
-    "gain_total": 41170,
-    "start_points": 320,
-    "events_count": 40,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 38,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -1443,7 +1443,7 @@
     "name": "ichigrim",
     "points": 37680,
     "last_activity": 1795983182000,
-    "gain_24h": 1630,
+    "gain_24h": 0,
     "gain_total": 45400,
     "start_points": 10340,
     "events_count": 84,
@@ -1533,7 +1533,7 @@
     "name": "sloptv__",
     "points": 35240,
     "last_activity": 1795983171000,
-    "gain_24h": 460,
+    "gain_24h": 0,
     "gain_total": 57950,
     "start_points": 980,
     "events_count": 56,
@@ -1659,7 +1659,7 @@
     "name": "andres_3197",
     "points": 31498,
     "last_activity": 1795983329000,
-    "gain_24h": 460,
+    "gain_24h": 0,
     "gain_total": 63542,
     "start_points": 13026,
     "events_count": 108,
@@ -1695,7 +1695,7 @@
     "name": "sc4p3_fps",
     "points": 31130,
     "last_activity": 1795983136000,
-    "gain_24h": 1580,
+    "gain_24h": 0,
     "gain_total": 34350,
     "start_points": 10,
     "events_count": 55,
@@ -2091,7 +2091,7 @@
     "name": "jsaxter",
     "points": 20360,
     "last_activity": 1795983185000,
-    "gain_24h": 760,
+    "gain_24h": 0,
     "gain_total": 20280,
     "start_points": 80,
     "events_count": 76,
@@ -2938,12 +2938,12 @@
     "points": 6580,
     "last_activity": 1790667359000,
     "gain_24h": 0,
-    "gain_total": 5140,
-    "start_points": 2300,
-    "events_count": 5,
+    "gain_total": 5980,
+    "start_points": 1440,
+    "events_count": 4,
     "active_today": false,
     "breakdown": {
-      "Watch": 5,
+      "Watch": 4,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3402,42 +3402,6 @@
     }
   },
   {
-    "name": "timegamer1211",
-    "points": 300,
-    "last_activity": 1795983398000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 300,
-    "events_count": 7,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 7,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bedderslive",
-    "points": 300,
-    "last_activity": 1793604658000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 300,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "mktfuranku",
     "points": 300,
     "last_activity": 1793604415000,
@@ -3484,6 +3448,42 @@
     "active_today": false,
     "breakdown": {
       "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "timegamer1211",
+    "points": 300,
+    "last_activity": 1795983398000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 300,
+    "events_count": 7,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 7,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "bedderslive",
+    "points": 300,
+    "last_activity": 1793604658000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 300,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

@@ -145,15 +145,15 @@
   },
   {
     "name": "vulture5x",
-    "points": 40600,
-    "last_activity": 1796024678000,
-    "gain_24h": 0,
-    "gain_total": 41170,
+    "points": 41060,
+    "last_activity": 1796027583000,
+    "gain_24h": 460,
+    "gain_total": 41630,
     "start_points": 320,
-    "events_count": 41,
+    "events_count": 42,
     "active_today": true,
     "breakdown": {
-      "Watch": 39,
+      "Watch": 40,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -397,16 +397,16 @@
   },
   {
     "name": "sarconius",
-    "points": 29310,
-    "last_activity": 1796027301000,
-    "gain_24h": 2060,
-    "gain_total": 28810,
+    "points": 29460,
+    "last_activity": 1796028875000,
+    "gain_24h": 2210,
+    "gain_total": 28960,
     "start_points": 500,
-    "events_count": 84,
+    "events_count": 90,
     "active_today": true,
     "breakdown": {
-      "Watch": 73,
-      "Claim": 9,
+      "Watch": 77,
+      "Claim": 11,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -900,6 +900,24 @@
     }
   },
   {
+    "name": "krumzzz",
+    "points": 19060,
+    "last_activity": 1796028802000,
+    "gain_24h": 780,
+    "gain_total": 18980,
+    "start_points": 80,
+    "events_count": 55,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 47,
+      "Claim": 7,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "goosebian",
     "points": 19050,
     "last_activity": 1796024738000,
@@ -931,24 +949,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "krumzzz",
-    "points": 18970,
-    "last_activity": 1796027155000,
-    "gain_24h": 690,
-    "gain_total": 18890,
-    "start_points": 80,
-    "events_count": 51,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 44,
-      "Claim": 6,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

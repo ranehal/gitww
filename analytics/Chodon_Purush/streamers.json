@@ -307,15 +307,15 @@
   },
   {
     "name": "emniag",
-    "points": 27870,
-    "last_activity": 1796027042000,
-    "gain_24h": 690,
-    "gain_total": 27860,
+    "points": 27880,
+    "last_activity": 1796027351000,
+    "gain_24h": 700,
+    "gain_total": 27870,
     "start_points": 10,
-    "events_count": 143,
+    "events_count": 144,
     "active_today": true,
     "breakdown": {
-      "Watch": 113,
+      "Watch": 114,
       "Claim": 30,
       "Streak": 0,
       "Raid": 0,
@@ -685,16 +685,16 @@
   },
   {
     "name": "vulture5x",
-    "points": 11680,
-    "last_activity": 1796024154000,
-    "gain_24h": 570,
-    "gain_total": 11670,
+    "points": 12190,
+    "last_activity": 1796027514000,
+    "gain_24h": 1080,
+    "gain_total": 12180,
     "start_points": 10,
-    "events_count": 63,
+    "events_count": 65,
     "active_today": true,
     "breakdown": {
-      "Watch": 57,
-      "Claim": 6,
+      "Watch": 58,
+      "Claim": 7,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1062,6 +1062,24 @@
     }
   },
   {
+    "name": "demon1",
+    "points": 6560,
+    "last_activity": 1796027272000,
+    "gain_24h": 160,
+    "gain_total": 8040,
+    "start_points": 5900,
+    "events_count": 78,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 74,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "kopykev",
     "points": 6530,
     "last_activity": 1796024214000,
@@ -1075,24 +1093,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "demon1",
-    "points": 6500,
-    "last_activity": 1796026972000,
-    "gain_24h": 100,
-    "gain_total": 7980,
-    "start_points": 5900,
-    "events_count": 76,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 73,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

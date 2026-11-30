@@ -415,15 +415,15 @@
   },
   {
     "name": "emniag",
-    "points": 25250,
-    "last_activity": 1796028854000,
-    "gain_24h": 840,
-    "gain_total": 25240,
+    "points": 25260,
+    "last_activity": 1796029153000,
+    "gain_24h": 850,
+    "gain_total": 25250,
     "start_points": 10,
-    "events_count": 129,
+    "events_count": 130,
     "active_today": true,
     "breakdown": {
-      "Watch": 102,
+      "Watch": 103,
       "Claim": 27,
       "Streak": 0,
       "Raid": 0,
@@ -684,6 +684,24 @@
     }
   },
   {
+    "name": "vulture5x",
+    "points": 11040,
+    "last_activity": 1796029269000,
+    "gain_24h": 970,
+    "gain_total": 11030,
+    "start_points": 10,
+    "events_count": 73,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 63,
+      "Claim": 10,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "abyzou",
     "points": 11020,
     "last_activity": 1796024207000,
@@ -697,24 +715,6 @@
       "Claim": 6,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "vulture5x",
-    "points": 10980,
-    "last_activity": 1796028968000,
-    "gain_24h": 910,
-    "gain_total": 10970,
-    "start_points": 10,
-    "events_count": 71,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 62,
-      "Claim": 9,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

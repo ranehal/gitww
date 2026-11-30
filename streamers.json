@@ -793,16 +793,16 @@
   },
   {
     "name": "sarconius",
-    "points": 66180,
-    "last_activity": 1796028967000,
-    "gain_24h": 2460,
-    "gain_total": 114770,
+    "points": 66240,
+    "last_activity": 1796029270000,
+    "gain_24h": 2520,
+    "gain_total": 114830,
     "start_points": 1390,
-    "events_count": 121,
+    "events_count": 123,
     "active_today": true,
     "breakdown": {
-      "Watch": 98,
-      "Claim": 21,
+      "Watch": 99,
+      "Claim": 22,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -2736,24 +2736,6 @@
     }
   },
   {
-    "name": "dirkdontlose",
-    "points": 9000,
-    "last_activity": 1793604054000,
-    "gain_24h": 0,
-    "gain_total": 8990,
-    "start_points": 10,
-    "events_count": 30,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 30,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "b7nnzy",
     "points": 9000,
     "last_activity": 1793604054000,
@@ -2764,6 +2746,24 @@
     "active_today": false,
     "breakdown": {
       "Watch": 31,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "dirkdontlose",
+    "points": 9000,
+    "last_activity": 1793604054000,
+    "gain_24h": 0,
+    "gain_total": 8990,
+    "start_points": 10,
+    "events_count": 30,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 30,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

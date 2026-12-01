@@ -793,16 +793,16 @@
   },
   {
     "name": "burrqt",
-    "points": 67000,
-    "last_activity": 1796165000000,
-    "gain_24h": 780,
-    "gain_total": 68920,
+    "points": 67060,
+    "last_activity": 1796165300000,
+    "gain_24h": 840,
+    "gain_total": 68980,
     "start_points": 760,
-    "events_count": 87,
+    "events_count": 88,
     "active_today": true,
     "breakdown": {
       "Watch": 74,
-      "Claim": 13,
+      "Claim": 14,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2160,24 +2160,6 @@
     }
   },
   {
-    "name": "do_worrk",
-    "points": 19890,
-    "last_activity": 1796147609000,
-    "gain_24h": 0,
-    "gain_total": 10080,
-    "start_points": 11010,
-    "events_count": 43,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 43,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "mac1as_",
     "points": 19890,
     "last_activity": 1796147609000,
@@ -2188,6 +2170,24 @@
     "active_today": true,
     "breakdown": {
       "Watch": 11,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "do_worrk",
+    "points": 19890,
+    "last_activity": 1796147609000,
+    "gain_24h": 0,
+    "gain_total": 10080,
+    "start_points": 11010,
+    "events_count": 43,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 43,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3170,14 +3170,14 @@
   {
     "name": "evokeddd",
     "points": 3860,
-    "last_activity": 1790667434000,
+    "last_activity": 1791985628000,
     "gain_24h": 0,
-    "gain_total": 950,
+    "gain_total": 1880,
     "start_points": 2930,
-    "events_count": 5,
+    "events_count": 35,
     "active_today": false,
     "breakdown": {
-      "Watch": 5,
+      "Watch": 35,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3420,24 +3420,6 @@
     }
   },
   {
-    "name": "bedderslive",
-    "points": 300,
-    "last_activity": 1793604658000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 300,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "timegamer1211",
     "points": 300,
     "last_activity": 1796147969000,
@@ -3448,6 +3430,24 @@
     "active_today": true,
     "breakdown": {
       "Watch": 11,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "bedderslive",
+    "points": 300,
+    "last_activity": 1793604658000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 300,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

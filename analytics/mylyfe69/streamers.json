@@ -450,6 +450,24 @@
     }
   },
   {
+    "name": "activelyboss",
+    "points": 32500,
+    "last_activity": 1796161567000,
+    "gain_24h": 460,
+    "gain_total": 85330,
+    "start_points": 13520,
+    "events_count": 80,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 76,
+      "Claim": 4,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "vulture5x",
     "points": 32420,
     "last_activity": 1796147760000,
@@ -461,24 +479,6 @@
     "breakdown": {
       "Watch": 50,
       "Claim": 5,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "activelyboss",
-    "points": 32040,
-    "last_activity": 1796147690000,
-    "gain_24h": 0,
-    "gain_total": 84870,
-    "start_points": 13520,
-    "events_count": 79,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 75,
-      "Claim": 4,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1657,15 +1657,15 @@
   },
   {
     "name": "burrqt",
-    "points": 9840,
-    "last_activity": 1796148250000,
-    "gain_24h": 0,
-    "gain_total": 8690,
+    "points": 9860,
+    "last_activity": 1796161590000,
+    "gain_24h": 20,
+    "gain_total": 8710,
     "start_points": 1150,
-    "events_count": 42,
+    "events_count": 44,
     "active_today": true,
     "breakdown": {
-      "Watch": 40,
+      "Watch": 42,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,

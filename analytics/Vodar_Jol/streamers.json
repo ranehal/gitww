@@ -289,15 +289,15 @@
   },
   {
     "name": "emniag",
-    "points": 42870,
-    "last_activity": 1796158688000,
-    "gain_24h": 990,
-    "gain_total": 94050,
+    "points": 42880,
+    "last_activity": 1796158987000,
+    "gain_24h": 1000,
+    "gain_total": 94060,
     "start_points": 160,
-    "events_count": 113,
+    "events_count": 114,
     "active_today": true,
     "breakdown": {
-      "Watch": 92,
+      "Watch": 93,
       "Claim": 21,
       "Streak": 0,
       "Raid": 0,
@@ -379,15 +379,15 @@
   },
   {
     "name": "rallencs2",
-    "points": 35590,
-    "last_activity": 1796158498000,
-    "gain_24h": 600,
-    "gain_total": 35060,
+    "points": 35610,
+    "last_activity": 1796159098000,
+    "gain_24h": 620,
+    "gain_total": 35080,
     "start_points": 38250,
-    "events_count": 41,
+    "events_count": 43,
     "active_today": true,
     "breakdown": {
-      "Watch": 37,
+      "Watch": 39,
       "Claim": 4,
       "Streak": 0,
       "Raid": 0,
@@ -1278,6 +1278,24 @@
     }
   },
   {
+    "name": "therealkhilo",
+    "points": 13180,
+    "last_activity": 1796159283000,
+    "gain_24h": 310,
+    "gain_total": 13170,
+    "start_points": 10,
+    "events_count": 28,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 25,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "mattlibra",
     "points": 13050,
     "last_activity": 1796148028000,
@@ -1327,24 +1345,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "therealkhilo",
-    "points": 12870,
-    "last_activity": 1796147880000,
-    "gain_24h": 0,
-    "gain_total": 12860,
-    "start_points": 10,
-    "events_count": 27,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

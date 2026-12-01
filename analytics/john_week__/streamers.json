@@ -649,16 +649,16 @@
   },
   {
     "name": "avieraptor",
-    "points": 40380,
-    "last_activity": 1796159864000,
-    "gain_24h": 700,
-    "gain_total": 43820,
+    "points": 40450,
+    "last_activity": 1796160466000,
+    "gain_24h": 770,
+    "gain_total": 43890,
     "start_points": 17390,
-    "events_count": 118,
+    "events_count": 120,
     "active_today": true,
     "breakdown": {
-      "Watch": 107,
-      "Claim": 11,
+      "Watch": 108,
+      "Claim": 12,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1422,6 +1422,24 @@
     }
   },
   {
+    "name": "therealkhilo",
+    "points": 20110,
+    "last_activity": 1796160497000,
+    "gain_24h": 380,
+    "gain_total": 19860,
+    "start_points": 250,
+    "events_count": 41,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 36,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "rincewindtgw",
     "points": 20090,
     "last_activity": 1796148188000,
@@ -1435,24 +1453,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "therealkhilo",
-    "points": 20040,
-    "last_activity": 1796159274000,
-    "gain_24h": 310,
-    "gain_total": 19790,
-    "start_points": 250,
-    "events_count": 38,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 34,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

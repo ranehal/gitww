@@ -487,15 +487,15 @@
   },
   {
     "name": "avieraptor",
-    "points": 51270,
-    "last_activity": 1796159311000,
-    "gain_24h": 1170,
-    "gain_total": 49530,
+    "points": 51280,
+    "last_activity": 1796159618000,
+    "gain_24h": 1180,
+    "gain_total": 49540,
     "start_points": 17390,
-    "events_count": 135,
+    "events_count": 136,
     "active_today": true,
     "breakdown": {
-      "Watch": 120,
+      "Watch": 121,
       "Claim": 15,
       "Streak": 0,
       "Raid": 0,
@@ -1260,6 +1260,24 @@
     }
   },
   {
+    "name": "plaguejestersky",
+    "points": 20800,
+    "last_activity": 1796159686000,
+    "gain_24h": 460,
+    "gain_total": 20230,
+    "start_points": 570,
+    "events_count": 24,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 23,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "saigeybabey",
     "points": 20570,
     "last_activity": 1796148302000,
@@ -1273,24 +1291,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "plaguejestersky",
-    "points": 20340,
-    "last_activity": 1796148271000,
-    "gain_24h": 0,
-    "gain_total": 19770,
-    "start_points": 570,
-    "events_count": 23,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 22,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

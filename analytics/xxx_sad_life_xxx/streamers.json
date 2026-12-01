@@ -361,15 +361,15 @@
   },
   {
     "name": "rallencs2",
-    "points": 36500,
-    "last_activity": 1796159169000,
-    "gain_24h": 680,
-    "gain_total": 36620,
+    "points": 36510,
+    "last_activity": 1796159591000,
+    "gain_24h": 690,
+    "gain_total": 36630,
     "start_points": 38250,
-    "events_count": 48,
+    "events_count": 49,
     "active_today": true,
     "breakdown": {
-      "Watch": 43,
+      "Watch": 44,
       "Claim": 5,
       "Streak": 0,
       "Raid": 0,
@@ -1386,6 +1386,24 @@
     }
   },
   {
+    "name": "therealkhilo",
+    "points": 10650,
+    "last_activity": 1796159583000,
+    "gain_24h": 310,
+    "gain_total": 10390,
+    "start_points": 260,
+    "events_count": 23,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 21,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "artemiskp",
     "points": 10580,
     "last_activity": 1796148219000,
@@ -1471,24 +1489,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "therealkhilo",
-    "points": 10340,
-    "last_activity": 1796147888000,
-    "gain_24h": 0,
-    "gain_total": 10080,
-    "start_points": 260,
-    "events_count": 22,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 20,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

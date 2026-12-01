@@ -55,15 +55,15 @@
   },
   {
     "name": "cojomocs",
-    "points": 154428,
-    "last_activity": 1796150895000,
-    "gain_24h": 1098,
-    "gain_total": 34458,
+    "points": 154440,
+    "last_activity": 1796151225000,
+    "gain_24h": 1110,
+    "gain_total": 34470,
     "start_points": 159322,
-    "events_count": 69,
+    "events_count": 70,
     "active_today": true,
     "breakdown": {
-      "Watch": 64,
+      "Watch": 65,
       "Claim": 5,
       "Streak": 0,
       "Raid": 0,
@@ -307,15 +307,15 @@
   },
   {
     "name": "estoniaman",
-    "points": 39410,
-    "last_activity": 1796150892000,
-    "gain_24h": 1940,
-    "gain_total": 22770,
+    "points": 39420,
+    "last_activity": 1796151165000,
+    "gain_24h": 1950,
+    "gain_total": 22780,
     "start_points": 21570,
-    "events_count": 34,
+    "events_count": 35,
     "active_today": true,
     "breakdown": {
-      "Watch": 33,
+      "Watch": 34,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -705,13 +705,13 @@
     "name": "shortysheriff",
     "points": 25180,
     "last_activity": 1796147768000,
-    "gain_24h": 710,
+    "gain_24h": 0,
     "gain_total": 56860,
     "start_points": 15970,
-    "events_count": 77,
+    "events_count": 64,
     "active_today": true,
     "breakdown": {
-      "Watch": 76,
+      "Watch": 63,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -3383,4 +3383,5 @@
       "Other": 0
     }
   }
+]
 ]

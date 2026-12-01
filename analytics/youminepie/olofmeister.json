@@ -801,6 +801,36 @@
       "z": "Watch"
     },
     {
+      "x": 1795860236000,
+      "y": 156350,
+      "z": "Watch"
+    },
+    {
+      "x": 1795901279000,
+      "y": 156350,
+      "z": "Watch"
+    },
+    {
+      "x": 1795942556000,
+      "y": 156350,
+      "z": "Watch"
+    },
+    {
+      "x": 1795983727000,
+      "y": 156350,
+      "z": "Watch"
+    },
+    {
+      "x": 1796027569000,
+      "y": 156760,
+      "z": "Watch Streak"
+    },
+    {
+      "x": 1796107086000,
+      "y": 156760,
+      "z": "Watch"
+    },
+    {
       "x": 1796148284000,
       "y": 157220,
       "z": "Watch"
@@ -883,6 +913,39 @@
         "text": "+350 - WATCH_STREAK"
       },
       "x": 1793348590000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+300 - WATCH_STREAK"
+      },
+      "x": 1795697704000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+350 - WATCH_STREAK"
+      },
+      "x": 1795779392000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+400 - WATCH_STREAK"
+      },
+      "x": 1796027569000
     }
   ]
 }

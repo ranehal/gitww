@@ -361,15 +361,15 @@
   },
   {
     "name": "rallencs2",
-    "points": 36820,
-    "last_activity": 1796162892000,
-    "gain_24h": 1000,
-    "gain_total": 36940,
+    "points": 36830,
+    "last_activity": 1796163251000,
+    "gain_24h": 1010,
+    "gain_total": 36950,
     "start_points": 38250,
-    "events_count": 63,
+    "events_count": 64,
     "active_today": true,
     "breakdown": {
-      "Watch": 54,
+      "Watch": 55,
       "Claim": 9,
       "Streak": 0,
       "Raid": 0,
@@ -2484,6 +2484,24 @@
     }
   },
   {
+    "name": "outlawz_psycho",
+    "points": 3000,
+    "last_activity": 1796163172000,
+    "gain_24h": 310,
+    "gain_total": 2990,
+    "start_points": 10,
+    "events_count": 16,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 16,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "doxlet",
     "points": 2990,
     "last_activity": 1793604310000,
@@ -2495,24 +2513,6 @@
     "breakdown": {
       "Watch": 26,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "outlawz_psycho",
-    "points": 2690,
-    "last_activity": 1796148204000,
-    "gain_24h": 0,
-    "gain_total": 2680,
-    "start_points": 10,
-    "events_count": 15,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 15,
-      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

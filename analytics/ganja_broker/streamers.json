@@ -433,16 +433,16 @@
   },
   {
     "name": "sarconius",
-    "points": 60470,
-    "last_activity": 1796179677000,
-    "gain_24h": 620,
-    "gain_total": 95794,
+    "points": 60530,
+    "last_activity": 1796179976000,
+    "gain_24h": 680,
+    "gain_total": 95854,
     "start_points": 1140,
-    "events_count": 122,
+    "events_count": 124,
     "active_today": true,
     "breakdown": {
-      "Watch": 103,
-      "Claim": 17,
+      "Watch": 104,
+      "Claim": 18,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -1620,6 +1620,24 @@
     }
   },
   {
+    "name": "sammymedows",
+    "points": 18380,
+    "last_activity": 1796179958000,
+    "gain_24h": 0,
+    "gain_total": 73130,
+    "start_points": 260,
+    "events_count": 62,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 55,
+      "Claim": 6,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "vbake_",
     "points": 18320,
     "last_activity": 1796147603000,
@@ -1633,24 +1651,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sammymedows",
-    "points": 18130,
-    "last_activity": 1796169301000,
-    "gain_24h": 0,
-    "gain_total": 72880,
-    "start_points": 260,
-    "events_count": 61,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 55,
-      "Claim": 6,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

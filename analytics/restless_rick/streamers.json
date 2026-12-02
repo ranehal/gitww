@@ -558,6 +558,24 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "points": 44560,
+    "last_activity": 1796232964000,
+    "gain_24h": 1070,
+    "gain_total": 48630,
+    "start_points": 10,
+    "events_count": 37,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 35,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "r20cs",
     "points": 44120,
     "last_activity": 1791985689000,
@@ -571,24 +589,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "points": 44100,
-    "last_activity": 1796230942000,
-    "gain_24h": 610,
-    "gain_total": 48170,
-    "start_points": 10,
-    "events_count": 36,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 34,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

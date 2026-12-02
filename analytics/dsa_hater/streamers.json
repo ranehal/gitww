@@ -433,15 +433,15 @@
   },
   {
     "name": "sarconius",
-    "points": 55990,
-    "last_activity": 1796178067000,
-    "gain_24h": 530,
-    "gain_total": 54850,
+    "points": 56000,
+    "last_activity": 1796178360000,
+    "gain_24h": 540,
+    "gain_total": 54860,
     "start_points": 1140,
-    "events_count": 124,
+    "events_count": 125,
     "active_today": true,
     "breakdown": {
-      "Watch": 100,
+      "Watch": 101,
       "Claim": 22,
       "Streak": 0,
       "Raid": 2,
@@ -1620,6 +1620,24 @@
     }
   },
   {
+    "name": "demon1",
+    "points": 18880,
+    "last_activity": 1796178406000,
+    "gain_24h": 720,
+    "gain_total": 17486,
+    "start_points": 5900,
+    "events_count": 75,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 72,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "crxdaniiel",
     "points": 18470,
     "last_activity": 1793302239000,
@@ -1633,24 +1651,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "demon1",
-    "points": 18420,
-    "last_activity": 1796148052000,
-    "gain_24h": 260,
-    "gain_total": 17026,
-    "start_points": 5900,
-    "events_count": 74,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 71,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

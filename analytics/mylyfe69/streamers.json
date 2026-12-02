@@ -415,16 +415,16 @@
   },
   {
     "name": "activelyboss",
-    "points": 32900,
-    "last_activity": 1796194966000,
-    "gain_24h": 860,
-    "gain_total": 85730,
+    "points": 32980,
+    "last_activity": 1796195887000,
+    "gain_24h": 940,
+    "gain_total": 85810,
     "start_points": 13520,
-    "events_count": 98,
+    "events_count": 102,
     "active_today": true,
     "breakdown": {
-      "Watch": 89,
-      "Claim": 9,
+      "Watch": 92,
+      "Claim": 10,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1944,6 +1944,24 @@
     }
   },
   {
+    "name": "leenlx",
+    "points": 8200,
+    "last_activity": 1796195769000,
+    "gain_24h": 960,
+    "gain_total": 15550,
+    "start_points": 10,
+    "events_count": 62,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 55,
+      "Claim": 6,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "krypticvipex",
     "points": 8170,
     "last_activity": 1793604018000,
@@ -1957,24 +1975,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "leenlx",
-    "points": 8120,
-    "last_activity": 1796194858000,
-    "gain_24h": 880,
-    "gain_total": 15470,
-    "start_points": 10,
-    "events_count": 59,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 53,
-      "Claim": 5,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

@@ -415,16 +415,16 @@
   },
   {
     "name": "sarconius",
-    "points": 61180,
-    "last_activity": 1796194970000,
-    "gain_24h": 1330,
-    "gain_total": 96504,
+    "points": 61260,
+    "last_activity": 1796195884000,
+    "gain_24h": 1410,
+    "gain_total": 96584,
     "start_points": 1140,
-    "events_count": 131,
+    "events_count": 135,
     "active_today": true,
     "breakdown": {
-      "Watch": 109,
-      "Claim": 20,
+      "Watch": 112,
+      "Claim": 21,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -1728,6 +1728,24 @@
     }
   },
   {
+    "name": "sloptv__",
+    "points": 16740,
+    "last_activity": 1796195978000,
+    "gain_24h": 690,
+    "gain_total": 16730,
+    "start_points": 10,
+    "events_count": 44,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 42,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "slayer_izaya",
     "points": 16680,
     "last_activity": 1796189055000,
@@ -1741,24 +1759,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sloptv__",
-    "points": 16660,
-    "last_activity": 1796195078000,
-    "gain_24h": 610,
-    "gain_total": 16650,
-    "start_points": 10,
-    "events_count": 40,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 39,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

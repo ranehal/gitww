@@ -577,15 +577,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 46560,
-    "last_activity": 1796230204000,
-    "gain_24h": 1140,
-    "gain_total": 58250,
+    "points": 46570,
+    "last_activity": 1796231193000,
+    "gain_24h": 1150,
+    "gain_total": 58260,
     "start_points": 10,
-    "events_count": 41,
+    "events_count": 42,
     "active_today": true,
     "breakdown": {
-      "Watch": 38,
+      "Watch": 39,
       "Claim": 3,
       "Streak": 0,
       "Raid": 0,
@@ -2772,6 +2772,24 @@
     }
   },
   {
+    "name": "nditto",
+    "points": 3500,
+    "last_activity": 1796231408000,
+    "gain_24h": 460,
+    "gain_total": 460,
+    "start_points": 3040,
+    "events_count": 4,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 4,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "fab1o_22",
     "points": 3390,
     "last_activity": 1793604040000,
@@ -2818,24 +2836,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 18,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "nditto",
-    "points": 3040,
-    "last_activity": 1796230183000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 3040,
-    "events_count": 3,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 3,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

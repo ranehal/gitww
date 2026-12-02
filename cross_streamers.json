@@ -4086,25 +4086,6 @@
   },
   {
     "name": "magilacs",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 119630,
-    "gain_24h": 0,
-    "gain_total": 66940,
-    "last_activity": 1790667427000,
-    "events_count": 6,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 6,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "magilacs",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 119630,
@@ -4115,6 +4096,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 4,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "magilacs",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 119630,
+    "gain_24h": 0,
+    "gain_total": 66940,
+    "last_activity": 1790667427000,
+    "events_count": 6,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 6,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -6197,14 +6197,14 @@
     "name": "duhsonva",
     "profile": "restless_rick",
     "profileName": "restless_rick",
-    "points": 95110,
-    "gain_24h": 790,
-    "gain_total": 6550,
-    "last_activity": 1796170332000,
-    "events_count": 41,
+    "points": 95120,
+    "gain_24h": 800,
+    "gain_total": 6560,
+    "last_activity": 1796170632000,
+    "events_count": 42,
     "active_today": true,
     "breakdown": {
-      "Watch": 30,
+      "Watch": 31,
       "Claim": 11,
       "Streak": 0,
       "Raid": 0,
@@ -7983,14 +7983,14 @@
     "name": "duhsonva",
     "profile": "thomus_shebly",
     "profileName": "thomus_shebly",
-    "points": 77960,
-    "gain_24h": 3740,
-    "gain_total": 43320,
-    "last_activity": 1796169709000,
-    "events_count": 107,
+    "points": 77970,
+    "gain_24h": 3750,
+    "gain_total": 43330,
+    "last_activity": 1796170685000,
+    "events_count": 108,
     "active_today": true,
     "breakdown": {
-      "Watch": 91,
+      "Watch": 92,
       "Claim": 16,
       "Streak": 0,
       "Raid": 0,
@@ -8211,15 +8211,15 @@
     "name": "duhsonva",
     "profile": "done_pata",
     "profileName": "done_pata",
-    "points": 76904,
-    "gain_24h": 3900,
-    "gain_total": 15380,
-    "last_activity": 1796170227000,
-    "events_count": 86,
+    "points": 76964,
+    "gain_24h": 3960,
+    "gain_total": 15440,
+    "last_activity": 1796170527000,
+    "events_count": 88,
     "active_today": true,
     "breakdown": {
-      "Watch": 64,
-      "Claim": 22,
+      "Watch": 65,
+      "Claim": 23,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -8838,14 +8838,14 @@
     "name": "flow1of1tv",
     "profile": "john_week__",
     "profileName": "john_week__",
-    "points": 72620,
-    "gain_24h": 510,
-    "gain_total": 72380,
-    "last_activity": 1796169887000,
-    "events_count": 72,
+    "points": 72630,
+    "gain_24h": 520,
+    "gain_total": 72390,
+    "last_activity": 1796170469000,
+    "events_count": 73,
     "active_today": true,
     "breakdown": {
-      "Watch": 63,
+      "Watch": 64,
       "Claim": 9,
       "Streak": 0,
       "Raid": 0,
@@ -9218,14 +9218,14 @@
     "name": "flow1of1tv",
     "profile": "nano_my_banana",
     "profileName": "nano_my_banana",
-    "points": 70410,
-    "gain_24h": 530,
-    "gain_total": 105050,
-    "last_activity": 1796170236000,
-    "events_count": 77,
+    "points": 70420,
+    "gain_24h": 540,
+    "gain_total": 105060,
+    "last_activity": 1796170536000,
+    "events_count": 78,
     "active_today": true,
     "breakdown": {
-      "Watch": 68,
+      "Watch": 69,
       "Claim": 9,
       "Streak": 0,
       "Raid": 0,
@@ -9541,14 +9541,14 @@
     "name": "chawndo",
     "profile": "moemoe____",
     "profileName": "moemoe____",
-    "points": 67740,
-    "gain_24h": 1960,
-    "gain_total": 110800,
-    "last_activity": 1796170322000,
-    "events_count": 182,
+    "points": 67750,
+    "gain_24h": 1970,
+    "gain_total": 110810,
+    "last_activity": 1796170625000,
+    "events_count": 183,
     "active_today": true,
     "breakdown": {
-      "Watch": 152,
+      "Watch": 153,
       "Claim": 30,
       "Streak": 0,
       "Raid": 0,
@@ -9576,6 +9576,25 @@
     }
   },
   {
+    "name": "duhsonva",
+    "profile": "john_week__",
+    "profileName": "john_week__",
+    "points": 67500,
+    "gain_24h": 1820,
+    "gain_total": 34590,
+    "last_activity": 1796170639000,
+    "events_count": 97,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 84,
+      "Claim": 13,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "gangsta1989",
     "profile": "hoooleeesheeet_",
     "profileName": "hoooleeesheeet_",
@@ -9588,25 +9607,6 @@
     "breakdown": {
       "Watch": 85,
       "Claim": 5,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "duhsonva",
-    "profile": "john_week__",
-    "profileName": "john_week__",
-    "points": 67490,
-    "gain_24h": 1810,
-    "gain_total": 34580,
-    "last_activity": 1796170022000,
-    "events_count": 96,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 83,
-      "Claim": 13,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -9655,15 +9655,15 @@
     "name": "burrqt",
     "profile": "hoooleeesheeet_",
     "profileName": "hoooleeesheeet_",
-    "points": 67400,
-    "gain_24h": 1180,
-    "gain_total": 69320,
-    "last_activity": 1796170320000,
-    "events_count": 102,
+    "points": 67460,
+    "gain_24h": 1240,
+    "gain_total": 69380,
+    "last_activity": 1796170620000,
+    "events_count": 104,
     "active_today": true,
     "breakdown": {
-      "Watch": 84,
-      "Claim": 18,
+      "Watch": 85,
+      "Claim": 19,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -10016,14 +10016,14 @@
     "name": "duhsonva",
     "profile": "jhonny_sims_",
     "profileName": "jhonny_sims_",
-    "points": 65670,
-    "gain_24h": 3720,
-    "gain_total": 53710,
-    "last_activity": 1796169586000,
-    "events_count": 110,
+    "points": 65680,
+    "gain_24h": 3730,
+    "gain_total": 53720,
+    "last_activity": 1796170628000,
+    "events_count": 111,
     "active_today": true,
     "breakdown": {
-      "Watch": 89,
+      "Watch": 90,
       "Claim": 21,
       "Streak": 0,
       "Raid": 0,
@@ -10358,15 +10358,15 @@
     "name": "duhsonva",
     "profile": "nano_my_banana",
     "profileName": "nano_my_banana",
-    "points": 63270,
-    "gain_24h": 1430,
-    "gain_total": 28580,
-    "last_activity": 1796169525000,
-    "events_count": 93,
+    "points": 63330,
+    "gain_24h": 1490,
+    "gain_total": 28640,
+    "last_activity": 1796170686000,
+    "events_count": 94,
     "active_today": true,
     "breakdown": {
       "Watch": 81,
-      "Claim": 12,
+      "Claim": 13,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -10432,25 +10432,6 @@
   },
   {
     "name": "sgtfresh",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 62320,
-    "gain_24h": 0,
-    "gain_total": 10840,
-    "last_activity": 1790828995000,
-    "events_count": 8,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 8,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sgtfresh",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 62320,
@@ -10461,6 +10442,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 6,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sgtfresh",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 62320,
+    "gain_24h": 0,
+    "gain_total": 10840,
+    "last_activity": 1790828995000,
+    "events_count": 8,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 8,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -10564,6 +10564,25 @@
     }
   },
   {
+    "name": "chawndo",
+    "profile": "egomanyk",
+    "profileName": "egomanyk",
+    "points": 61990,
+    "gain_24h": 1870,
+    "gain_total": 100340,
+    "last_activity": 1796170621000,
+    "events_count": 184,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 158,
+      "Claim": 26,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "sgtfresh",
     "profile": "THISseemedFUNNYat3AM",
     "profileName": "THISseemedFUNNYat3AM",
@@ -10614,25 +10633,6 @@
     "breakdown": {
       "Watch": 63,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "chawndo",
-    "profile": "egomanyk",
-    "profileName": "egomanyk",
-    "points": 61930,
-    "gain_24h": 1810,
-    "gain_total": 100280,
-    "last_activity": 1796170321000,
-    "events_count": 183,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 158,
-      "Claim": 25,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -11191,6 +11191,25 @@
     }
   },
   {
+    "name": "duhsonva",
+    "profile": "ganja_broker",
+    "profileName": "ganja_broker",
+    "points": 60050,
+    "gain_24h": 1310,
+    "gain_total": 25800,
+    "last_activity": 1796170600000,
+    "events_count": 84,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 72,
+      "Claim": 12,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "n0kedleee",
     "profile": "truck_me1",
     "profileName": "truck_me1",
@@ -11203,25 +11222,6 @@
     "breakdown": {
       "Watch": 80,
       "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "duhsonva",
-    "profile": "ganja_broker",
-    "profileName": "ganja_broker",
-    "points": 59990,
-    "gain_24h": 1250,
-    "gain_total": 25740,
-    "last_activity": 1796169672000,
-    "events_count": 82,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 71,
-      "Claim": 11,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -11327,14 +11327,14 @@
     "name": "duhsonva",
     "profile": "dsa_hater",
     "profileName": "dsa_hater",
-    "points": 59750,
-    "gain_24h": 1090,
-    "gain_total": 144506,
-    "last_activity": 1796170352000,
-    "events_count": 72,
+    "points": 59760,
+    "gain_24h": 1100,
+    "gain_total": 144516,
+    "last_activity": 1796170654000,
+    "events_count": 73,
     "active_today": true,
     "breakdown": {
-      "Watch": 63,
+      "Watch": 64,
       "Claim": 9,
       "Streak": 0,
       "Raid": 0,
@@ -12315,14 +12315,14 @@
     "name": "flow1of1tv",
     "profile": "ganja_broker",
     "profileName": "ganja_broker",
-    "points": 56490,
-    "gain_24h": 520,
-    "gain_total": 56480,
-    "last_activity": 1796170366000,
-    "events_count": 87,
+    "points": 56500,
+    "gain_24h": 530,
+    "gain_total": 56490,
+    "last_activity": 1796170667000,
+    "events_count": 88,
     "active_today": true,
     "breakdown": {
-      "Watch": 73,
+      "Watch": 74,
       "Claim": 14,
       "Streak": 0,
       "Raid": 0,
@@ -12486,15 +12486,15 @@
     "name": "duhsonva",
     "profile": "real_ice77",
     "profileName": "real_ice77",
-    "points": 56020,
-    "gain_24h": 500,
-    "gain_total": 21340,
-    "last_activity": 1796169721000,
-    "events_count": 71,
+    "points": 56080,
+    "gain_24h": 560,
+    "gain_total": 21400,
+    "last_activity": 1796170681000,
+    "events_count": 73,
     "active_today": true,
     "breakdown": {
-      "Watch": 61,
-      "Claim": 10,
+      "Watch": 62,
+      "Claim": 11,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -12524,14 +12524,14 @@
     "name": "duhsonva",
     "profile": "truck_me1",
     "profileName": "truck_me1",
-    "points": 55864,
-    "gain_24h": 390,
-    "gain_total": 140706,
-    "last_activity": 1796169191000,
-    "events_count": 63,
+    "points": 55874,
+    "gain_24h": 400,
+    "gain_total": 140716,
+    "last_activity": 1796170515000,
+    "events_count": 64,
     "active_today": true,
     "breakdown": {
-      "Watch": 56,
+      "Watch": 57,
       "Claim": 7,
       "Streak": 0,
       "Raid": 0,
@@ -12901,6 +12901,25 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "profile": "dsa_hater",
+    "profileName": "dsa_hater",
+    "points": 54370,
+    "gain_24h": 520,
+    "gain_total": 54360,
+    "last_activity": 1796170447000,
+    "events_count": 84,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 74,
+      "Claim": 10,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "rayfulltilt",
     "profile": "alphazeta111",
     "profileName": "alphazeta111",
@@ -12915,25 +12934,6 @@
       "Claim": 19,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "profile": "dsa_hater",
-    "profileName": "dsa_hater",
-    "points": 54310,
-    "gain_24h": 460,
-    "gain_total": 54300,
-    "last_activity": 1796169783000,
-    "events_count": 83,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 74,
-      "Claim": 9,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -13566,6 +13566,25 @@
     }
   },
   {
+    "name": "the_office_nerd",
+    "profile": "thomus_shebly",
+    "profileName": "thomus_shebly",
+    "points": 52200,
+    "gain_24h": 510,
+    "gain_total": 174210,
+    "last_activity": 1796170487000,
+    "events_count": 89,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 85,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "estoniaman",
     "profile": "egomanyk",
     "profileName": "egomanyk",
@@ -13675,25 +13694,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "the_office_nerd",
-    "profile": "thomus_shebly",
-    "profileName": "thomus_shebly",
-    "points": 51690,
-    "gain_24h": 0,
-    "gain_total": 173700,
-    "last_activity": 1796147732000,
-    "events_count": 88,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 85,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -15051,14 +15051,14 @@
     "name": "flow1of1tv",
     "profile": "truck_me1",
     "profileName": "truck_me1",
-    "points": 45950,
-    "gain_24h": 530,
-    "gain_total": 57640,
-    "last_activity": 1796170247000,
-    "events_count": 34,
+    "points": 45960,
+    "gain_24h": 540,
+    "gain_total": 57650,
+    "last_activity": 1796170546000,
+    "events_count": 35,
     "active_today": true,
     "breakdown": {
-      "Watch": 32,
+      "Watch": 33,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -15922,6 +15922,25 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "profile": "restless_rick",
+    "profileName": "restless_rick",
+    "points": 43950,
+    "gain_24h": 460,
+    "gain_total": 48020,
+    "last_activity": 1796170447000,
+    "events_count": 28,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "itzmelloncs",
     "profile": "nano_my_banana",
     "profileName": "nano_my_banana",
@@ -15979,25 +15998,6 @@
     }
   },
   {
-    "name": "flow1of1tv",
-    "profile": "restless_rick",
-    "profileName": "restless_rick",
-    "points": 43490,
-    "gain_24h": 0,
-    "gain_total": 47560,
-    "last_activity": 1796147593000,
-    "events_count": 27,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 27,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "nbkguapo",
     "profile": "THISseemedFUNNYat3AM",
     "profileName": "THISseemedFUNNYat3AM",
@@ -16020,14 +16020,14 @@
     "name": "flow1of1tv",
     "profile": "jhonny_sims_",
     "profileName": "jhonny_sims_",
-    "points": 43460,
-    "gain_24h": 530,
-    "gain_total": 43450,
-    "last_activity": 1796170308000,
-    "events_count": 49,
+    "points": 43470,
+    "gain_24h": 540,
+    "gain_total": 43460,
+    "last_activity": 1796170601000,
+    "events_count": 50,
     "active_today": true,
     "breakdown": {
-      "Watch": 45,
+      "Watch": 46,
       "Claim": 4,
       "Streak": 0,
       "Raid": 0,
@@ -16172,14 +16172,14 @@
     "name": "flow1of1tv",
     "profile": "real_ice77",
     "profileName": "real_ice77",
-    "points": 43090,
-    "gain_24h": 380,
-    "gain_total": 43080,
-    "last_activity": 1796170272000,
-    "events_count": 36,
+    "points": 43100,
+    "gain_24h": 390,
+    "gain_total": 43090,
+    "last_activity": 1796170572000,
+    "events_count": 37,
     "active_today": true,
     "breakdown": {
-      "Watch": 34,
+      "Watch": 35,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -17538,25 +17538,6 @@
   },
   {
     "name": "crxdaniiel",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 40540,
-    "gain_24h": 0,
-    "gain_total": 25780,
-    "last_activity": 1790667360000,
-    "events_count": 5,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 5,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "crxdaniiel",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 40540,
@@ -17567,6 +17548,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 4,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "crxdaniiel",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 40540,
+    "gain_24h": 0,
+    "gain_total": 25780,
+    "last_activity": 1790667360000,
+    "events_count": 5,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 5,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -18317,25 +18317,6 @@
   },
   {
     "name": "rysl2",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 39060,
-    "gain_24h": 0,
-    "gain_total": 3570,
-    "last_activity": 1790829026000,
-    "events_count": 8,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 8,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "rysl2",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 39060,
@@ -18346,6 +18327,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 6,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "rysl2",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 39060,
+    "gain_24h": 0,
+    "gain_total": 3570,
+    "last_activity": 1790829026000,
+    "events_count": 8,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 8,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -18425,6 +18425,25 @@
       "Claim": 14,
       "Streak": 0,
       "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "the_office_nerd",
+    "profile": "ganja_broker",
+    "profileName": "ganja_broker",
+    "points": 39010,
+    "gain_24h": 460,
+    "gain_total": 251340,
+    "last_activity": 1796170441000,
+    "events_count": 87,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 84,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -18615,25 +18634,6 @@
       "Claim": 4,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "the_office_nerd",
-    "profile": "ganja_broker",
-    "profileName": "ganja_broker",
-    "points": 38550,
-    "gain_24h": 0,
-    "gain_total": 250880,
-    "last_activity": 1796147839000,
-    "events_count": 86,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 83,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -18984,14 +18984,14 @@
     "name": "flow1of1tv",
     "profile": "thomus_shebly",
     "profileName": "thomus_shebly",
-    "points": 37720,
-    "gain_24h": 520,
-    "gain_total": 37710,
-    "last_activity": 1796170375000,
-    "events_count": 40,
+    "points": 37730,
+    "gain_24h": 530,
+    "gain_total": 37720,
+    "last_activity": 1796170677000,
+    "events_count": 41,
     "active_today": true,
     "breakdown": {
-      "Watch": 38,
+      "Watch": 39,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -21128,6 +21128,25 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
+    "points": 34540,
+    "gain_24h": 31500,
+    "gain_total": 85622,
+    "last_activity": 1796170534000,
+    "events_count": 58,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 52,
+      "Claim": 6,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "wesleytw_",
     "profile": "hoooleeesheeet_",
     "profileName": "hoooleeesheeet_",
@@ -21140,25 +21159,6 @@
     "breakdown": {
       "Watch": 90,
       "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
-    "points": 34480,
-    "gain_24h": 31440,
-    "gain_total": 85562,
-    "last_activity": 1796169760000,
-    "events_count": 56,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 51,
-      "Claim": 5,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -23009,25 +23009,6 @@
     }
   },
   {
-    "name": "spolli1_",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 31820,
-    "gain_24h": 660,
-    "gain_total": 59620,
-    "last_activity": 1796153661000,
-    "events_count": 82,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 76,
-      "Claim": 4,
-      "Streak": 0,
-      "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "ichigrim",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -23042,6 +23023,25 @@
       "Claim": 8,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "spolli1_",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 31820,
+    "gain_24h": 660,
+    "gain_total": 59620,
+    "last_activity": 1796153661000,
+    "events_count": 82,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 76,
+      "Claim": 4,
+      "Streak": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -25270,6 +25270,25 @@
     }
   },
   {
+    "name": "the_office_nerd",
+    "profile": "jhonny_sims_",
+    "profileName": "jhonny_sims_",
+    "points": 29040,
+    "gain_24h": 310,
+    "gain_total": 94370,
+    "last_activity": 1796170479000,
+    "events_count": 80,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 77,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "estoniaman",
     "profile": "RANehal",
     "profileName": "RANehal",
@@ -25493,25 +25512,6 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "the_office_nerd",
-    "profile": "jhonny_sims_",
-    "profileName": "jhonny_sims_",
-    "points": 28730,
-    "gain_24h": 0,
-    "gain_total": 94060,
-    "last_activity": 1796147706000,
-    "events_count": 79,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 76,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -27284,25 +27284,6 @@
     }
   },
   {
-    "name": "tdrizzzly",
-    "profile": "dsa_hater",
-    "profileName": "dsa_hater",
-    "points": 26720,
-    "gain_24h": 0,
-    "gain_total": 12630,
-    "last_activity": 1793344059000,
-    "events_count": 100,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 84,
-      "Claim": 15,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "baddieblume",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -27317,6 +27298,25 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "tdrizzzly",
+    "profile": "dsa_hater",
+    "profileName": "dsa_hater",
+    "points": 26720,
+    "gain_24h": 0,
+    "gain_total": 12630,
+    "last_activity": 1793344059000,
+    "events_count": 100,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 84,
+      "Claim": 15,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -27458,17 +27458,36 @@
     "name": "the_office_nerd",
     "profile": "mylyfe69",
     "profileName": "mylyfe69",
-    "points": 26590,
-    "gain_24h": 460,
-    "gain_total": 64220,
-    "last_activity": 1796170235000,
-    "events_count": 72,
+    "points": 26600,
+    "gain_24h": 470,
+    "gain_total": 64230,
+    "last_activity": 1796170536000,
+    "events_count": 73,
     "active_today": true,
     "breakdown": {
-      "Watch": 71,
+      "Watch": 72,
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "the_office_nerd",
+    "profile": "Vodar_Jol",
+    "profileName": "Vodar_Jol",
+    "points": 26600,
+    "gain_24h": 470,
+    "gain_total": 53590,
+    "last_activity": 1796170536000,
+    "events_count": 54,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 54,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -27507,25 +27526,6 @@
       "Claim": 15,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "the_office_nerd",
-    "profile": "Vodar_Jol",
-    "profileName": "Vodar_Jol",
-    "points": 26590,
-    "gain_24h": 460,
-    "gain_total": 53580,
-    "last_activity": 1796170235000,
-    "events_count": 53,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 53,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -29108,25 +29108,6 @@
     }
   },
   {
-    "name": "duhsonva",
-    "profile": "Chodon_Purush",
-    "profileName": "Chodon_Purush",
-    "points": 25180,
-    "gain_24h": 520,
-    "gain_total": 12630,
-    "last_activity": 1796149593000,
-    "events_count": 56,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 54,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "shortysheriff",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -29139,6 +29120,25 @@
     "breakdown": {
       "Watch": 76,
       "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "duhsonva",
+    "profile": "Chodon_Purush",
+    "profileName": "Chodon_Purush",
+    "points": 25180,
+    "gain_24h": 520,
+    "gain_total": 12630,
+    "last_activity": 1796149593000,
+    "events_count": 56,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 54,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -29206,14 +29206,14 @@
     "name": "outlawz_psycho",
     "profile": "moemoe____",
     "profileName": "moemoe____",
-    "points": 25084,
-    "gain_24h": 1134,
-    "gain_total": 68916,
-    "last_activity": 1796169668000,
-    "events_count": 62,
+    "points": 25096,
+    "gain_24h": 1146,
+    "gain_total": 68928,
+    "last_activity": 1796170674000,
+    "events_count": 63,
     "active_today": true,
     "breakdown": {
-      "Watch": 55,
+      "Watch": 56,
       "Claim": 7,
       "Streak": 0,
       "Raid": 0,
@@ -30172,25 +30172,6 @@
     }
   },
   {
-    "name": "abyzou",
-    "profile": "egomanyk",
-    "profileName": "egomanyk",
-    "points": 24490,
-    "gain_24h": 0,
-    "gain_total": 39960,
-    "last_activity": 1796148099000,
-    "events_count": 42,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 40,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "adomhamez",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -30203,6 +30184,25 @@
     "breakdown": {
       "Watch": 40,
       "Claim": 5,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "abyzou",
+    "profile": "egomanyk",
+    "profileName": "egomanyk",
+    "points": 24490,
+    "gain_24h": 0,
+    "gain_total": 39960,
+    "last_activity": 1796148099000,
+    "events_count": 42,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 40,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -30572,25 +30572,6 @@
   },
   {
     "name": "anonymousashlar",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 24160,
-    "gain_24h": 0,
-    "gain_total": 24150,
-    "last_activity": 1796148197000,
-    "events_count": 75,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 74,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "anonymousashlar",
     "profile": "flank_man",
     "profileName": "flank_man",
     "points": 24160,
@@ -30604,6 +30585,25 @@
       "Claim": 6,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "anonymousashlar",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 24160,
+    "gain_24h": 0,
+    "gain_total": 24150,
+    "last_activity": 1796148197000,
+    "events_count": 75,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 74,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -31046,25 +31046,6 @@
     }
   },
   {
-    "name": "mattlibra",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 23830,
-    "gain_24h": 0,
-    "gain_total": 25960,
-    "last_activity": 1796147753000,
-    "events_count": 45,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 42,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "gangsta1989",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -31084,6 +31065,25 @@
     }
   },
   {
+    "name": "mattlibra",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 23830,
+    "gain_24h": 0,
+    "gain_total": 25960,
+    "last_activity": 1796147753000,
+    "events_count": 45,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 42,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "ninjanelo",
     "profile": "hoooleeesheeet_",
     "profileName": "hoooleeesheeet_",
@@ -31096,6 +31096,25 @@
     "breakdown": {
       "Watch": 63,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "burrqt",
+    "profile": "THISseemedFUNNYat3AM",
+    "profileName": "THISseemedFUNNYat3AM",
+    "points": 23760,
+    "gain_24h": 1230,
+    "gain_total": 22680,
+    "last_activity": 1796170535000,
+    "events_count": 62,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 52,
+      "Claim": 10,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -31172,25 +31191,6 @@
     "breakdown": {
       "Watch": 34,
       "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "burrqt",
-    "profile": "THISseemedFUNNYat3AM",
-    "profileName": "THISseemedFUNNYat3AM",
-    "points": 23700,
-    "gain_24h": 1170,
-    "gain_total": 22620,
-    "last_activity": 1796170235000,
-    "events_count": 61,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 52,
-      "Claim": 9,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -32415,25 +32415,6 @@
   },
   {
     "name": "im_brutus_",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 22666,
-    "gain_24h": 0,
-    "gain_total": 1148,
-    "last_activity": 1790667370000,
-    "events_count": 6,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 6,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "im_brutus_",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 22666,
@@ -32444,6 +32425,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 4,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "im_brutus_",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 22666,
+    "gain_24h": 0,
+    "gain_total": 1148,
+    "last_activity": 1790667370000,
+    "events_count": 6,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 6,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -35321,6 +35321,25 @@
     }
   },
   {
+    "name": "do_worrk",
+    "profile": "hoooleeesheeet_",
+    "profileName": "hoooleeesheeet_",
+    "points": 20560,
+    "gain_24h": 670,
+    "gain_total": 10750,
+    "last_activity": 1796170629000,
+    "events_count": 51,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 48,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "topshoter_no",
     "profile": "youminepie",
     "profileName": "youminepie",
@@ -35416,25 +35435,6 @@
     }
   },
   {
-    "name": "do_worrk",
-    "profile": "hoooleeesheeet_",
-    "profileName": "hoooleeesheeet_",
-    "points": 20500,
-    "gain_24h": 610,
-    "gain_total": 10690,
-    "last_activity": 1796169302000,
-    "events_count": 50,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 48,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "vbake_",
     "profile": "nano_my_banana",
     "profileName": "nano_my_banana",
@@ -35511,25 +35511,6 @@
     }
   },
   {
-    "name": "n0kedleee",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 20420,
-    "gain_24h": 0,
-    "gain_total": 57846,
-    "last_activity": 1796147831000,
-    "events_count": 78,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 75,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "plaguejestersky",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -35542,6 +35523,25 @@
     "breakdown": {
       "Watch": 37,
       "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "n0kedleee",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 20420,
+    "gain_24h": 0,
+    "gain_total": 57846,
+    "last_activity": 1796147831000,
+    "events_count": 78,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 75,
+      "Claim": 3,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -36120,16 +36120,16 @@
   },
   {
     "name": "888gut",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 20160,
     "gain_24h": 0,
-    "gain_total": 2640,
+    "gain_total": 2240,
     "last_activity": 1790746761000,
-    "events_count": 7,
+    "events_count": 5,
     "active_today": false,
     "breakdown": {
-      "Watch": 7,
+      "Watch": 5,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -36234,16 +36234,16 @@
   },
   {
     "name": "888gut",
-    "profile": "flank_man",
-    "profileName": "flank_man",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
     "points": 20160,
     "gain_24h": 0,
-    "gain_total": 2240,
+    "gain_total": 2640,
     "last_activity": 1790746761000,
-    "events_count": 5,
+    "events_count": 7,
     "active_today": false,
     "breakdown": {
-      "Watch": 5,
+      "Watch": 7,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -38020,25 +38020,6 @@
   },
   {
     "name": "emniag",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 19430,
-    "gain_24h": 530,
-    "gain_total": 19420,
-    "last_activity": 1796159852000,
-    "events_count": 61,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 56,
-      "Claim": 5,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "emniag",
     "profile": "egomanyk",
     "profileName": "egomanyk",
     "points": 19430,
@@ -38050,6 +38031,25 @@
     "breakdown": {
       "Watch": 68,
       "Claim": 9,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "emniag",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 19430,
+    "gain_24h": 530,
+    "gain_total": 19420,
+    "last_activity": 1796159852000,
+    "events_count": 61,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 56,
+      "Claim": 5,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -38798,25 +38798,6 @@
     }
   },
   {
-    "name": "terraformer20",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 19050,
-    "gain_24h": 0,
-    "gain_total": 19040,
-    "last_activity": 1796147714000,
-    "events_count": 39,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 39,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sc4p3_fps",
     "profile": "ganja_broker",
     "profileName": "ganja_broker",
@@ -38829,6 +38810,25 @@
     "breakdown": {
       "Watch": 37,
       "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "terraformer20",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 19050,
+    "gain_24h": 0,
+    "gain_total": 19040,
+    "last_activity": 1796147714000,
+    "events_count": 39,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 39,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -40470,25 +40470,6 @@
     }
   },
   {
-    "name": "tdrizzzly",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 17890,
-    "gain_24h": 0,
-    "gain_total": 36570,
-    "last_activity": 1793604126000,
-    "events_count": 91,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 81,
-      "Claim": 9,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sc4p3_fps",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -40503,6 +40484,25 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "tdrizzzly",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 17890,
+    "gain_24h": 0,
+    "gain_total": 36570,
+    "last_activity": 1793604126000,
+    "events_count": 91,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 81,
+      "Claim": 9,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -44479,25 +44479,6 @@
     }
   },
   {
-    "name": "yteddiecolon",
-    "profile": "dsa_hater",
-    "profileName": "dsa_hater",
-    "points": 15660,
-    "gain_24h": 0,
-    "gain_total": 21350,
-    "last_activity": 1796147983000,
-    "events_count": 110,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 110,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "slayer_izaya",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -44512,6 +44493,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "yteddiecolon",
+    "profile": "dsa_hater",
+    "profileName": "dsa_hater",
+    "points": 15660,
+    "gain_24h": 0,
+    "gain_total": 21350,
+    "last_activity": 1796147983000,
+    "events_count": 110,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 110,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -47310,25 +47310,6 @@
     }
   },
   {
-    "name": "hezeclips",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 14610,
-    "gain_24h": 0,
-    "gain_total": 38520,
-    "last_activity": 1793604676000,
-    "events_count": 114,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 102,
-      "Claim": 12,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "saigeybabey",
     "profile": "aethermain7",
     "profileName": "aethermain7",
@@ -47343,6 +47324,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "hezeclips",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 14610,
+    "gain_24h": 0,
+    "gain_total": 38520,
+    "last_activity": 1793604676000,
+    "events_count": 114,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 102,
+      "Claim": 12,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -47614,25 +47614,6 @@
     }
   },
   {
-    "name": "jemplfg",
-    "profile": "done_pata",
-    "profileName": "done_pata",
-    "points": 14520,
-    "gain_24h": 0,
-    "gain_total": 15880,
-    "last_activity": 1796148195000,
-    "events_count": 69,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 67,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "joshltfc",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -47645,6 +47626,25 @@
     "breakdown": {
       "Watch": 44,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "jemplfg",
+    "profile": "done_pata",
+    "profileName": "done_pata",
+    "points": 14520,
+    "gain_24h": 0,
+    "gain_total": 15880,
+    "last_activity": 1796148195000,
+    "events_count": 69,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 67,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 1,
       "Prediction": 0,
@@ -48127,25 +48127,6 @@
     }
   },
   {
-    "name": "faded689",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 14350,
-    "gain_24h": 460,
-    "gain_total": 19990,
-    "last_activity": 1796166157000,
-    "events_count": 59,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 58,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "carno_asada",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -48160,6 +48141,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "faded689",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 14350,
+    "gain_24h": 460,
+    "gain_total": 19990,
+    "last_activity": 1796166157000,
+    "events_count": 59,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 58,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -48849,25 +48849,6 @@
     }
   },
   {
-    "name": "duhsonva",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 14000,
-    "gain_24h": 530,
-    "gain_total": 24310,
-    "last_activity": 1796149989000,
-    "events_count": 51,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 46,
-      "Claim": 5,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "rincewindtgw",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -48882,6 +48863,25 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "duhsonva",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 14000,
+    "gain_24h": 530,
+    "gain_total": 24310,
+    "last_activity": 1796149989000,
+    "events_count": 51,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 46,
+      "Claim": 5,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -50502,25 +50502,6 @@
     }
   },
   {
-    "name": "cato_cm",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
-    "points": 13290,
-    "gain_24h": 70,
-    "gain_total": 10740,
-    "last_activity": 1796150615000,
-    "events_count": 37,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 36,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "babushkaboytv",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -50533,6 +50514,25 @@
     "breakdown": {
       "Watch": 74,
       "Claim": 12,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cato_cm",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
+    "points": 13290,
+    "gain_24h": 70,
+    "gain_total": 10740,
+    "last_activity": 1796150615000,
+    "events_count": 37,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 36,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -50768,6 +50768,25 @@
     }
   },
   {
+    "name": "outlawz_psycho",
+    "profile": "sofakingcoooool",
+    "profileName": "sofakingcoooool",
+    "points": 13188,
+    "gain_24h": 1122,
+    "gain_total": 30098,
+    "last_activity": 1796170689000,
+    "events_count": 54,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 46,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "cato_cm",
     "profile": "restless_rick",
     "profileName": "restless_rick",
@@ -50915,25 +50934,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "outlawz_psycho",
-    "profile": "sofakingcoooool",
-    "profileName": "sofakingcoooool",
-    "points": 13116,
-    "gain_24h": 1050,
-    "gain_total": 30026,
-    "last_activity": 1796170389000,
-    "events_count": 53,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 46,
-      "Claim": 7,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -51642,25 +51642,6 @@
     }
   },
   {
-    "name": "demon1",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 12860,
-    "gain_24h": 260,
-    "gain_total": 13310,
-    "last_activity": 1796148190000,
-    "events_count": 69,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 66,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "baddieblume",
     "profile": "emotional_damage_pro_max",
     "profileName": "emotional_damage_pro_max",
@@ -51691,6 +51672,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 41,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "demon1",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 12860,
+    "gain_24h": 260,
+    "gain_total": 13310,
+    "last_activity": 1796148190000,
+    "events_count": 69,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 66,
       "Claim": 1,
       "Streak": 0,
       "Raid": 2,
@@ -51737,25 +51737,6 @@
     }
   },
   {
-    "name": "original_stump",
-    "profile": "Chodon_Purush",
-    "profileName": "Chodon_Purush",
-    "points": 12830,
-    "gain_24h": 10,
-    "gain_total": 58410,
-    "last_activity": 1796149478000,
-    "events_count": 105,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 94,
-      "Claim": 9,
-      "Streak": 0,
-      "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "yteddiecolon",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -51770,6 +51751,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "original_stump",
+    "profile": "Chodon_Purush",
+    "profileName": "Chodon_Purush",
+    "points": 12830,
+    "gain_24h": 10,
+    "gain_total": 58410,
+    "last_activity": 1796149478000,
+    "events_count": 105,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 94,
+      "Claim": 9,
+      "Streak": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -52459,25 +52459,6 @@
     }
   },
   {
-    "name": "puddin086",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 12500,
-    "gain_24h": 0,
-    "gain_total": 12490,
-    "last_activity": 1796147929000,
-    "events_count": 38,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 38,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "hezeclips",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
@@ -52490,6 +52471,25 @@
     "breakdown": {
       "Watch": 93,
       "Claim": 13,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "puddin086",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 12500,
+    "gain_24h": 0,
+    "gain_total": 12490,
+    "last_activity": 1796147929000,
+    "events_count": 38,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 38,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -52972,25 +52972,6 @@
     }
   },
   {
-    "name": "spysmily",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 12180,
-    "gain_24h": 0,
-    "gain_total": 11920,
-    "last_activity": 1793604694000,
-    "events_count": 25,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 23,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "slayer_izaya",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -53003,6 +52984,25 @@
     "breakdown": {
       "Watch": 47,
       "Claim": 2,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "spysmily",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 12180,
+    "gain_24h": 0,
+    "gain_total": 11920,
+    "last_activity": 1793604694000,
+    "events_count": 25,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 23,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 1,
       "Prediction": 0,
@@ -53200,6 +53200,25 @@
     }
   },
   {
+    "name": "jsaxter",
+    "profile": "mylyfe69",
+    "profileName": "mylyfe69",
+    "points": 12090,
+    "gain_24h": 530,
+    "gain_total": 22660,
+    "last_activity": 1796170595000,
+    "events_count": 80,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 79,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "spysmily",
     "profile": "real_ice77",
     "profileName": "real_ice77",
@@ -53211,6 +53230,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 26,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "jsaxter",
+    "profile": "Vodar_Jol",
+    "profileName": "Vodar_Jol",
+    "points": 12090,
+    "gain_24h": 530,
+    "gain_total": 12070,
+    "last_activity": 1796170595000,
+    "events_count": 57,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 56,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -53364,44 +53402,6 @@
     "breakdown": {
       "Watch": 20,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "jsaxter",
-    "profile": "mylyfe69",
-    "profileName": "mylyfe69",
-    "points": 12030,
-    "gain_24h": 470,
-    "gain_total": 22600,
-    "last_activity": 1796170291000,
-    "events_count": 79,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 79,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "jsaxter",
-    "profile": "Vodar_Jol",
-    "profileName": "Vodar_Jol",
-    "points": 12030,
-    "gain_24h": 470,
-    "gain_total": 12010,
-    "last_activity": 1796170291000,
-    "events_count": 56,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 56,
-      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -53599,25 +53599,6 @@
     }
   },
   {
-    "name": "reyou67",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 11890,
-    "gain_24h": 0,
-    "gain_total": 25990,
-    "last_activity": 1796147775000,
-    "events_count": 69,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 69,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "itzmelloncs",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -53630,6 +53611,25 @@
     "breakdown": {
       "Watch": 66,
       "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "reyou67",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 11890,
+    "gain_24h": 0,
+    "gain_total": 25990,
+    "last_activity": 1796147775000,
+    "events_count": 69,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 69,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -54891,25 +54891,6 @@
     }
   },
   {
-    "name": "benadyl",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 11190,
-    "gain_24h": 0,
-    "gain_total": 16140,
-    "last_activity": 1796148056000,
-    "events_count": 21,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 21,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "spysmily",
     "profile": "dsa_hater",
     "profileName": "dsa_hater",
@@ -54929,20 +54910,20 @@
     }
   },
   {
-    "name": "battlecorgiiii",
+    "name": "benadyl",
     "profile": "godzilloaa",
     "profileName": "godzilloaa",
-    "points": 11180,
+    "points": 11190,
     "gain_24h": 0,
-    "gain_total": 46150,
-    "last_activity": 1796147659000,
-    "events_count": 117,
+    "gain_total": 16140,
+    "last_activity": 1796148056000,
+    "events_count": 21,
     "active_today": true,
     "breakdown": {
-      "Watch": 113,
-      "Claim": 3,
+      "Watch": 21,
+      "Claim": 0,
       "Streak": 0,
-      "Raid": 1,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -54981,6 +54962,25 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "battlecorgiiii",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 11180,
+    "gain_24h": 0,
+    "gain_total": 46150,
+    "last_activity": 1796147659000,
+    "events_count": 117,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 113,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -55575,25 +55575,6 @@
     }
   },
   {
-    "name": "benadyl",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
-    "points": 10890,
-    "gain_24h": 0,
-    "gain_total": 10880,
-    "last_activity": 1796147878000,
-    "events_count": 25,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "cobeano_",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -55606,6 +55587,25 @@
     "breakdown": {
       "Watch": 42,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "benadyl",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
+    "points": 10890,
+    "gain_24h": 0,
+    "gain_total": 10880,
+    "last_activity": 1796147878000,
+    "events_count": 25,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 24,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -55784,25 +55784,6 @@
     }
   },
   {
-    "name": "carno_asada",
-    "profile": "emotional_damage_pro_max",
-    "profileName": "emotional_damage_pro_max",
-    "points": 10820,
-    "gain_24h": 0,
-    "gain_total": 31432,
-    "last_activity": 1796147830000,
-    "events_count": 66,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 66,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "puddin086",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -55814,6 +55795,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 37,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "carno_asada",
+    "profile": "emotional_damage_pro_max",
+    "profileName": "emotional_damage_pro_max",
+    "points": 10820,
+    "gain_24h": 0,
+    "gain_total": 31432,
+    "last_activity": 1796147830000,
+    "events_count": 66,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 66,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -56279,25 +56279,6 @@
   },
   {
     "name": "flapflap00",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 10580,
-    "gain_24h": 0,
-    "gain_total": 140,
-    "last_activity": 1790829061000,
-    "events_count": 8,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 8,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flapflap00",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 10580,
@@ -56308,6 +56289,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 6,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "flapflap00",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 10580,
+    "gain_24h": 0,
+    "gain_total": 140,
+    "last_activity": 1790829061000,
+    "events_count": 8,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 8,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -56772,25 +56772,6 @@
     }
   },
   {
-    "name": "leenlx",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 10500,
-    "gain_24h": 720,
-    "gain_total": 10240,
-    "last_activity": 1796152599000,
-    "events_count": 38,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 37,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "flapflap00",
     "profile": "alphazeta111",
     "profileName": "alphazeta111",
@@ -56824,6 +56805,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "leenlx",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 10500,
+    "gain_24h": 720,
+    "gain_total": 10240,
+    "last_activity": 1796152599000,
+    "events_count": 38,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 37,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -57114,25 +57114,6 @@
     }
   },
   {
-    "name": "flapflap00",
-    "profile": "dsa_hater",
-    "profileName": "dsa_hater",
-    "points": 10430,
-    "gain_24h": 0,
-    "gain_total": 280,
-    "last_activity": 1791985569000,
-    "events_count": 36,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 36,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sloptv__",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -57145,6 +57126,25 @@
     "breakdown": {
       "Watch": 36,
       "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "flapflap00",
+    "profile": "dsa_hater",
+    "profileName": "dsa_hater",
+    "points": 10430,
+    "gain_24h": 0,
+    "gain_total": 280,
+    "last_activity": 1791985569000,
+    "events_count": 36,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 36,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -57646,25 +57646,6 @@
     }
   },
   {
-    "name": "therealtae22",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 10200,
-    "gain_24h": 0,
-    "gain_total": 9940,
-    "last_activity": 1796148053000,
-    "events_count": 38,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 38,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "wockhardtxx",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -57698,6 +57679,25 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "therealtae22",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 10200,
+    "gain_24h": 0,
+    "gain_total": 9940,
+    "last_activity": 1796148053000,
+    "events_count": 38,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 38,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -58292,6 +58292,25 @@
     }
   },
   {
+    "name": "fermboss0",
+    "profile": "aloneyexe",
+    "profileName": "aloneyexe",
+    "points": 10030,
+    "gain_24h": 0,
+    "gain_total": 39330,
+    "last_activity": 1793604692000,
+    "events_count": 61,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 59,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "kopykev",
     "profile": "godzilloaa",
     "profileName": "godzilloaa",
@@ -58323,25 +58342,6 @@
     "breakdown": {
       "Watch": 37,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "fermboss0",
-    "profile": "aloneyexe",
-    "profileName": "aloneyexe",
-    "points": 10030,
-    "gain_24h": 0,
-    "gain_total": 39330,
-    "last_activity": 1793604692000,
-    "events_count": 61,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 59,
-      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -58444,25 +58444,6 @@
     }
   },
   {
-    "name": "estoniaman",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 9960,
-    "gain_24h": 770,
-    "gain_total": 9950,
-    "last_activity": 1796156543000,
-    "events_count": 29,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 25,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "demon1",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -58477,6 +58458,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "estoniaman",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 9960,
+    "gain_24h": 770,
+    "gain_total": 9950,
+    "last_activity": 1796156543000,
+    "events_count": 29,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 25,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -60097,6 +60097,25 @@
     }
   },
   {
+    "name": "jsaxter",
+    "profile": "done_pata",
+    "profileName": "done_pata",
+    "points": 9210,
+    "gain_24h": 470,
+    "gain_total": 9230,
+    "last_activity": 1796170441000,
+    "events_count": 65,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 64,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "nickkehh",
     "profile": "youminepie",
     "profileName": "youminepie",
@@ -60154,25 +60173,6 @@
     }
   },
   {
-    "name": "zobstan",
-    "profile": "dsa_hater",
-    "profileName": "dsa_hater",
-    "points": 9160,
-    "gain_24h": 0,
-    "gain_total": 7870,
-    "last_activity": 1796148235000,
-    "events_count": 39,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 39,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "andres_3197",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -60185,6 +60185,25 @@
     "breakdown": {
       "Watch": 67,
       "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "zobstan",
+    "profile": "dsa_hater",
+    "profileName": "dsa_hater",
+    "points": 9160,
+    "gain_24h": 0,
+    "gain_total": 7870,
+    "last_activity": 1796148235000,
+    "events_count": 39,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 39,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -60222,25 +60241,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 29,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "jsaxter",
-    "profile": "done_pata",
-    "profileName": "done_pata",
-    "points": 9150,
-    "gain_24h": 410,
-    "gain_total": 9170,
-    "last_activity": 1796169806000,
-    "events_count": 63,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 63,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -60325,25 +60325,6 @@
     }
   },
   {
-    "name": "huffalispuffalis",
-    "profile": "done_pata",
-    "profileName": "done_pata",
-    "points": 9120,
-    "gain_24h": 360,
-    "gain_total": 11100,
-    "last_activity": 1796157194000,
-    "events_count": 44,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 44,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "mavietoria",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -60356,6 +60337,25 @@
     "breakdown": {
       "Watch": 39,
       "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "huffalispuffalis",
+    "profile": "done_pata",
+    "profileName": "done_pata",
+    "points": 9120,
+    "gain_24h": 360,
+    "gain_total": 11100,
+    "last_activity": 1796157194000,
+    "events_count": 44,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 44,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -60553,25 +60553,6 @@
     }
   },
   {
-    "name": "skytookie",
-    "profile": "emotional_damage_pro_max",
-    "profileName": "emotional_damage_pro_max",
-    "points": 9060,
-    "gain_24h": 0,
-    "gain_total": 29050,
-    "last_activity": 1793604410000,
-    "events_count": 61,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 60,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "kopykev",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -60586,6 +60567,25 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "skytookie",
+    "profile": "emotional_damage_pro_max",
+    "profileName": "emotional_damage_pro_max",
+    "points": 9060,
+    "gain_24h": 0,
+    "gain_total": 29050,
+    "last_activity": 1793604410000,
+    "events_count": 61,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 60,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -62016,25 +62016,6 @@
     }
   },
   {
-    "name": "akane_zero",
-    "profile": "done_pata",
-    "profileName": "done_pata",
-    "points": 8650,
-    "gain_24h": 0,
-    "gain_total": 1340,
-    "last_activity": 1796147605000,
-    "events_count": 18,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 16,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "beastnamedjon",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -62049,6 +62030,25 @@
       "Claim": 8,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "akane_zero",
+    "profile": "done_pata",
+    "profileName": "done_pata",
+    "points": 8650,
+    "gain_24h": 0,
+    "gain_total": 1340,
+    "last_activity": 1796147605000,
+    "events_count": 18,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 16,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -62434,25 +62434,6 @@
     }
   },
   {
-    "name": "the_office_nerd",
-    "profile": "emotional_damage_pro_max",
-    "profileName": "emotional_damage_pro_max",
-    "points": 8560,
-    "gain_24h": 0,
-    "gain_total": 38440,
-    "last_activity": 1796147826000,
-    "events_count": 74,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 74,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "dotmalibu",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -62464,6 +62445,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 34,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "the_office_nerd",
+    "profile": "emotional_damage_pro_max",
+    "profileName": "emotional_damage_pro_max",
+    "points": 8560,
+    "gain_24h": 0,
+    "gain_total": 38440,
+    "last_activity": 1796147826000,
+    "events_count": 74,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 74,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -63099,25 +63099,6 @@
     }
   },
   {
-    "name": "leenlx",
-    "profile": "egomanyk",
-    "profileName": "egomanyk",
-    "points": 8360,
-    "gain_24h": 720,
-    "gain_total": 8100,
-    "last_activity": 1796152599000,
-    "events_count": 42,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 40,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "bonda13",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -63132,6 +63113,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "leenlx",
+    "profile": "egomanyk",
+    "profileName": "egomanyk",
+    "points": 8360,
+    "gain_24h": 720,
+    "gain_total": 8100,
+    "last_activity": 1796152599000,
+    "events_count": 42,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 40,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -64448,25 +64448,6 @@
     }
   },
   {
-    "name": "oskuld666",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 7980,
-    "gain_24h": 0,
-    "gain_total": 4050,
-    "last_activity": 1796147833000,
-    "events_count": 18,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 17,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "anonymousashlar",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
@@ -64481,6 +64462,25 @@
       "Claim": 14,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "oskuld666",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 7980,
+    "gain_24h": 0,
+    "gain_total": 4050,
+    "last_activity": 1796147833000,
+    "events_count": 18,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 17,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -64904,25 +64904,6 @@
     }
   },
   {
-    "name": "doctahdray",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 7850,
-    "gain_24h": 0,
-    "gain_total": 7140,
-    "last_activity": 1796148048000,
-    "events_count": 11,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 11,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "flipnekotv",
     "profile": "dsa_hater",
     "profileName": "dsa_hater",
@@ -64935,6 +64916,25 @@
     "breakdown": {
       "Watch": 85,
       "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "doctahdray",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 7850,
+    "gain_24h": 0,
+    "gain_total": 7140,
+    "last_activity": 1796148048000,
+    "events_count": 11,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 11,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -66824,25 +66824,6 @@
   },
   {
     "name": "ironmancarter",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 7360,
-    "gain_24h": 0,
-    "gain_total": 18830,
-    "last_activity": 1796148197000,
-    "events_count": 35,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 35,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "ironmancarter",
     "profile": "egomanyk",
     "profileName": "egomanyk",
     "points": 7360,
@@ -66853,6 +66834,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 34,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "ironmancarter",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 7360,
+    "gain_24h": 0,
+    "gain_total": 18830,
+    "last_activity": 1796148197000,
+    "events_count": 35,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 35,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -67165,25 +67165,6 @@
     }
   },
   {
-    "name": "cvrsify",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
-    "points": 7270,
-    "gain_24h": 0,
-    "gain_total": 8980,
-    "last_activity": 1796147594000,
-    "events_count": 40,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 39,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "therealtae22",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -67198,6 +67179,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cvrsify",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
+    "points": 7270,
+    "gain_24h": 0,
+    "gain_total": 8980,
+    "last_activity": 1796147594000,
+    "events_count": 40,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 39,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -68686,25 +68686,6 @@
   },
   {
     "name": "cozy030",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 6820,
-    "gain_24h": 0,
-    "gain_total": 1360,
-    "last_activity": 1790667427000,
-    "events_count": 6,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 6,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cozy030",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 6820,
@@ -68715,6 +68696,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 4,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cozy030",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 6820,
+    "gain_24h": 0,
+    "gain_total": 1360,
+    "last_activity": 1790667427000,
+    "events_count": 6,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 6,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -68837,44 +68837,6 @@
     }
   },
   {
-    "name": "lymegreentv",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 6790,
-    "gain_24h": 0,
-    "gain_total": 6220,
-    "last_activity": 1793606674000,
-    "events_count": 25,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 25,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "alexnoclip",
-    "profile": "Chodon_Purush",
-    "profileName": "Chodon_Purush",
-    "points": 6790,
-    "gain_24h": 0,
-    "gain_total": 5980,
-    "last_activity": 1793604209000,
-    "events_count": 30,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 30,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "abyzou",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -68905,6 +68867,44 @@
     "active_today": true,
     "breakdown": {
       "Watch": 41,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "alexnoclip",
+    "profile": "Chodon_Purush",
+    "profileName": "Chodon_Purush",
+    "points": 6790,
+    "gain_24h": 0,
+    "gain_total": 5980,
+    "last_activity": 1793604209000,
+    "events_count": 30,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 30,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "lymegreentv",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 6790,
+    "gain_24h": 0,
+    "gain_total": 6220,
+    "last_activity": 1793606674000,
+    "events_count": 25,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 25,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -69693,16 +69693,16 @@
   },
   {
     "name": "jetersold",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 6580,
     "gain_24h": 0,
-    "gain_total": 5140,
+    "gain_total": 5980,
     "last_activity": 1790667359000,
-    "events_count": 5,
+    "events_count": 4,
     "active_today": false,
     "breakdown": {
-      "Watch": 5,
+      "Watch": 4,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -69826,16 +69826,16 @@
   },
   {
     "name": "jetersold",
-    "profile": "flank_man",
-    "profileName": "flank_man",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
     "points": 6580,
     "gain_24h": 0,
-    "gain_total": 5980,
+    "gain_total": 5140,
     "last_activity": 1790667359000,
-    "events_count": 4,
+    "events_count": 5,
     "active_today": false,
     "breakdown": {
-      "Watch": 4,
+      "Watch": 5,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -70756,25 +70756,6 @@
     }
   },
   {
-    "name": "betrigan",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 6350,
-    "gain_24h": 0,
-    "gain_total": 50422,
-    "last_activity": 1796147708000,
-    "events_count": 69,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 69,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "chawndo",
     "profile": "emotional_damage_pro_max",
     "profileName": "emotional_damage_pro_max",
@@ -70787,6 +70768,25 @@
     "breakdown": {
       "Watch": 77,
       "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "betrigan",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 6350,
+    "gain_24h": 0,
+    "gain_total": 50422,
+    "last_activity": 1796147708000,
+    "events_count": 69,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 69,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -71554,25 +71554,6 @@
     }
   },
   {
-    "name": "efohitemdown",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 6180,
-    "gain_24h": 0,
-    "gain_total": 6170,
-    "last_activity": 1793563541000,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "moroccan789",
     "profile": "dsa_hater",
     "profileName": "dsa_hater",
@@ -71584,6 +71565,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 18,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "efohitemdown",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 6180,
+    "gain_24h": 0,
+    "gain_total": 6170,
+    "last_activity": 1793563541000,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -71935,25 +71935,6 @@
   },
   {
     "name": "cheapgp",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 6082,
-    "gain_24h": 0,
-    "gain_total": 1124,
-    "last_activity": 1790667374000,
-    "events_count": 6,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 6,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cheapgp",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 6082,
@@ -71964,6 +71945,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 4,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cheapgp",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 6082,
+    "gain_24h": 0,
+    "gain_total": 1124,
+    "last_activity": 1790667374000,
+    "events_count": 6,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 6,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -72314,25 +72314,6 @@
     }
   },
   {
-    "name": "moroccan789",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 6020,
-    "gain_24h": 0,
-    "gain_total": 6010,
-    "last_activity": 1793604759000,
-    "events_count": 20,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 20,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "advrse_",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -72366,6 +72347,25 @@
       "Claim": 8,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "moroccan789",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 6020,
+    "gain_24h": 0,
+    "gain_total": 6010,
+    "last_activity": 1793604759000,
+    "events_count": 20,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 20,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -73302,25 +73302,6 @@
     }
   },
   {
-    "name": "krayyzzee",
-    "profile": "emotional_damage_pro_max",
-    "profileName": "emotional_damage_pro_max",
-    "points": 5850,
-    "gain_24h": 790,
-    "gain_total": 5840,
-    "last_activity": 1796157917000,
-    "events_count": 67,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 61,
-      "Claim": 6,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "doxlet",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -73333,6 +73314,25 @@
     "breakdown": {
       "Watch": 25,
       "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "krayyzzee",
+    "profile": "emotional_damage_pro_max",
+    "profileName": "emotional_damage_pro_max",
+    "points": 5850,
+    "gain_24h": 790,
+    "gain_total": 5840,
+    "last_activity": 1796157917000,
+    "events_count": 67,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 61,
+      "Claim": 6,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -73948,25 +73948,6 @@
     }
   },
   {
-    "name": "krypticvipex",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 5690,
-    "gain_24h": 0,
-    "gain_total": 5680,
-    "last_activity": 1793604506000,
-    "events_count": 28,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 28,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "ironmancarter",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -73978,6 +73959,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 40,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "krypticvipex",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 5690,
+    "gain_24h": 0,
+    "gain_total": 5680,
+    "last_activity": 1793604506000,
+    "events_count": 28,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 28,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -74347,25 +74347,6 @@
     }
   },
   {
-    "name": "b7nnzy",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 5640,
-    "gain_24h": 0,
-    "gain_total": 5300,
-    "last_activity": 1793604121000,
-    "events_count": 29,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 29,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "kiid2xx",
     "profile": "ganja_broker",
     "profileName": "ganja_broker",
@@ -74378,6 +74359,25 @@
     "breakdown": {
       "Watch": 61,
       "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "b7nnzy",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 5640,
+    "gain_24h": 0,
+    "gain_total": 5300,
+    "last_activity": 1793604121000,
+    "events_count": 29,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 29,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -74689,25 +74689,6 @@
     }
   },
   {
-    "name": "blakkghostcs",
-    "profile": "egomanyk",
-    "profileName": "egomanyk",
-    "points": 5550,
-    "gain_24h": 0,
-    "gain_total": 4900,
-    "last_activity": 1793604580000,
-    "events_count": 27,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 27,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "zobstan",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -74738,6 +74719,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 37,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "blakkghostcs",
+    "profile": "egomanyk",
+    "profileName": "egomanyk",
+    "points": 5550,
+    "gain_24h": 0,
+    "gain_total": 4900,
+    "last_activity": 1793604580000,
+    "events_count": 27,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 27,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -75791,25 +75791,6 @@
     }
   },
   {
-    "name": "glitchie__",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 5320,
-    "gain_24h": 0,
-    "gain_total": 5300,
-    "last_activity": 1793604567000,
-    "events_count": 25,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 25,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "doctahdray",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -75840,6 +75821,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 26,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "glitchie__",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 5320,
+    "gain_24h": 0,
+    "gain_total": 5300,
+    "last_activity": 1793604567000,
+    "events_count": 25,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 25,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -76266,25 +76266,6 @@
     }
   },
   {
-    "name": "doxlet",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 5230,
-    "gain_24h": 0,
-    "gain_total": 4960,
-    "last_activity": 1793604725000,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "krypticvipex",
     "profile": "egomanyk",
     "profileName": "egomanyk",
@@ -76296,6 +76277,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "doxlet",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 5230,
+    "gain_24h": 0,
+    "gain_total": 4960,
+    "last_activity": 1793604725000,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -76646,6 +76646,25 @@
     }
   },
   {
+    "name": "flapflap00",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 5120,
+    "gain_24h": 0,
+    "gain_total": 2230,
+    "last_activity": 1791985565000,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "syntaxidermy_",
     "profile": "alphazeta111",
     "profileName": "alphazeta111",
@@ -76695,25 +76714,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 36,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flapflap00",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 5120,
-    "gain_24h": 0,
-    "gain_total": 2230,
-    "last_activity": 1791985565000,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -77406,25 +77406,6 @@
     }
   },
   {
-    "name": "sqweagy",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 5020,
-    "gain_24h": 0,
-    "gain_total": 4140,
-    "last_activity": 1793604605000,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "therealkhilo",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
@@ -77455,6 +77436,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 35,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sqweagy",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 5020,
+    "gain_24h": 0,
+    "gain_total": 4140,
+    "last_activity": 1793604605000,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -78888,6 +78888,25 @@
     }
   },
   {
+    "name": "bartybigboi",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 4670,
+    "gain_24h": 0,
+    "gain_total": 3630,
+    "last_activity": 1796147823000,
+    "events_count": 13,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 13,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "kiid2xx",
     "profile": "aethermain7",
     "profileName": "aethermain7",
@@ -78938,25 +78957,6 @@
     "breakdown": {
       "Watch": 10,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bartybigboi",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 4670,
-    "gain_24h": 0,
-    "gain_total": 3630,
-    "last_activity": 1796147823000,
-    "events_count": 13,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 13,
-      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -80142,25 +80142,6 @@
     }
   },
   {
-    "name": "thegoldenboyshow_",
-    "profile": "dsa_hater",
-    "profileName": "dsa_hater",
-    "points": 4470,
-    "gain_24h": 0,
-    "gain_total": 8950,
-    "last_activity": 1793348395000,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 22,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "arv1xi",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -80173,6 +80154,25 @@
     "breakdown": {
       "Watch": 37,
       "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "thegoldenboyshow_",
+    "profile": "dsa_hater",
+    "profileName": "dsa_hater",
+    "points": 4470,
+    "gain_24h": 0,
+    "gain_total": 8950,
+    "last_activity": 1793348395000,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 22,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -81700,25 +81700,6 @@
     }
   },
   {
-    "name": "sadgirlgaymer",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 4110,
-    "gain_24h": 0,
-    "gain_total": 6040,
-    "last_activity": 1793604060000,
-    "events_count": 51,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 51,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sqweagy",
     "profile": "dsa_hater",
     "profileName": "dsa_hater",
@@ -81730,6 +81711,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 19,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sadgirlgaymer",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 4110,
+    "gain_24h": 0,
+    "gain_total": 6040,
+    "last_activity": 1793604060000,
+    "events_count": 51,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 51,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -82175,25 +82175,6 @@
     }
   },
   {
-    "name": "sammymedows",
-    "profile": "aloneyexe",
-    "profileName": "aloneyexe",
-    "points": 4050,
-    "gain_24h": 0,
-    "gain_total": 4340,
-    "last_activity": 1796147764000,
-    "events_count": 43,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 43,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "krypticvipex",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -82205,6 +82186,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sammymedows",
+    "profile": "aloneyexe",
+    "profileName": "aloneyexe",
+    "points": 4050,
+    "gain_24h": 0,
+    "gain_total": 4340,
+    "last_activity": 1796147764000,
+    "events_count": 43,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 43,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -82251,25 +82251,6 @@
     }
   },
   {
-    "name": "spitafexcs",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 4030,
-    "gain_24h": 470,
-    "gain_total": 1390,
-    "last_activity": 1796151208000,
-    "events_count": 13,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 13,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sqweagy",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -82281,6 +82262,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "spitafexcs",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 4030,
+    "gain_24h": 470,
+    "gain_total": 1390,
+    "last_activity": 1796151208000,
+    "events_count": 13,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 13,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -82536,20 +82536,20 @@
     }
   },
   {
-    "name": "wilsonnr1",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "name": "kookiekiku",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 3950,
-    "gain_24h": 460,
-    "gain_total": 9180,
-    "last_activity": 1796148273000,
-    "events_count": 41,
-    "active_today": true,
+    "gain_24h": 0,
+    "gain_total": 4670,
+    "last_activity": 1793604760000,
+    "events_count": 45,
+    "active_today": false,
     "breakdown": {
-      "Watch": 40,
-      "Claim": 1,
+      "Watch": 44,
+      "Claim": 0,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -82593,20 +82593,20 @@
     }
   },
   {
-    "name": "kookiekiku",
-    "profile": "flank_man",
-    "profileName": "flank_man",
+    "name": "wilsonnr1",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
     "points": 3950,
-    "gain_24h": 0,
-    "gain_total": 4670,
-    "last_activity": 1793604760000,
-    "events_count": 45,
-    "active_today": false,
+    "gain_24h": 460,
+    "gain_total": 9180,
+    "last_activity": 1796148273000,
+    "events_count": 41,
+    "active_today": true,
     "breakdown": {
-      "Watch": 44,
-      "Claim": 0,
+      "Watch": 40,
+      "Claim": 1,
       "Streak": 0,
-      "Raid": 1,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -83183,25 +83183,6 @@
   },
   {
     "name": "evokeddd",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 3860,
-    "gain_24h": 0,
-    "gain_total": 2290,
-    "last_activity": 1790667434000,
-    "events_count": 7,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 7,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "evokeddd",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 3860,
@@ -83231,6 +83212,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 35,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "evokeddd",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 3860,
+    "gain_24h": 0,
+    "gain_total": 2290,
+    "last_activity": 1790667434000,
+    "events_count": 7,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 7,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -85197,25 +85197,6 @@
   },
   {
     "name": "humzazx",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 3410,
-    "gain_24h": 0,
-    "gain_total": 1370,
-    "last_activity": 1790667441000,
-    "events_count": 5,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 5,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "humzazx",
     "profile": "aethermain7",
     "profileName": "aethermain7",
     "points": 3410,
@@ -85245,6 +85226,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 33,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "humzazx",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 3410,
+    "gain_24h": 0,
+    "gain_total": 1370,
+    "last_activity": 1790667441000,
+    "events_count": 5,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 5,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -86317,6 +86317,25 @@
     }
   },
   {
+    "name": "ninjanelo",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 3150,
+    "gain_24h": 0,
+    "gain_total": 3720,
+    "last_activity": 1793604405000,
+    "events_count": 62,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 59,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "mrbunnyelite",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
@@ -86350,25 +86369,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "ninjanelo",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 3150,
-    "gain_24h": 0,
-    "gain_total": 3720,
-    "last_activity": 1793604405000,
-    "events_count": 62,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 59,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -86697,25 +86697,6 @@
     }
   },
   {
-    "name": "erzadray1",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 3100,
-    "gain_24h": 0,
-    "gain_total": 3090,
-    "last_activity": 1793604193000,
-    "events_count": 25,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 25,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "zenny",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -86746,6 +86727,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 12,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "erzadray1",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 3100,
+    "gain_24h": 0,
+    "gain_total": 3090,
+    "last_activity": 1793604193000,
+    "events_count": 25,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 25,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -87020,25 +87020,6 @@
     }
   },
   {
-    "name": "do_worrk",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 3040,
-    "gain_24h": 460,
-    "gain_total": 5210,
-    "last_activity": 1796167236000,
-    "events_count": 31,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 30,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "nditto",
     "profile": "alphazeta111",
     "profileName": "alphazeta111",
@@ -87051,6 +87032,25 @@
     "breakdown": {
       "Watch": 12,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "do_worrk",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 3040,
+    "gain_24h": 460,
+    "gain_total": 5210,
+    "last_activity": 1796167236000,
+    "events_count": 31,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 30,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -87837,25 +87837,6 @@
     }
   },
   {
-    "name": "bartybigboi",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 2880,
-    "gain_24h": 0,
-    "gain_total": 2050,
-    "last_activity": 1796148028000,
-    "events_count": 12,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 12,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "puddin086",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
@@ -87886,6 +87867,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 56,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "bartybigboi",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 2880,
+    "gain_24h": 0,
+    "gain_total": 2050,
+    "last_activity": 1796148028000,
+    "events_count": 12,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 12,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -88369,6 +88369,25 @@
     }
   },
   {
+    "name": "gaxlab_",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
+    "points": 2800,
+    "gain_24h": 0,
+    "gain_total": 2050,
+    "last_activity": 1793604755000,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "slashthehvy1",
     "profile": "godzilloaa",
     "profileName": "godzilloaa",
@@ -88399,25 +88418,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 11,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "gaxlab_",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
-    "points": 2800,
-    "gain_24h": 0,
-    "gain_total": 2050,
-    "last_activity": 1793604755000,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -88597,25 +88597,6 @@
     }
   },
   {
-    "name": "dirkdontlose",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 2760,
-    "gain_24h": 0,
-    "gain_total": 10750,
-    "last_activity": 1793604122000,
-    "events_count": 29,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 29,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "puddin086",
     "profile": "emotional_damage_pro_max",
     "profileName": "emotional_damage_pro_max",
@@ -88627,6 +88608,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 34,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "dirkdontlose",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 2760,
+    "gain_24h": 0,
+    "gain_total": 10750,
+    "last_activity": 1793604122000,
+    "events_count": 29,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 29,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -89509,25 +89509,6 @@
     }
   },
   {
-    "name": "nditto",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 2590,
-    "gain_24h": 0,
-    "gain_total": 920,
-    "last_activity": 1796147843000,
-    "events_count": 11,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 11,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "pricolacc",
     "profile": "ganja_broker",
     "profileName": "ganja_broker",
@@ -89539,6 +89520,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 16,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "nditto",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 2590,
+    "gain_24h": 0,
+    "gain_total": 920,
+    "last_activity": 1796147843000,
+    "events_count": 11,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 11,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -89643,6 +89643,25 @@
   },
   {
     "name": "mimosa",
+    "profile": "dsa_hater",
+    "profileName": "dsa_hater",
+    "points": 2580,
+    "gain_24h": 0,
+    "gain_total": 1840,
+    "last_activity": 1796148045000,
+    "events_count": 12,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 12,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "mimosa",
     "profile": "godzilloaa",
     "profileName": "godzilloaa",
     "points": 2580,
@@ -89672,25 +89691,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 22,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "mimosa",
-    "profile": "dsa_hater",
-    "profileName": "dsa_hater",
-    "points": 2580,
-    "gain_24h": 0,
-    "gain_total": 1840,
-    "last_activity": 1796148045000,
-    "events_count": 12,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 12,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -89775,18 +89775,18 @@
     }
   },
   {
-    "name": "baconsbeta",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "name": "mimosa",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 2570,
     "gain_24h": 0,
-    "gain_total": 7980,
-    "last_activity": 1793604774000,
-    "events_count": 55,
-    "active_today": false,
+    "gain_total": 1840,
+    "last_activity": 1796147934000,
+    "events_count": 12,
+    "active_today": true,
     "breakdown": {
-      "Watch": 54,
-      "Claim": 1,
+      "Watch": 12,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -89832,18 +89832,18 @@
     }
   },
   {
-    "name": "mimosa",
-    "profile": "flank_man",
-    "profileName": "flank_man",
+    "name": "baconsbeta",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
     "points": 2570,
     "gain_24h": 0,
-    "gain_total": 1840,
-    "last_activity": 1796147934000,
-    "events_count": 12,
-    "active_today": true,
+    "gain_total": 7980,
+    "last_activity": 1793604774000,
+    "events_count": 55,
+    "active_today": false,
     "breakdown": {
-      "Watch": 12,
-      "Claim": 0,
+      "Watch": 54,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -91258,25 +91258,6 @@
   },
   {
     "name": "respawn_verified",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 2340,
-    "gain_24h": 0,
-    "gain_total": 2330,
-    "last_activity": 1793604674000,
-    "events_count": 21,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 20,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "respawn_verified",
     "profile": "egomanyk",
     "profileName": "egomanyk",
     "points": 2340,
@@ -91287,6 +91268,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 18,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "respawn_verified",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 2340,
+    "gain_24h": 0,
+    "gain_total": 2330,
+    "last_activity": 1793604674000,
+    "events_count": 21,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 20,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -91428,25 +91428,6 @@
     }
   },
   {
-    "name": "therealtae22",
-    "profile": "Chodon_Purush",
-    "profileName": "Chodon_Purush",
-    "points": 2310,
-    "gain_24h": 0,
-    "gain_total": 2450,
-    "last_activity": 1796147717000,
-    "events_count": 41,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 41,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "b7nnzy",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -91466,6 +91447,25 @@
     }
   },
   {
+    "name": "therealtae22",
+    "profile": "Chodon_Purush",
+    "profileName": "Chodon_Purush",
+    "points": 2310,
+    "gain_24h": 0,
+    "gain_total": 2450,
+    "last_activity": 1796147717000,
+    "events_count": 41,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 41,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "jetersold",
     "profile": "truck_me1",
     "profileName": "truck_me1",
@@ -91477,25 +91477,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 34,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "shawthaking",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 2300,
-    "gain_24h": 0,
-    "gain_total": 2290,
-    "last_activity": 1793604766000,
-    "events_count": 21,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 21,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -91553,6 +91534,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 34,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "shawthaking",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 2300,
+    "gain_24h": 0,
+    "gain_total": 2290,
+    "last_activity": 1793604766000,
+    "events_count": 21,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 21,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -93024,25 +93024,6 @@
     }
   },
   {
-    "name": "mimosa",
-    "profile": "egomanyk",
-    "profileName": "egomanyk",
-    "points": 2130,
-    "gain_24h": 0,
-    "gain_total": 1740,
-    "last_activity": 1796148139000,
-    "events_count": 12,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 12,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "dirkdontlose",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -93073,6 +93054,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 17,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "mimosa",
+    "profile": "egomanyk",
+    "profileName": "egomanyk",
+    "points": 2130,
+    "gain_24h": 0,
+    "gain_total": 1740,
+    "last_activity": 1796148139000,
+    "events_count": 12,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 12,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -93214,25 +93214,6 @@
     }
   },
   {
-    "name": "dirkdontlose",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
-    "points": 2120,
-    "gain_24h": 0,
-    "gain_total": 2110,
-    "last_activity": 1793604670000,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "zenny",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -93244,6 +93225,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 31,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "dirkdontlose",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
+    "points": 2120,
+    "gain_24h": 0,
+    "gain_total": 2110,
+    "last_activity": 1793604670000,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -93803,13 +93803,13 @@
     }
   },
   {
-    "name": "shawthaking",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
+    "name": "respawn_verified",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 2050,
     "gain_24h": 0,
     "gain_total": 2040,
-    "last_activity": 1793604754000,
+    "last_activity": 1793604440000,
     "events_count": 20,
     "active_today": false,
     "breakdown": {
@@ -93822,13 +93822,13 @@
     }
   },
   {
-    "name": "respawn_verified",
-    "profile": "flank_man",
-    "profileName": "flank_man",
+    "name": "shawthaking",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
     "points": 2050,
     "gain_24h": 0,
     "gain_total": 2040,
-    "last_activity": 1793604440000,
+    "last_activity": 1793604754000,
     "events_count": 20,
     "active_today": false,
     "breakdown": {
@@ -94468,25 +94468,6 @@
     }
   },
   {
-    "name": "nbkguapo",
-    "profile": "Chodon_Purush",
-    "profileName": "Chodon_Purush",
-    "points": 1950,
-    "gain_24h": 250,
-    "gain_total": 5250,
-    "last_activity": 1796148224000,
-    "events_count": 70,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 66,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 3,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "saturn_720",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -94501,6 +94482,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "nbkguapo",
+    "profile": "Chodon_Purush",
+    "profileName": "Chodon_Purush",
+    "points": 1950,
+    "gain_24h": 250,
+    "gain_total": 5250,
+    "last_activity": 1796148224000,
+    "events_count": 70,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 66,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 3,
       "Prediction": 0,
       "Other": 0
     }
@@ -94810,25 +94810,6 @@
     }
   },
   {
-    "name": "smgemega",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 1900,
-    "gain_24h": 0,
-    "gain_total": 1890,
-    "last_activity": 1793604124000,
-    "events_count": 28,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 28,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "whoiskillrob",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
@@ -94859,6 +94840,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 12,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "smgemega",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 1900,
+    "gain_24h": 0,
+    "gain_total": 1890,
+    "last_activity": 1793604124000,
+    "events_count": 28,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 28,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -95931,25 +95931,6 @@
     }
   },
   {
-    "name": "jolyhype",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 1660,
-    "gain_24h": 0,
-    "gain_total": 1400,
-    "last_activity": 1791985688000,
-    "events_count": 11,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 11,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "kookiekiku",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -95964,6 +95945,25 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "jolyhype",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 1660,
+    "gain_24h": 0,
+    "gain_total": 1400,
+    "last_activity": 1791985688000,
+    "events_count": 11,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 11,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -96064,25 +96064,6 @@
     }
   },
   {
-    "name": "kiid2xx",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 1640,
-    "gain_24h": 0,
-    "gain_total": 7270,
-    "last_activity": 1793604058000,
-    "events_count": 63,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 61,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "therealkhilo",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -96095,6 +96076,25 @@
     "breakdown": {
       "Watch": 34,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "kiid2xx",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 1640,
+    "gain_24h": 0,
+    "gain_total": 7270,
+    "last_activity": 1793604058000,
+    "events_count": 63,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 61,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -96198,6 +96198,25 @@
   },
   {
     "name": "spitafexcs",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 1610,
+    "gain_24h": 10,
+    "gain_total": 470,
+    "last_activity": 1796150679000,
+    "events_count": 13,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 13,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "spitafexcs",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
     "points": 1610,
@@ -96242,25 +96261,6 @@
     "gain_24h": 0,
     "gain_total": 460,
     "last_activity": 1796147844000,
-    "events_count": 13,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 13,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "spitafexcs",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 1610,
-    "gain_24h": 10,
-    "gain_total": 470,
-    "last_activity": 1796150679000,
     "events_count": 13,
     "active_today": true,
     "breakdown": {
@@ -96387,25 +96387,6 @@
     }
   },
   {
-    "name": "akane_zero",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 1600,
-    "gain_24h": 0,
-    "gain_total": 460,
-    "last_activity": 1796147873000,
-    "events_count": 12,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 12,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "im_brutus_",
     "profile": "done_pata",
     "profileName": "done_pata",
@@ -96436,6 +96417,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 29,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "akane_zero",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 1600,
+    "gain_24h": 0,
+    "gain_total": 460,
+    "last_activity": 1796147873000,
+    "events_count": 12,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 12,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -96786,6 +96786,25 @@
     }
   },
   {
+    "name": "gaxlab_",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 1490,
+    "gain_24h": 0,
+    "gain_total": 740,
+    "last_activity": 1793604756000,
+    "events_count": 20,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 20,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "krumzzz",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -96835,25 +96854,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 21,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "gaxlab_",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 1490,
-    "gain_24h": 0,
-    "gain_total": 740,
-    "last_activity": 1793604756000,
-    "events_count": 20,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 20,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -97869,6 +97869,25 @@
     }
   },
   {
+    "name": "techsavvycs",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 1330,
+    "gain_24h": 10,
+    "gain_total": 260,
+    "last_activity": 1796148038000,
+    "events_count": 12,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 12,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "betrigan",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -97895,25 +97914,6 @@
     "gain_24h": 0,
     "gain_total": 260,
     "last_activity": 1796148041000,
-    "events_count": 12,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 12,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "techsavvycs",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 1330,
-    "gain_24h": 10,
-    "gain_total": 260,
-    "last_activity": 1796148038000,
     "events_count": 12,
     "active_today": true,
     "breakdown": {
@@ -98705,13 +98705,13 @@
     }
   },
   {
-    "name": "jptv2403",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "name": "b7nnzy",
+    "profile": "emotional_damage_pro_max",
+    "profileName": "emotional_damage_pro_max",
     "points": 1230,
     "gain_24h": 0,
-    "gain_total": 5350,
-    "last_activity": 1791985451000,
+    "gain_total": 1220,
+    "last_activity": 1793604673000,
     "events_count": 23,
     "active_today": false,
     "breakdown": {
@@ -98724,13 +98724,13 @@
     }
   },
   {
-    "name": "b7nnzy",
-    "profile": "emotional_damage_pro_max",
-    "profileName": "emotional_damage_pro_max",
+    "name": "jptv2403",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
     "points": 1230,
     "gain_24h": 0,
-    "gain_total": 1220,
-    "last_activity": 1793604673000,
+    "gain_total": 5350,
+    "last_activity": 1791985451000,
     "events_count": 23,
     "active_today": false,
     "breakdown": {
@@ -98819,6 +98819,25 @@
     }
   },
   {
+    "name": "itszedar",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 1220,
+    "gain_24h": 0,
+    "gain_total": 21630,
+    "last_activity": 1793604283000,
+    "events_count": 28,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "blamzzy",
     "profile": "emotional_damage_pro_max",
     "profileName": "emotional_damage_pro_max",
@@ -98849,25 +98868,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 12,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "itszedar",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 1220,
-    "gain_24h": 0,
-    "gain_total": 21630,
-    "last_activity": 1793604283000,
-    "events_count": 28,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 28,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -99085,17 +99085,17 @@
     }
   },
   {
-    "name": "jdukes",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "name": "shawthaking",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 1180,
     "gain_24h": 0,
-    "gain_total": 0,
-    "last_activity": 1796147657000,
-    "events_count": 20,
-    "active_today": true,
+    "gain_total": 1170,
+    "last_activity": 1793604760000,
+    "events_count": 18,
+    "active_today": false,
     "breakdown": {
-      "Watch": 20,
+      "Watch": 18,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -99123,17 +99123,17 @@
     }
   },
   {
-    "name": "shawthaking",
-    "profile": "flank_man",
-    "profileName": "flank_man",
+    "name": "jdukes",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
     "points": 1180,
     "gain_24h": 0,
-    "gain_total": 1170,
-    "last_activity": 1793604760000,
-    "events_count": 18,
-    "active_today": false,
+    "gain_total": 0,
+    "last_activity": 1796147657000,
+    "events_count": 20,
+    "active_today": true,
     "breakdown": {
-      "Watch": 18,
+      "Watch": 20,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -99979,6 +99979,25 @@
   },
   {
     "name": "cozy030",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 1130,
+    "gain_24h": 0,
+    "gain_total": 980,
+    "last_activity": 1791985563000,
+    "events_count": 22,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 22,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cozy030",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
     "points": 1130,
@@ -100009,25 +100028,6 @@
     "breakdown": {
       "Watch": 60,
       "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cozy030",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 1130,
-    "gain_24h": 0,
-    "gain_total": 980,
-    "last_activity": 1791985563000,
-    "events_count": 22,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 22,
-      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -100681,25 +100681,6 @@
     }
   },
   {
-    "name": "bonda13",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 1050,
-    "gain_24h": 0,
-    "gain_total": 16002,
-    "last_activity": 1796147671000,
-    "events_count": 19,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 18,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "krypticvipex",
     "profile": "Chodon_Purush",
     "profileName": "Chodon_Purush",
@@ -100750,6 +100731,25 @@
     "breakdown": {
       "Watch": 23,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "bonda13",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 1050,
+    "gain_24h": 0,
+    "gain_total": 16002,
+    "last_activity": 1796147671000,
+    "events_count": 19,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 18,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -101043,6 +101043,25 @@
   },
   {
     "name": "fab1o_22",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 990,
+    "gain_24h": 0,
+    "gain_total": 980,
+    "last_activity": 1793604634000,
+    "events_count": 21,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 20,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "fab1o_22",
     "profile": "alphazeta111",
     "profileName": "alphazeta111",
     "points": 990,
@@ -101094,25 +101113,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "fab1o_22",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 990,
-    "gain_24h": 0,
-    "gain_total": 980,
-    "last_activity": 1793604634000,
-    "events_count": 21,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 20,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -101460,25 +101460,6 @@
     }
   },
   {
-    "name": "cnrayy",
-    "profile": "alphazeta111",
-    "profileName": "alphazeta111",
-    "points": 960,
-    "gain_24h": 0,
-    "gain_total": 550,
-    "last_activity": 1793604079000,
-    "events_count": 29,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 29,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sadgirlgaymer",
     "profile": "flank_man",
     "profileName": "flank_man",
@@ -101490,6 +101471,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 46,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cnrayy",
+    "profile": "alphazeta111",
+    "profileName": "alphazeta111",
+    "points": 960,
+    "gain_24h": 0,
+    "gain_total": 550,
+    "last_activity": 1793604079000,
+    "events_count": 29,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 29,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -102030,6 +102030,25 @@
     }
   },
   {
+    "name": "jptv2403",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 840,
+    "gain_24h": 0,
+    "gain_total": 2010,
+    "last_activity": 1791985432000,
+    "events_count": 23,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 23,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "syntaxidermy_",
     "profile": "emotional_damage_pro_max",
     "profileName": "emotional_damage_pro_max",
@@ -102063,25 +102082,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "jptv2403",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 840,
-    "gain_24h": 0,
-    "gain_total": 2010,
-    "last_activity": 1791985432000,
-    "events_count": 23,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 23,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -102657,25 +102657,6 @@
     }
   },
   {
-    "name": "joeycc_",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 740,
-    "gain_24h": 0,
-    "gain_total": 730,
-    "last_activity": 1796147746000,
-    "events_count": 6,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 6,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "doctahdray",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -102763,6 +102744,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 29,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "joeycc_",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 740,
+    "gain_24h": 0,
+    "gain_total": 730,
+    "last_activity": 1796147746000,
+    "events_count": 6,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 6,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -103664,6 +103664,25 @@
     }
   },
   {
+    "name": "erzadray1",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 650,
+    "gain_24h": 0,
+    "gain_total": 640,
+    "last_activity": 1793604618000,
+    "events_count": 16,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 16,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "glitchie__",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -103713,25 +103732,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 21,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "erzadray1",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 650,
-    "gain_24h": 0,
-    "gain_total": 640,
-    "last_activity": 1793604618000,
-    "events_count": 16,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 16,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -104006,25 +104006,6 @@
     }
   },
   {
-    "name": "synergy1017",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 630,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "last_activity": 1796148246000,
-    "events_count": 11,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 11,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "kurumichaos",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -104051,6 +104032,25 @@
     "gain_24h": 0,
     "gain_total": 39760,
     "last_activity": 1796148080000,
+    "events_count": 11,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 11,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "synergy1017",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 630,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "last_activity": 1796148246000,
     "events_count": 11,
     "active_today": true,
     "breakdown": {
@@ -104405,17 +104405,17 @@
     }
   },
   {
-    "name": "saturn_720",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "name": "mac1as_",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 580,
     "gain_24h": 0,
-    "gain_total": 1190,
-    "last_activity": 1793604362000,
-    "events_count": 28,
-    "active_today": false,
+    "gain_total": 0,
+    "last_activity": 1796148258000,
+    "events_count": 12,
+    "active_today": true,
     "breakdown": {
-      "Watch": 28,
+      "Watch": 12,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -104577,25 +104577,6 @@
   },
   {
     "name": "mac1as_",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 580,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "last_activity": 1796148258000,
-    "events_count": 12,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 12,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "mac1as_",
     "profile": "ganja_broker",
     "profileName": "ganja_broker",
     "points": 580,
@@ -104606,6 +104587,25 @@
     "active_today": true,
     "breakdown": {
       "Watch": 11,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "saturn_720",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 580,
+    "gain_24h": 0,
+    "gain_total": 1190,
+    "last_activity": 1793604362000,
+    "events_count": 28,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 28,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -105356,25 +105356,6 @@
   },
   {
     "name": "smgemega",
-    "profile": "done_pata",
-    "profileName": "done_pata",
-    "points": 560,
-    "gain_24h": 0,
-    "gain_total": 550,
-    "last_activity": 1793604644000,
-    "events_count": 13,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 13,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "smgemega",
     "profile": "flank_man",
     "profileName": "flank_man",
     "points": 560,
@@ -105385,6 +105366,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 10,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "smgemega",
+    "profile": "done_pata",
+    "profileName": "done_pata",
+    "points": 560,
+    "gain_24h": 0,
+    "gain_total": 550,
+    "last_activity": 1793604644000,
+    "events_count": 13,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 13,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -106248,6 +106248,25 @@
     }
   },
   {
+    "name": "joeycc_",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 380,
+    "gain_24h": 0,
+    "gain_total": 370,
+    "last_activity": 1796147997000,
+    "events_count": 6,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 6,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "mikkioplayz",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -106331,25 +106350,6 @@
     "gain_24h": 0,
     "gain_total": 370,
     "last_activity": 1796148018000,
-    "events_count": 6,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 6,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "joeycc_",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 380,
-    "gain_24h": 0,
-    "gain_total": 370,
-    "last_activity": 1796147997000,
     "events_count": 6,
     "active_today": true,
     "breakdown": {
@@ -107255,18 +107255,37 @@
     }
   },
   {
-    "name": "cblitzkrieg",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "name": "evokeddd",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 320,
     "gain_24h": 0,
-    "gain_total": 3540,
-    "last_activity": 1791985391000,
-    "events_count": 91,
+    "gain_total": 950,
+    "last_activity": 1791985621000,
+    "events_count": 23,
     "active_today": false,
     "breakdown": {
-      "Watch": 73,
-      "Claim": 18,
+      "Watch": 23,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "jdukes",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 320,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "last_activity": 1796148157000,
+    "events_count": 23,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 23,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -107616,44 +107635,6 @@
     }
   },
   {
-    "name": "evokeddd",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 320,
-    "gain_24h": 0,
-    "gain_total": 950,
-    "last_activity": 1791985621000,
-    "events_count": 23,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 23,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "jdukes",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 320,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "last_activity": 1796148157000,
-    "events_count": 23,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 23,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "jdukes",
     "profile": "ganja_broker",
     "profileName": "ganja_broker",
@@ -107666,6 +107647,25 @@
     "breakdown": {
       "Watch": 20,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cblitzkrieg",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 320,
+    "gain_24h": 0,
+    "gain_total": 3540,
+    "last_activity": 1791985391000,
+    "events_count": 91,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 73,
+      "Claim": 18,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -108984,6 +108984,25 @@
     }
   },
   {
+    "name": "humzazx",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 260,
+    "gain_24h": 0,
+    "gain_total": 1330,
+    "last_activity": 1791985666000,
+    "events_count": 22,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 22,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "sadgirlgaymer",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -109128,25 +109147,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 17,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "humzazx",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 260,
-    "gain_24h": 0,
-    "gain_total": 1330,
-    "last_activity": 1791985666000,
-    "events_count": 22,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 22,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -109669,25 +109669,6 @@
   },
   {
     "name": "ispinsytv",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 100,
-    "gain_24h": 0,
-    "gain_total": 4480,
-    "last_activity": 1793604257000,
-    "events_count": 28,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 28,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "ispinsytv",
     "profile": "egomanyk",
     "profileName": "egomanyk",
     "points": 100,
@@ -109698,6 +109679,25 @@
     "active_today": false,
     "breakdown": {
       "Watch": 29,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "ispinsytv",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 100,
+    "gain_24h": 0,
+    "gain_total": 4480,
+    "last_activity": 1793604257000,
+    "events_count": 28,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 28,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -110181,6 +110181,25 @@
     }
   },
   {
+    "name": "kiid2xx",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 30,
+    "gain_24h": 0,
+    "gain_total": 4680,
+    "last_activity": 1793604685000,
+    "events_count": 48,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 47,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "puddin086",
     "profile": "aloneyexe",
     "profileName": "aloneyexe",
@@ -110269,25 +110288,6 @@
     "breakdown": {
       "Watch": 38,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "kiid2xx",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 30,
-    "gain_24h": 0,
-    "gain_total": 4680,
-    "last_activity": 1793604685000,
-    "events_count": 48,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 47,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -110478,6 +110478,44 @@
     "breakdown": {
       "Watch": 6,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "kyriefnx",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 20,
+    "gain_24h": 0,
+    "gain_total": 2970,
+    "last_activity": 1791985563000,
+    "events_count": 22,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 22,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "cblitzkrieg",
+    "profile": "flank_man",
+    "profileName": "flank_man",
+    "points": 20,
+    "gain_24h": 0,
+    "gain_total": 3160,
+    "last_activity": 1791985378000,
+    "events_count": 94,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 76,
+      "Claim": 18,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -110858,44 +110896,6 @@
     "breakdown": {
       "Watch": 28,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "kyriefnx",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 20,
-    "gain_24h": 0,
-    "gain_total": 2970,
-    "last_activity": 1791985563000,
-    "events_count": 22,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 22,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cblitzkrieg",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 20,
-    "gain_24h": 0,
-    "gain_total": 3160,
-    "last_activity": 1791985378000,
-    "events_count": 94,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 76,
-      "Claim": 18,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -111474,16 +111474,16 @@
   },
   {
     "name": "itkeallneekno_tv",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 10,
     "gain_24h": 0,
-    "gain_total": 1840,
-    "last_activity": 1793604509000,
-    "events_count": 26,
+    "gain_total": 0,
+    "last_activity": 1793604206000,
+    "events_count": 27,
     "active_today": false,
     "breakdown": {
-      "Watch": 26,
+      "Watch": 27,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -111492,17 +111492,17 @@
     }
   },
   {
-    "name": "xcosmicvapez",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "name": "ispinsytv",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 10,
     "gain_24h": 0,
-    "gain_total": 0,
-    "last_activity": 1796147715000,
-    "events_count": 11,
-    "active_today": true,
+    "gain_total": 1000,
+    "last_activity": 1793604556000,
+    "events_count": 21,
+    "active_today": false,
     "breakdown": {
-      "Watch": 11,
+      "Watch": 21,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -111512,35 +111512,16 @@
   },
   {
     "name": "timegamer1211",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
+    "profile": "flank_man",
+    "profileName": "flank_man",
     "points": 10,
     "gain_24h": 0,
     "gain_total": 0,
-    "last_activity": 1796147865000,
-    "events_count": 11,
+    "last_activity": 1796147653000,
+    "events_count": 12,
     "active_today": true,
     "breakdown": {
-      "Watch": 11,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "kyriefnx",
-    "profile": "godzilloaa",
-    "profileName": "godzilloaa",
-    "points": 10,
-    "gain_24h": 0,
-    "gain_total": 2960,
-    "last_activity": 1791985576000,
-    "events_count": 13,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 13,
+      "Watch": 12,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -112290,63 +112271,6 @@
     }
   },
   {
-    "name": "itkeallneekno_tv",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 10,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "last_activity": 1793604206000,
-    "events_count": 27,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 27,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "ispinsytv",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 10,
-    "gain_24h": 0,
-    "gain_total": 1000,
-    "last_activity": 1793604556000,
-    "events_count": 21,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 21,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "timegamer1211",
-    "profile": "flank_man",
-    "profileName": "flank_man",
-    "points": 10,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "last_activity": 1796147653000,
-    "events_count": 12,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 12,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "xxtopher_",
     "profile": "ganja_broker",
     "profileName": "ganja_broker",
@@ -112377,6 +112301,82 @@
     "active_today": true,
     "breakdown": {
       "Watch": 12,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "itkeallneekno_tv",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 10,
+    "gain_24h": 0,
+    "gain_total": 1840,
+    "last_activity": 1793604509000,
+    "events_count": 26,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 26,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "xcosmicvapez",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 10,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "last_activity": 1796147715000,
+    "events_count": 11,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 11,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "timegamer1211",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 10,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "last_activity": 1796147865000,
+    "events_count": 11,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 11,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "kyriefnx",
+    "profile": "godzilloaa",
+    "profileName": "godzilloaa",
+    "points": 10,
+    "gain_24h": 0,
+    "gain_total": 2960,
+    "last_activity": 1791985576000,
+    "events_count": 13,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 13,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

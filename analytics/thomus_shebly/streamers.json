@@ -505,16 +505,16 @@
   },
   {
     "name": "denie",
-    "points": 50368,
-    "last_activity": 1796177917000,
-    "gain_24h": 21848,
-    "gain_total": 344074,
+    "points": 50440,
+    "last_activity": 1796178607000,
+    "gain_24h": 21920,
+    "gain_total": 344146,
     "start_points": 14166,
-    "events_count": 106,
+    "events_count": 107,
     "active_today": true,
     "breakdown": {
       "Watch": 97,
-      "Claim": 9,
+      "Claim": 10,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1386,24 +1386,6 @@
     }
   },
   {
-    "name": "demon1",
-    "points": 19900,
-    "last_activity": 1796147954000,
-    "gain_24h": 5670,
-    "gain_total": 30850,
-    "start_points": 5900,
-    "events_count": 80,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 76,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "digooo1",
     "points": 19400,
     "last_activity": 1791985358000,
@@ -1651,6 +1633,24 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "demon1",
+    "points": 15450,
+    "last_activity": 1796178578000,
+    "gain_24h": 1220,
+    "gain_total": 30850,
+    "start_points": 5900,
+    "events_count": 81,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 76,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

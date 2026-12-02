@@ -1584,6 +1584,24 @@
     }
   },
   {
+    "name": "demon1",
+    "points": 11880,
+    "last_activity": 1796178588000,
+    "gain_24h": 1220,
+    "gain_total": 11510,
+    "start_points": 5900,
+    "events_count": 75,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 72,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "cvrsify",
     "points": 11660,
     "last_activity": 1796147962000,
@@ -1615,24 +1633,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "demon1",
-    "points": 11420,
-    "last_activity": 1796147920000,
-    "gain_24h": 760,
-    "gain_total": 11050,
-    "start_points": 5900,
-    "events_count": 74,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 71,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

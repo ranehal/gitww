@@ -235,15 +235,15 @@
   },
   {
     "name": "flxnked",
-    "points": 91900,
-    "last_activity": 1796687874000,
-    "gain_24h": 0,
-    "gain_total": 144590,
+    "points": 91910,
+    "last_activity": 1796693444000,
+    "gain_24h": 10,
+    "gain_total": 144600,
     "start_points": 66370,
-    "events_count": 192,
+    "events_count": 193,
     "active_today": true,
     "breakdown": {
-      "Watch": 150,
+      "Watch": 151,
       "Claim": 42,
       "Streak": 0,
       "Raid": 0,
@@ -1548,6 +1548,24 @@
     }
   },
   {
+    "name": "sloptv__",
+    "points": 19070,
+    "last_activity": 1796693116000,
+    "gain_24h": 10,
+    "gain_total": 19060,
+    "start_points": 10,
+    "events_count": 32,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 30,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "estoniaman",
     "points": 19060,
     "last_activity": 1796687420000,
@@ -1561,24 +1579,6 @@
       "Claim": 24,
       "Streak": 0,
       "Raid": 3,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sloptv__",
-    "points": 19060,
-    "last_activity": 1796692299000,
-    "gain_24h": 0,
-    "gain_total": 19050,
-    "start_points": 10,
-    "events_count": 31,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 29,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -1890,6 +1890,24 @@
     }
   },
   {
+    "name": "do_worrk",
+    "points": 15850,
+    "last_activity": 1796693383000,
+    "gain_24h": 370,
+    "gain_total": 13400,
+    "start_points": 11920,
+    "events_count": 53,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 51,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "demon1",
     "points": 15750,
     "last_activity": 1796687900000,
@@ -1919,24 +1937,6 @@
     "breakdown": {
       "Watch": 33,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "do_worrk",
-    "points": 15480,
-    "last_activity": 1796688221000,
-    "gain_24h": 0,
-    "gain_total": 13030,
-    "start_points": 11920,
-    "events_count": 51,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 50,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

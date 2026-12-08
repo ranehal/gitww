@@ -127,15 +127,15 @@
   },
   {
     "name": "pbomba_",
-    "points": 182182,
-    "last_activity": 1796687997000,
-    "gain_24h": 0,
-    "gain_total": 101342,
+    "points": 182642,
+    "last_activity": 1796692609000,
+    "gain_24h": 460,
+    "gain_total": 101802,
     "start_points": 123042,
-    "events_count": 153,
+    "events_count": 155,
     "active_today": true,
     "breakdown": {
-      "Watch": 132,
+      "Watch": 134,
       "Claim": 20,
       "Streak": 0,
       "Raid": 1,
@@ -337,24 +337,6 @@
       "Claim": 35,
       "Streak": 0,
       "Raid": 6,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sloptv__",
-    "points": 113160,
-    "last_activity": 1796687418000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 113160,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -1171,16 +1153,16 @@
   },
   {
     "name": "defuseggxttv",
-    "points": 50580,
-    "last_activity": 1796687518000,
-    "gain_24h": 0,
-    "gain_total": 50780,
+    "points": 51090,
+    "last_activity": 1796692397000,
+    "gain_24h": 510,
+    "gain_total": 51290,
     "start_points": 250,
-    "events_count": 128,
+    "events_count": 130,
     "active_today": true,
     "breakdown": {
-      "Watch": 111,
-      "Claim": 17,
+      "Watch": 112,
+      "Claim": 18,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1566,6 +1548,24 @@
     }
   },
   {
+    "name": "sloptv__",
+    "points": 37220,
+    "last_activity": 1796692181000,
+    "gain_24h": 10,
+    "gain_total": 59930,
+    "start_points": 980,
+    "events_count": 66,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 62,
+      "Claim": 4,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "therealkhilo",
     "points": 37140,
     "last_activity": 1796687366000,
@@ -1783,16 +1783,16 @@
   },
   {
     "name": "sammymedows",
-    "points": 30630,
-    "last_activity": 1796687456000,
-    "gain_24h": 0,
-    "gain_total": 30370,
+    "points": 30720,
+    "last_activity": 1796692812000,
+    "gain_24h": 90,
+    "gain_total": 30910,
     "start_points": 260,
-    "events_count": 105,
+    "events_count": 97,
     "active_today": true,
     "breakdown": {
-      "Watch": 88,
-      "Claim": 17,
+      "Watch": 81,
+      "Claim": 16,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -3420,42 +3420,6 @@
     }
   },
   {
-    "name": "timegamer1211",
-    "points": 300,
-    "last_activity": 1796687866000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 300,
-    "events_count": 18,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 18,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bedderslive",
-    "points": 300,
-    "last_activity": 1793604658000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 300,
-    "events_count": 24,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 24,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "ionutleiiregalimusic",
     "points": 300,
     "last_activity": 1793604796000,
@@ -3484,6 +3448,42 @@
     "active_today": false,
     "breakdown": {
       "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "bedderslive",
+    "points": 300,
+    "last_activity": 1793604658000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 300,
+    "events_count": 24,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 24,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "timegamer1211",
+    "points": 300,
+    "last_activity": 1796687866000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 300,
+    "events_count": 18,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 18,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

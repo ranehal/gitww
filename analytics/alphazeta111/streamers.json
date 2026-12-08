@@ -180,24 +180,6 @@
     }
   },
   {
-    "name": "sloptv__",
-    "points": 113160,
-    "last_activity": 1796687418000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 113160,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "magilacs",
     "points": 110250,
     "last_activity": 1791985594000,
@@ -955,16 +937,34 @@
   },
   {
     "name": "reyou67",
-    "points": 32880,
-    "last_activity": 1796687422000,
-    "gain_24h": 0,
-    "gain_total": 78340,
+    "points": 32890,
+    "last_activity": 1796692261000,
+    "gain_24h": 10,
+    "gain_total": 78350,
     "start_points": 16750,
-    "events_count": 101,
+    "events_count": 102,
     "active_today": true,
     "breakdown": {
-      "Watch": 95,
+      "Watch": 96,
       "Claim": 6,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "defuseggxttv",
+    "points": 31990,
+    "last_activity": 1796692718000,
+    "gain_24h": 310,
+    "gain_total": 31190,
+    "start_points": 800,
+    "events_count": 54,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 49,
+      "Claim": 5,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -983,24 +983,6 @@
     "breakdown": {
       "Watch": 2,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "defuseggxttv",
-    "points": 31680,
-    "last_activity": 1796687799000,
-    "gain_24h": 0,
-    "gain_total": 30880,
-    "start_points": 800,
-    "events_count": 53,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 48,
-      "Claim": 5,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1579,6 +1561,24 @@
       "Claim": 24,
       "Streak": 0,
       "Raid": 3,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sloptv__",
+    "points": 19060,
+    "last_activity": 1796692299000,
+    "gain_24h": 0,
+    "gain_total": 19050,
+    "start_points": 10,
+    "events_count": 31,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 29,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

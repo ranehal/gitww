@@ -559,15 +559,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 19160,
-    "last_activity": 1796687723000,
-    "gain_24h": 0,
-    "gain_total": 19150,
+    "points": 19170,
+    "last_activity": 1796691201000,
+    "gain_24h": 10,
+    "gain_total": 19160,
     "start_points": 10,
-    "events_count": 41,
+    "events_count": 42,
     "active_today": true,
     "breakdown": {
-      "Watch": 40,
+      "Watch": 41,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -1530,6 +1530,24 @@
     }
   },
   {
+    "name": "vbake_",
+    "points": 7030,
+    "last_activity": 1796691409000,
+    "gain_24h": 980,
+    "gain_total": 7020,
+    "start_points": 10,
+    "events_count": 48,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 45,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "cato_cm",
     "points": 6980,
     "last_activity": 1796688081000,
@@ -1595,24 +1613,6 @@
     "breakdown": {
       "Watch": 4,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "vbake_",
-    "points": 6520,
-    "last_activity": 1796687888000,
-    "gain_24h": 470,
-    "gain_total": 6510,
-    "start_points": 10,
-    "events_count": 46,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 44,
-      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2646,6 +2646,24 @@
     }
   },
   {
+    "name": "akane_zero",
+    "points": 2060,
+    "last_activity": 1796691194000,
+    "gain_24h": 460,
+    "gain_total": 920,
+    "start_points": 1140,
+    "events_count": 19,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 19,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "betrigan",
     "points": 2060,
     "last_activity": 1796687890000,
@@ -2729,24 +2747,6 @@
     "breakdown": {
       "Watch": 26,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "akane_zero",
-    "points": 1600,
-    "last_activity": 1796687717000,
-    "gain_24h": 0,
-    "gain_total": 460,
-    "start_points": 1140,
-    "events_count": 18,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 18,
-      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

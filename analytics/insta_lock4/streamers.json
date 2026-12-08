@@ -775,15 +775,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 12790,
-    "last_activity": 1796687708000,
-    "gain_24h": 0,
-    "gain_total": 14430,
+    "points": 12800,
+    "last_activity": 1796691437000,
+    "gain_24h": 10,
+    "gain_total": 14440,
     "start_points": 10,
-    "events_count": 38,
+    "events_count": 39,
     "active_today": true,
     "breakdown": {
-      "Watch": 37,
+      "Watch": 38,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -2322,6 +2322,24 @@
     }
   },
   {
+    "name": "akane_zero",
+    "points": 2060,
+    "last_activity": 1796691369000,
+    "gain_24h": 460,
+    "gain_total": 920,
+    "start_points": 1140,
+    "events_count": 18,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 18,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "betrigan",
     "points": 1970,
     "last_activity": 1796687870000,
@@ -2494,24 +2512,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 13,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "akane_zero",
-    "points": 1600,
-    "last_activity": 1796687703000,
-    "gain_24h": 0,
-    "gain_total": 460,
-    "start_points": 1140,
-    "events_count": 17,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 17,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

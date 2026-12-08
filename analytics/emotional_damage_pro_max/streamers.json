@@ -901,15 +901,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 9140,
-    "last_activity": 1796687701000,
-    "gain_24h": 0,
-    "gain_total": 10810,
+    "points": 9150,
+    "last_activity": 1796691438000,
+    "gain_24h": 10,
+    "gain_total": 10820,
     "start_points": 10,
-    "events_count": 47,
+    "events_count": 48,
     "active_today": true,
     "breakdown": {
-      "Watch": 46,
+      "Watch": 47,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -2628,6 +2628,24 @@
     }
   },
   {
+    "name": "akane_zero",
+    "points": 1140,
+    "last_activity": 1796691368000,
+    "gain_24h": 410,
+    "gain_total": 820,
+    "start_points": 320,
+    "events_count": 19,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 18,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "mikkioplayz",
     "points": 1120,
     "last_activity": 1793604631000,
@@ -2711,24 +2729,6 @@
     "breakdown": {
       "Watch": 29,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "akane_zero",
-    "points": 730,
-    "last_activity": 1796687690000,
-    "gain_24h": 0,
-    "gain_total": 410,
-    "start_points": 320,
-    "events_count": 18,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 17,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

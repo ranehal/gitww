@@ -94,6 +94,11 @@
       "x": 1796687638000,
       "y": 1150,
       "z": "Watch"
+    },
+    {
+      "x": 1796689231000,
+      "y": 1610,
+      "z": "Watch Streak"
     }
   ],
   "annotations": [
@@ -107,6 +112,17 @@
         "text": "+400 - WATCH_STREAK"
       },
       "x": 1795655121000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+450 - WATCH_STREAK"
+      },
+      "x": 1796689231000
     }
   ]
 }

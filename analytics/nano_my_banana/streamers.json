@@ -294,10 +294,10 @@
     "gain_24h": 0,
     "gain_total": 82120,
     "start_points": 65040,
-    "events_count": 96,
+    "events_count": 113,
     "active_today": true,
     "breakdown": {
-      "Watch": 87,
+      "Watch": 104,
       "Claim": 7,
       "Streak": 0,
       "Raid": 2,
@@ -1368,6 +1368,24 @@
     }
   },
   {
+    "name": "advrse_",
+    "points": 26310,
+    "last_activity": 1796691715000,
+    "gain_24h": 10,
+    "gain_total": 177120,
+    "start_points": 16670,
+    "events_count": 96,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 92,
+      "Claim": 4,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "plaguejestersky",
     "points": 26290,
     "last_activity": 1796688070000,
@@ -2209,24 +2227,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "advrse_",
-    "points": 11750,
-    "last_activity": 1796687992000,
-    "gain_24h": 0,
-    "gain_total": 162560,
-    "start_points": 16670,
-    "events_count": 95,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 91,
-      "Claim": 4,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

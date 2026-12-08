@@ -561,13 +561,13 @@
     "name": "activelyboss",
     "points": 50180,
     "last_activity": 1796687860000,
-    "gain_24h": 10,
+    "gain_24h": 0,
     "gain_total": 119090,
     "start_points": 13520,
-    "events_count": 91,
+    "events_count": 82,
     "active_today": true,
     "breakdown": {
-      "Watch": 89,
+      "Watch": 80,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -1566,6 +1566,24 @@
     }
   },
   {
+    "name": "do_worrk",
+    "points": 18700,
+    "last_activity": 1796691873000,
+    "gain_24h": 320,
+    "gain_total": 9590,
+    "start_points": 11010,
+    "events_count": 47,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 46,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "adomhamez",
     "points": 18660,
     "last_activity": 1796687643000,
@@ -1577,24 +1595,6 @@
     "breakdown": {
       "Watch": 37,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "do_worrk",
-    "points": 18390,
-    "last_activity": 1796688091000,
-    "gain_24h": 10,
-    "gain_total": 9280,
-    "start_points": 11010,
-    "events_count": 46,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 45,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2883,13 +2883,13 @@
     "name": "nditto",
     "points": 2610,
     "last_activity": 1796687666000,
-    "gain_24h": 10,
-    "gain_total": 20,
-    "start_points": 2590,
-    "events_count": 9,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 2610,
+    "events_count": 1,
     "active_today": true,
     "breakdown": {
-      "Watch": 9,
+      "Watch": 1,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

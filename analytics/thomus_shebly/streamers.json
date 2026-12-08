@@ -1387,15 +1387,15 @@
   },
   {
     "name": "advrse_",
-    "points": 19970,
-    "last_activity": 1796688097000,
-    "gain_24h": 0,
-    "gain_total": 184110,
+    "points": 19980,
+    "last_activity": 1796691801000,
+    "gain_24h": 10,
+    "gain_total": 184120,
     "start_points": 16070,
-    "events_count": 94,
+    "events_count": 95,
     "active_today": true,
     "breakdown": {
-      "Watch": 89,
+      "Watch": 90,
       "Claim": 5,
       "Streak": 0,
       "Raid": 0,
@@ -1435,6 +1435,24 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "vbake_",
+    "points": 19610,
+    "last_activity": 1796691723000,
+    "gain_24h": 850,
+    "gain_total": 18260,
+    "start_points": 1350,
+    "events_count": 53,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 51,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1507,24 +1525,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "vbake_",
-    "points": 19200,
-    "last_activity": 1796687999000,
-    "gain_24h": 440,
-    "gain_total": 17850,
-    "start_points": 1350,
-    "events_count": 52,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 50,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

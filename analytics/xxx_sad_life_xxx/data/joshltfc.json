@@ -271,4 +271,95 @@
       "z": "Watch"
     },
     {
-      "x": 1793
+      "x": 1793550078000,
+      "y": 8870,
+      "z": "Watch"
+    },
+    {
+      "x": 1793550081000,
+      "y": 9270,
+      "z": "Claim"
+    },
+    {
+      "x": 1793551964000,
+      "y": 9280,
+      "z": "Watch"
+    },
+    {
+      "x": 1793552275000,
+      "y": 9290,
+      "z": "Watch"
+    },
+    {
+      "x": 1793552575000,
+      "y": 9300,
+      "z": "Watch"
+    },
+    {
+      "x": 1793562880000,
+      "y": 9350,
+      "z": "Watch"
+    },
+    {
+      "x": 1793604004000,
+      "y": 9350,
+      "z": "Watch"
+    },
+    {
+      "x": 1796687643000,
+      "y": 15140,
+      "z": "Watch"
+    },
+    {
+      "x": 1796776772000,
+      "y": 4000,
+      "z": "Watch"
+    }
+  ],
+  "annotations": [
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+300 - WATCH_STREAK"
+      },
+      "x": 1792236304000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+300 - WATCH_STREAK"
+      },
+      "x": 1793385733000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+300 - WATCH_STREAK"
+      },
+      "x": 1793468072000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+350 - WATCH_STREAK"
+      },
+      "x": 1793550078000
+    }
+  ]
+}

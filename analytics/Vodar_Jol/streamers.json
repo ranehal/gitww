@@ -525,7 +525,7 @@
     "name": "sammymedows",
     "points": 31540,
     "last_activity": 1796776622000,
-    "gain_24h": 640,
+    "gain_24h": 580,
     "gain_total": 31730,
     "start_points": 260,
     "events_count": 110,
@@ -1026,6 +1026,24 @@
     }
   },
   {
+    "name": "sarconius",
+    "points": 16400,
+    "last_activity": 1796782128000,
+    "gain_24h": 310,
+    "gain_total": 16160,
+    "start_points": 730,
+    "events_count": 43,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 41,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "krumzzz",
     "points": 16210,
     "last_activity": 1796780882000,
@@ -1057,24 +1075,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sarconius",
-    "points": 16090,
-    "last_activity": 1796777039000,
-    "gain_24h": 0,
-    "gain_total": 15850,
-    "start_points": 730,
-    "events_count": 42,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 40,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1387,15 +1387,15 @@
   },
   {
     "name": "jsaxter",
-    "points": 12340,
-    "last_activity": 1796779061000,
-    "gain_24h": 90,
-    "gain_total": 34400,
+    "points": 12360,
+    "last_activity": 1796782421000,
+    "gain_24h": 110,
+    "gain_total": 34420,
     "start_points": 20,
-    "events_count": 76,
+    "events_count": 78,
     "active_today": true,
     "breakdown": {
-      "Watch": 74,
+      "Watch": 76,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,

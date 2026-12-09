@@ -273,7 +273,7 @@
     "name": "emniag",
     "points": 34280,
     "last_activity": 1796776533000,
-    "gain_24h": 50,
+    "gain_24h": 0,
     "gain_total": 34270,
     "start_points": 10,
     "events_count": 206,
@@ -613,16 +613,16 @@
   },
   {
     "name": "baddieblume",
-    "points": 15060,
-    "last_activity": 1796777910000,
-    "gain_24h": 320,
-    "gain_total": 14800,
+    "points": 15120,
+    "last_activity": 1796782340000,
+    "gain_24h": 380,
+    "gain_total": 14860,
     "start_points": 260,
-    "events_count": 72,
+    "events_count": 74,
     "active_today": true,
     "breakdown": {
-      "Watch": 64,
-      "Claim": 6,
+      "Watch": 65,
+      "Claim": 7,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -1818,6 +1818,24 @@
     }
   },
   {
+    "name": "chawndo",
+    "points": 3500,
+    "last_activity": 1796782099000,
+    "gain_24h": 10,
+    "gain_total": 7860,
+    "start_points": 17740,
+    "events_count": 83,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 81,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "outlawz_psycho",
     "points": 3490,
     "last_activity": 1796777106000,
@@ -1829,24 +1847,6 @@
     "breakdown": {
       "Watch": 41,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "chawndo",
-    "points": 3490,
-    "last_activity": 1796777106000,
-    "gain_24h": 0,
-    "gain_total": 7850,
-    "start_points": 17740,
-    "events_count": 82,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 80,
-      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

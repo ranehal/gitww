@@ -127,16 +127,16 @@
   },
   {
     "name": "duhsonva",
-    "points": 109480,
-    "last_activity": 1796781912000,
-    "gain_24h": 2490,
-    "gain_total": 20920,
+    "points": 109540,
+    "last_activity": 1796782228000,
+    "gain_24h": 2550,
+    "gain_total": 20980,
     "start_points": 98834,
-    "events_count": 109,
+    "events_count": 111,
     "active_today": true,
     "breakdown": {
-      "Watch": 79,
-      "Claim": 30,
+      "Watch": 80,
+      "Claim": 31,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1279,15 +1279,15 @@
   },
   {
     "name": "jsaxter",
-    "points": 21220,
-    "last_activity": 1796778678000,
-    "gain_24h": 80,
-    "gain_total": 21140,
+    "points": 21230,
+    "last_activity": 1796782299000,
+    "gain_24h": 90,
+    "gain_total": 21150,
     "start_points": 80,
-    "events_count": 92,
+    "events_count": 93,
     "active_today": true,
     "breakdown": {
-      "Watch": 87,
+      "Watch": 88,
       "Claim": 5,
       "Streak": 0,
       "Raid": 0,
@@ -1746,6 +1746,24 @@
     }
   },
   {
+    "name": "sarconius",
+    "points": 14020,
+    "last_activity": 1796782150000,
+    "gain_24h": 310,
+    "gain_total": 13760,
+    "start_points": 260,
+    "events_count": 41,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 40,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "ssjaymusic",
     "points": 13910,
     "last_activity": 1793604648000,
@@ -1777,24 +1795,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sarconius",
-    "points": 13710,
-    "last_activity": 1796776989000,
-    "gain_24h": 0,
-    "gain_total": 13450,
-    "start_points": 260,
-    "events_count": 40,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 39,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -2055,7 +2055,7 @@
     "name": "akane_zero",
     "points": 11020,
     "last_activity": 1796776516000,
-    "gain_24h": 1900,
+    "gain_24h": 1840,
     "gain_total": 2540,
     "start_points": 8480,
     "events_count": 21,

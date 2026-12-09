@@ -253,16 +253,16 @@
   },
   {
     "name": "emniag",
-    "points": 35440,
-    "last_activity": 1796853826000,
-    "gain_24h": 1160,
-    "gain_total": 35430,
+    "points": 35580,
+    "last_activity": 1796858081000,
+    "gain_24h": 1300,
+    "gain_total": 35570,
     "start_points": 10,
-    "events_count": 211,
+    "events_count": 217,
     "active_today": true,
     "breakdown": {
-      "Watch": 164,
-      "Claim": 47,
+      "Watch": 168,
+      "Claim": 49,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -559,18 +559,36 @@
   },
   {
     "name": "abyzou",
-    "points": 15590,
-    "last_activity": 1796852783000,
-    "gain_24h": 320,
-    "gain_total": 16040,
+    "points": 16250,
+    "last_activity": 1796856914000,
+    "gain_24h": 980,
+    "gain_total": 16700,
     "start_points": 90,
-    "events_count": 91,
+    "events_count": 92,
     "active_today": true,
     "breakdown": {
       "Watch": 81,
       "Claim": 9,
       "Streak": 0,
-      "Raid": 1,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "baddieblume",
+    "points": 15710,
+    "last_activity": 1796858144000,
+    "gain_24h": 970,
+    "gain_total": 15450,
+    "start_points": 260,
+    "events_count": 79,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 69,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -589,24 +607,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "baddieblume",
-    "points": 15300,
-    "last_activity": 1796852759000,
-    "gain_24h": 560,
-    "gain_total": 15040,
-    "start_points": 260,
-    "events_count": 77,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 68,
-      "Claim": 7,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -1153,15 +1153,15 @@
   },
   {
     "name": "sammymedows",
-    "points": 6600,
-    "last_activity": 1796854332000,
-    "gain_24h": 970,
-    "gain_total": 7520,
+    "points": 6620,
+    "last_activity": 1796857512000,
+    "gain_24h": 990,
+    "gain_total": 7540,
     "start_points": 10,
-    "events_count": 54,
+    "events_count": 56,
     "active_today": true,
     "breakdown": {
-      "Watch": 53,
+      "Watch": 55,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -1332,19 +1332,19 @@
     }
   },
   {
-    "name": "plaguejestersky",
-    "points": 5660,
-    "last_activity": 1796853409000,
-    "gain_24h": 360,
-    "gain_total": 5410,
-    "start_points": 250,
-    "events_count": 30,
+    "name": "adomhamez",
+    "points": 5790,
+    "last_activity": 1796856772000,
+    "gain_24h": 260,
+    "gain_total": 5780,
+    "start_points": 10,
+    "events_count": 44,
     "active_today": true,
     "breakdown": {
-      "Watch": 30,
+      "Watch": 43,
       "Claim": 0,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1368,6 +1368,24 @@
     }
   },
   {
+    "name": "plaguejestersky",
+    "points": 5610,
+    "last_activity": 1796856713000,
+    "gain_24h": 310,
+    "gain_total": 5410,
+    "start_points": 250,
+    "events_count": 31,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 31,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "mattlibra",
     "points": 5570,
     "last_activity": 1796853179000,
@@ -1378,24 +1396,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 42,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "adomhamez",
-    "points": 5530,
-    "last_activity": 1796853125000,
-    "gain_24h": 0,
-    "gain_total": 5520,
-    "start_points": 10,
-    "events_count": 43,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 43,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -1981,15 +1981,15 @@
   },
   {
     "name": "jllei",
-    "points": 2710,
-    "last_activity": 1796853219000,
-    "gain_24h": 0,
-    "gain_total": 2450,
+    "points": 2720,
+    "last_activity": 1796858052000,
+    "gain_24h": 10,
+    "gain_total": 2460,
     "start_points": 260,
-    "events_count": 44,
+    "events_count": 45,
     "active_today": true,
     "breakdown": {
-      "Watch": 44,
+      "Watch": 45,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

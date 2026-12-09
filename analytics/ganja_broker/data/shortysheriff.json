@@ -499,6 +499,11 @@
       "x": 1796853034000,
       "y": 45340,
       "z": "Watch"
+    },
+    {
+      "x": 1796855016000,
+      "y": 45750,
+      "z": "Claim"
     }
   ],
   "annotations": [
@@ -600,6 +605,17 @@
         "text": "+300 - WATCH_STREAK"
       },
       "x": 1796779452000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+350 - WATCH_STREAK"
+      },
+      "x": 1796855016000
     }
   ]
 }

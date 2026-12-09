@@ -469,15 +469,15 @@
   },
   {
     "name": "denie",
-    "points": 53710,
-    "last_activity": 1796781980000,
-    "gain_24h": 1836,
-    "gain_total": 347416,
+    "points": 53722,
+    "last_activity": 1796782694000,
+    "gain_24h": 384,
+    "gain_total": 347428,
     "start_points": 14166,
-    "events_count": 146,
+    "events_count": 147,
     "active_today": true,
     "breakdown": {
-      "Watch": 127,
+      "Watch": 128,
       "Claim": 19,
       "Streak": 0,
       "Raid": 0,
@@ -1296,6 +1296,24 @@
     }
   },
   {
+    "name": "betrigan",
+    "points": 22000,
+    "last_activity": 1796782693000,
+    "gain_24h": 260,
+    "gain_total": 115700,
+    "start_points": 27180,
+    "events_count": 93,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 92,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "nbkguapo",
     "points": 21940,
     "last_activity": 1796777143000,
@@ -1325,24 +1343,6 @@
     "breakdown": {
       "Watch": 32,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "betrigan",
-    "points": 21750,
-    "last_activity": 1796780928000,
-    "gain_24h": 10,
-    "gain_total": 115450,
-    "start_points": 27180,
-    "events_count": 92,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 92,
-      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2268,6 +2268,24 @@
     }
   },
   {
+    "name": "cvrsify",
+    "points": 8520,
+    "last_activity": 1796782828000,
+    "gain_24h": 100,
+    "gain_total": 8700,
+    "start_points": 260,
+    "events_count": 53,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 51,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "terraformer20",
     "points": 8510,
     "last_activity": 1796776982000,
@@ -2281,24 +2299,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cvrsify",
-    "points": 8500,
-    "last_activity": 1796782213000,
-    "gain_24h": 80,
-    "gain_total": 8680,
-    "start_points": 260,
-    "events_count": 51,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 49,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -2577,7 +2577,7 @@
     "name": "akane_zero",
     "points": 5480,
     "last_activity": 1796776572000,
-    "gain_24h": 1680,
+    "gain_24h": 0,
     "gain_total": 1930,
     "start_points": 3550,
     "events_count": 32,

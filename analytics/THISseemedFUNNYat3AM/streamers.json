@@ -721,16 +721,16 @@
   },
   {
     "name": "jemplfg",
-    "points": 42680,
-    "last_activity": 1796852812000,
-    "gain_24h": 0,
-    "gain_total": 53900,
+    "points": 43040,
+    "last_activity": 1796858317000,
+    "gain_24h": 360,
+    "gain_total": 54260,
     "start_points": 3230,
-    "events_count": 80,
+    "events_count": 82,
     "active_today": true,
     "breakdown": {
-      "Watch": 78,
-      "Claim": 1,
+      "Watch": 79,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 1,
       "Prediction": 0,
@@ -1080,6 +1080,24 @@
     }
   },
   {
+    "name": "baddieblume",
+    "points": 30170,
+    "last_activity": 1796858232000,
+    "gain_24h": 720,
+    "gain_total": 29920,
+    "start_points": 250,
+    "events_count": 44,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 39,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 3,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "anonymousashlar",
     "points": 30060,
     "last_activity": 1796853381000,
@@ -1111,24 +1129,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "baddieblume",
-    "points": 29760,
-    "last_activity": 1796853320000,
-    "gain_24h": 310,
-    "gain_total": 29510,
-    "start_points": 250,
-    "events_count": 42,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 38,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 3,
       "Prediction": 0,
       "Other": 0
     }

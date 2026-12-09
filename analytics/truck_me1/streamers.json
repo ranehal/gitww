@@ -595,15 +595,15 @@
   },
   {
     "name": "denie",
-    "points": 42396,
-    "last_activity": 1796776637000,
-    "gain_24h": 0,
-    "gain_total": 358826,
+    "points": 42706,
+    "last_activity": 1796780559000,
+    "gain_24h": 310,
+    "gain_total": 359136,
     "start_points": 14166,
-    "events_count": 101,
+    "events_count": 102,
     "active_today": true,
     "breakdown": {
-      "Watch": 93,
+      "Watch": 94,
       "Claim": 8,
       "Streak": 0,
       "Raid": 0,
@@ -1009,15 +1009,15 @@
   },
   {
     "name": "baddieblume",
-    "points": 28290,
-    "last_activity": 1796776999000,
-    "gain_24h": 250,
-    "gain_total": 28040,
+    "points": 28600,
+    "last_activity": 1796780370000,
+    "gain_24h": 560,
+    "gain_total": 28350,
     "start_points": 250,
-    "events_count": 38,
+    "events_count": 39,
     "active_today": true,
     "breakdown": {
-      "Watch": 32,
+      "Watch": 33,
       "Claim": 2,
       "Streak": 0,
       "Raid": 4,
@@ -1404,10 +1404,28 @@
     }
   },
   {
+    "name": "emniag",
+    "points": 22250,
+    "last_activity": 1796780443000,
+    "gain_24h": 460,
+    "gain_total": 33230,
+    "start_points": 10,
+    "events_count": 61,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 53,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "vbake_",
     "points": 21940,
     "last_activity": 1796778236000,
-    "gain_24h": 1750,
+    "gain_24h": 1740,
     "gain_total": 21480,
     "start_points": 460,
     "events_count": 51,
@@ -1453,24 +1471,6 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "emniag",
-    "points": 21790,
-    "last_activity": 1796777002000,
-    "gain_24h": 0,
-    "gain_total": 32770,
-    "start_points": 10,
-    "events_count": 60,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 52,
-      "Claim": 8,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

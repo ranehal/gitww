@@ -775,15 +775,15 @@
   },
   {
     "name": "denie",
-    "points": 22750,
-    "last_activity": 1796776893000,
-    "gain_24h": 0,
-    "gain_total": 22440,
+    "points": 23060,
+    "last_activity": 1796780508000,
+    "gain_24h": 310,
+    "gain_total": 22750,
     "start_points": 320,
-    "events_count": 73,
+    "events_count": 74,
     "active_today": true,
     "breakdown": {
-      "Watch": 71,
+      "Watch": 72,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -1584,6 +1584,24 @@
     }
   },
   {
+    "name": "cvrsify",
+    "points": 11970,
+    "last_activity": 1796780501000,
+    "gain_24h": 310,
+    "gain_total": 11710,
+    "start_points": 260,
+    "events_count": 48,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 47,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "itzmelloncs",
     "points": 11950,
     "last_activity": 1796777010000,
@@ -1597,24 +1615,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cvrsify",
-    "points": 11660,
-    "last_activity": 1796776886000,
-    "gain_24h": 0,
-    "gain_total": 11400,
-    "start_points": 260,
-    "events_count": 47,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 46,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1839,7 +1839,7 @@
     "name": "akane_zero",
     "points": 9490,
     "last_activity": 1796776521000,
-    "gain_24h": 2140,
+    "gain_24h": 2080,
     "gain_total": 3780,
     "start_points": 5710,
     "events_count": 33,

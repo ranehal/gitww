@@ -1296,6 +1296,24 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "points": 5580,
+    "last_activity": 1796856557000,
+    "gain_24h": 70,
+    "gain_total": 5570,
+    "start_points": 10,
+    "events_count": 37,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 35,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "tdrizzzly",
     "points": 5570,
     "last_activity": 1793604655000,
@@ -1309,24 +1327,6 @@
       "Claim": 7,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "points": 5520,
-    "last_activity": 1796856236000,
-    "gain_24h": 10,
-    "gain_total": 5510,
-    "start_points": 10,
-    "events_count": 36,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 35,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -2107,15 +2107,15 @@
   },
   {
     "name": "outlawz_psycho",
-    "points": 2450,
-    "last_activity": 1796853312000,
-    "gain_24h": 0,
-    "gain_total": 2440,
+    "points": 2460,
+    "last_activity": 1796856608000,
+    "gain_24h": 10,
+    "gain_total": 2450,
     "start_points": 10,
-    "events_count": 31,
+    "events_count": 32,
     "active_today": true,
     "breakdown": {
-      "Watch": 31,
+      "Watch": 32,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

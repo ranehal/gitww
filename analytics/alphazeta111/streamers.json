@@ -810,6 +810,24 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "points": 37660,
+    "last_activity": 1796856428000,
+    "gain_24h": 720,
+    "gain_total": 88742,
+    "start_points": 10,
+    "events_count": 72,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 64,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "chawndo",
     "points": 37410,
     "last_activity": 1796855864000,
@@ -821,24 +839,6 @@
     "breakdown": {
       "Watch": 83,
       "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "points": 37250,
-    "last_activity": 1796852808000,
-    "gain_24h": 310,
-    "gain_total": 88332,
-    "start_points": 10,
-    "events_count": 70,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 63,
-      "Claim": 7,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2503,15 +2503,15 @@
   },
   {
     "name": "outlawz_psycho",
-    "points": 6850,
-    "last_activity": 1796853296000,
-    "gain_24h": 0,
-    "gain_total": 23840,
+    "points": 6860,
+    "last_activity": 1796856581000,
+    "gain_24h": 10,
+    "gain_total": 23850,
     "start_points": 80,
-    "events_count": 42,
+    "events_count": 43,
     "active_today": true,
     "breakdown": {
-      "Watch": 42,
+      "Watch": 43,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

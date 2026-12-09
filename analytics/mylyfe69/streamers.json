@@ -774,6 +774,24 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "points": 24250,
+    "last_activity": 1796856426000,
+    "gain_24h": 18880,
+    "gain_total": 42400,
+    "start_points": 10,
+    "events_count": 55,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 52,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "ichigrim",
     "points": 23980,
     "last_activity": 1796852749000,
@@ -787,24 +805,6 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "points": 23840,
-    "last_activity": 1796853039000,
-    "gain_24h": 18470,
-    "gain_total": 41990,
-    "start_points": 10,
-    "events_count": 53,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 51,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

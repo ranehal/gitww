@@ -597,7 +597,7 @@
     "name": "abyzou",
     "points": 15270,
     "last_activity": 1796776537000,
-    "gain_24h": 150,
+    "gain_24h": 140,
     "gain_total": 15720,
     "start_points": 90,
     "events_count": 90,
@@ -882,6 +882,24 @@
     }
   },
   {
+    "name": "denie",
+    "points": 8230,
+    "last_activity": 1796780738000,
+    "gain_24h": 310,
+    "gain_total": 24790,
+    "start_points": 730,
+    "events_count": 72,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 71,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "flow1of1tv",
     "points": 8220,
     "last_activity": 1796776829000,
@@ -931,24 +949,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "denie",
-    "points": 7920,
-    "last_activity": 1796776881000,
-    "gain_24h": 0,
-    "gain_total": 24480,
-    "start_points": 730,
-    "events_count": 70,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 69,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

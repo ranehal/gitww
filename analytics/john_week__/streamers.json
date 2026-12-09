@@ -217,15 +217,15 @@
   },
   {
     "name": "denie",
-    "points": 81688,
-    "last_activity": 1796776573000,
-    "gain_24h": 84,
-    "gain_total": 403096,
+    "points": 82000,
+    "last_activity": 1796780623000,
+    "gain_24h": 396,
+    "gain_total": 403408,
     "start_points": 14166,
-    "events_count": 121,
+    "events_count": 122,
     "active_today": true,
     "breakdown": {
-      "Watch": 110,
+      "Watch": 111,
       "Claim": 11,
       "Streak": 0,
       "Raid": 0,
@@ -1548,6 +1548,24 @@
     }
   },
   {
+    "name": "vbake_",
+    "points": 18700,
+    "last_activity": 1796780721000,
+    "gain_24h": 510,
+    "gain_total": 31520,
+    "start_points": 160,
+    "events_count": 57,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 53,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "demon1",
     "points": 18630,
     "last_activity": 1796776930000,
@@ -1561,24 +1579,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "vbake_",
-    "points": 18190,
-    "last_activity": 1796777001000,
-    "gain_24h": 0,
-    "gain_total": 31010,
-    "start_points": 160,
-    "events_count": 55,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 52,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

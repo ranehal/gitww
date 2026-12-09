@@ -829,16 +829,16 @@
   },
   {
     "name": "shortysheriff",
-    "points": 11830,
-    "last_activity": 1796852921000,
-    "gain_24h": 0,
-    "gain_total": 56520,
+    "points": 12200,
+    "last_activity": 1796854479000,
+    "gain_24h": 370,
+    "gain_total": 56890,
     "start_points": 15970,
-    "events_count": 76,
+    "events_count": 78,
     "active_today": true,
     "breakdown": {
-      "Watch": 75,
-      "Claim": 1,
+      "Watch": 76,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1008,6 +1008,24 @@
     }
   },
   {
+    "name": "sammymedows",
+    "points": 8380,
+    "last_activity": 1796854318000,
+    "gain_24h": 970,
+    "gain_total": 8370,
+    "start_points": 10,
+    "events_count": 42,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 41,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "sarconius",
     "points": 8150,
     "last_activity": 1796853194000,
@@ -1057,24 +1075,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sammymedows",
-    "points": 7970,
-    "last_activity": 1796852899000,
-    "gain_24h": 560,
-    "gain_total": 7960,
-    "start_points": 10,
-    "events_count": 40,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 40,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

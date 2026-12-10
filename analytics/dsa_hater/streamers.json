@@ -361,16 +361,16 @@
   },
   {
     "name": "duhsonva",
-    "points": 66090,
-    "last_activity": 1796909779000,
-    "gain_24h": 680,
-    "gain_total": 150846,
+    "points": 66250,
+    "last_activity": 1796911595000,
+    "gain_24h": 840,
+    "gain_total": 151006,
     "start_points": 37610,
-    "events_count": 108,
+    "events_count": 114,
     "active_today": true,
     "breakdown": {
-      "Watch": 91,
-      "Claim": 17,
+      "Watch": 95,
+      "Claim": 19,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1314,6 +1314,24 @@
     }
   },
   {
+    "name": "sc4p3_fps",
+    "points": 23470,
+    "last_activity": 1796911545000,
+    "gain_24h": 170,
+    "gain_total": 23460,
+    "start_points": 10,
+    "events_count": 52,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 48,
+      "Claim": 4,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "abyzou",
     "points": 23340,
     "last_activity": 1796906016000,
@@ -1327,24 +1345,6 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sc4p3_fps",
-    "points": 23310,
-    "last_activity": 1796907843000,
-    "gain_24h": 10,
-    "gain_total": 23300,
-    "start_points": 10,
-    "events_count": 46,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 44,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

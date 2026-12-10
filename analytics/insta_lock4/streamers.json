@@ -129,7 +129,7 @@
     "name": "pbomba_",
     "points": 110404,
     "last_activity": 1796852789000,
-    "gain_24h": 520,
+    "gain_24h": 0,
     "gain_total": 30830,
     "start_points": 80024,
     "events_count": 118,
@@ -273,7 +273,7 @@
     "name": "emniag",
     "points": 49750,
     "last_activity": 1796858086000,
-    "gain_24h": 1060,
+    "gain_24h": 600,
     "gain_total": 49570,
     "start_points": 180,
     "events_count": 166,
@@ -522,6 +522,24 @@
     }
   },
   {
+    "name": "faded689",
+    "points": 22800,
+    "last_activity": 1796862979000,
+    "gain_24h": 2810,
+    "gain_total": 26420,
+    "start_points": 16890,
+    "events_count": 92,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 84,
+      "Claim": 7,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "king_munc",
     "points": 22790,
     "last_activity": 1791985377000,
@@ -535,24 +553,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "faded689",
-    "points": 22740,
-    "last_activity": 1796862673000,
-    "gain_24h": 1060,
-    "gain_total": 26360,
-    "start_points": 16890,
-    "events_count": 91,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 84,
-      "Claim": 6,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -687,7 +687,7 @@
     "name": "baddieblume",
     "points": 15800,
     "last_activity": 1796860835000,
-    "gain_24h": 960,
+    "gain_24h": 640,
     "gain_total": 15840,
     "start_points": 260,
     "events_count": 73,
@@ -723,7 +723,7 @@
     "name": "abyzou",
     "points": 14480,
     "last_activity": 1796856904000,
-    "gain_24h": 980,
+    "gain_24h": 670,
     "gain_total": 21190,
     "start_points": 10,
     "events_count": 59,
@@ -1299,7 +1299,7 @@
     "name": "therealtae22",
     "points": 7490,
     "last_activity": 1796852750000,
-    "gain_24h": 950,
+    "gain_24h": 640,
     "gain_total": 7690,
     "start_points": 260,
     "events_count": 54,

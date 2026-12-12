@@ -271,16 +271,16 @@
   },
   {
     "name": "emniag",
-    "points": 37010,
-    "last_activity": 1797087045000,
-    "gain_24h": 250,
-    "gain_total": 37000,
+    "points": 37080,
+    "last_activity": 1797087647000,
+    "gain_24h": 320,
+    "gain_total": 37070,
     "start_points": 10,
-    "events_count": 256,
+    "events_count": 258,
     "active_today": true,
     "breakdown": {
-      "Watch": 197,
-      "Claim": 59,
+      "Watch": 198,
+      "Claim": 60,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1800,6 +1800,24 @@
     }
   },
   {
+    "name": "saigeybabey",
+    "points": 3760,
+    "last_activity": 1797087751000,
+    "gain_24h": 310,
+    "gain_total": 4610,
+    "start_points": 12090,
+    "events_count": 84,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 82,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "chawndo",
     "points": 3510,
     "last_activity": 1797082488000,
@@ -1831,24 +1849,6 @@
       "Claim": 43,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "saigeybabey",
-    "points": 3450,
-    "last_activity": 1797082579000,
-    "gain_24h": 0,
-    "gain_total": 4300,
-    "start_points": 12090,
-    "events_count": 83,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 81,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

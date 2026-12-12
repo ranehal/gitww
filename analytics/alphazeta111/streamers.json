@@ -1350,17 +1350,35 @@
     }
   },
   {
-    "name": "adomhamez",
-    "points": 22080,
-    "last_activity": 1797085533000,
-    "gain_24h": 1690,
-    "gain_total": 44170,
+    "name": "sloptv__",
+    "points": 22190,
+    "last_activity": 1797087073000,
+    "gain_24h": 1070,
+    "gain_total": 22180,
     "start_points": 10,
-    "events_count": 57,
+    "events_count": 66,
     "active_today": true,
     "breakdown": {
-      "Watch": 53,
-      "Claim": 3,
+      "Watch": 56,
+      "Claim": 10,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "adomhamez",
+    "points": 22160,
+    "last_activity": 1797086864000,
+    "gain_24h": 1770,
+    "gain_total": 44250,
+    "start_points": 10,
+    "events_count": 60,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 55,
+      "Claim": 4,
       "Streak": 0,
       "Raid": 1,
       "Prediction": 0,
@@ -1381,24 +1399,6 @@
       "Claim": 4,
       "Streak": 0,
       "Raid": 3,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sloptv__",
-    "points": 22050,
-    "last_activity": 1797085846000,
-    "gain_24h": 930,
-    "gain_total": 22040,
-    "start_points": 10,
-    "events_count": 60,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 52,
-      "Claim": 8,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

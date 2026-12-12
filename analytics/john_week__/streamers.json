@@ -577,15 +577,15 @@
   },
   {
     "name": "rallencs2",
-    "points": 42490,
-    "last_activity": 1797082170000,
-    "gain_24h": 0,
-    "gain_total": 98210,
+    "points": 42800,
+    "last_activity": 1797085839000,
+    "gain_24h": 310,
+    "gain_total": 98520,
     "start_points": 32200,
-    "events_count": 64,
+    "events_count": 65,
     "active_today": true,
     "breakdown": {
-      "Watch": 62,
+      "Watch": 63,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -973,15 +973,15 @@
   },
   {
     "name": "mattlibra",
-    "points": 34000,
-    "last_activity": 1797084890000,
-    "gain_24h": 480,
-    "gain_total": 47000,
+    "points": 34020,
+    "last_activity": 1797085775000,
+    "gain_24h": 500,
+    "gain_total": 47020,
     "start_points": 80,
-    "events_count": 59,
+    "events_count": 61,
     "active_today": true,
     "breakdown": {
-      "Watch": 57,
+      "Watch": 59,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -1494,6 +1494,24 @@
     }
   },
   {
+    "name": "sloptv__",
+    "points": 19500,
+    "last_activity": 1797085983000,
+    "gain_24h": 170,
+    "gain_total": 22300,
+    "start_points": 320,
+    "events_count": 95,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 81,
+      "Claim": 14,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "demon1",
     "points": 19450,
     "last_activity": 1797082337000,
@@ -1507,24 +1525,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sloptv__",
-    "points": 19430,
-    "last_activity": 1797085337000,
-    "gain_24h": 100,
-    "gain_total": 22230,
-    "start_points": 320,
-    "events_count": 93,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 80,
-      "Claim": 13,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

@@ -3,11 +3,21 @@
     "id": "all",
     "name": "All Accounts (Combined)",
     "streamers_count": 195,
-    "total_points": 10264365,
-    "gain_24h": 279822,
+    "total_points": 10264375,
+    "gain_24h": 279832,
     "active_today_count": 112,
     "has_data": true,
     "is_current": false
+  },
+  {
+    "id": "dsa_hater",
+    "name": "dsa_hater",
+    "streamers_count": 189,
+    "total_points": 6366592,
+    "gain_24h": 95182,
+    "active_today_count": 113,
+    "has_data": true,
+    "is_current": true
   },
   {
     "id": "aethermain7",
@@ -17,7 +27,7 @@
     "gain_24h": 0,
     "active_today_count": 0,
     "has_data": true,
-    "is_current": true
+    "is_current": false
   },
   {
     "id": "aloneyexe",
@@ -55,16 +65,6 @@
     "streamers_count": 189,
     "total_points": 4666171,
     "gain_24h": 22018,
-    "active_today_count": 113,
-    "has_data": true,
-    "is_current": false
-  },
-  {
-    "id": "dsa_hater",
-    "name": "dsa_hater",
-    "streamers_count": 189,
-    "total_points": 6366592,
-    "gain_24h": 95182,
     "active_today_count": 113,
     "has_data": true,
     "is_current": false
@@ -253,8 +253,8 @@
     "id": "restless_rick",
     "name": "restless_rick",
     "streamers_count": 189,
-    "total_points": 5924108,
-    "gain_24h": 44080,
+    "total_points": 5924168,
+    "gain_24h": 44140,
     "active_today_count": 113,
     "has_data": true,
     "is_current": false
@@ -303,8 +303,8 @@
     "id": "THISseemedFUNNYat3AM",
     "name": "THISseemedFUNNYat3AM",
     "streamers_count": 188,
-    "total_points": 6178428,
-    "gain_24h": 44580,
+    "total_points": 6178438,
+    "gain_24h": 44590,
     "active_today_count": 112,
     "has_data": true,
     "is_current": false

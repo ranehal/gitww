@@ -1675,15 +1675,15 @@
   },
   {
     "name": "sc4p3_fps",
-    "points": 38830,
-    "last_activity": 1797346931000,
-    "gain_24h": 670,
-    "gain_total": 42050,
+    "points": 38840,
+    "last_activity": 1797347218000,
+    "gain_24h": 680,
+    "gain_total": 42060,
     "start_points": 10,
-    "events_count": 98,
+    "events_count": 99,
     "active_today": true,
     "breakdown": {
-      "Watch": 84,
+      "Watch": 85,
       "Claim": 14,
       "Streak": 0,
       "Raid": 0,
@@ -2808,24 +2808,6 @@
     }
   },
   {
-    "name": "b7nnzy",
-    "points": 9000,
-    "last_activity": 1793604054000,
-    "gain_24h": 0,
-    "gain_total": 13060,
-    "start_points": 580,
-    "events_count": 31,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 31,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "dirkdontlose",
     "points": 9000,
     "last_activity": 1793604054000,
@@ -2836,6 +2818,24 @@
     "active_today": false,
     "breakdown": {
       "Watch": 30,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "b7nnzy",
+    "points": 9000,
+    "last_activity": 1793604054000,
+    "gain_24h": 0,
+    "gain_total": 13060,
+    "start_points": 580,
+    "events_count": 31,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 31,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

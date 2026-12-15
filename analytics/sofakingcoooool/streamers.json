@@ -199,18 +199,18 @@
   },
   {
     "name": "topshoter_no",
-    "points": 106820,
-    "last_activity": 1797352876000,
-    "gain_24h": 950,
-    "gain_total": 6020,
+    "points": 107070,
+    "last_activity": 1797353099000,
+    "gain_24h": 1200,
+    "gain_total": 6270,
     "start_points": 106830,
-    "events_count": 63,
+    "events_count": 64,
     "active_today": true,
     "breakdown": {
       "Watch": 49,
       "Claim": 14,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -337,6 +337,24 @@
       "Claim": 13,
       "Streak": 0,
       "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "plaguejestersky",
+    "points": 70100,
+    "last_activity": 1797353176000,
+    "gain_24h": 510,
+    "gain_total": 174680,
+    "start_points": 2890,
+    "events_count": 115,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 96,
+      "Claim": 18,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -991,15 +1009,15 @@
   },
   {
     "name": "mattlibra",
-    "points": 28350,
-    "last_activity": 1797352786000,
-    "gain_24h": 1020,
-    "gain_total": 28020,
+    "points": 28360,
+    "last_activity": 1797353086000,
+    "gain_24h": 1030,
+    "gain_total": 28030,
     "start_points": 330,
-    "events_count": 90,
+    "events_count": 91,
     "active_today": true,
     "breakdown": {
-      "Watch": 78,
+      "Watch": 79,
       "Claim": 12,
       "Streak": 0,
       "Raid": 0,
@@ -2137,24 +2155,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "plaguejestersky",
-    "points": 10370,
-    "last_activity": 1797343237000,
-    "gain_24h": 0,
-    "gain_total": 114950,
-    "start_points": 2890,
-    "events_count": 113,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 95,
-      "Claim": 17,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

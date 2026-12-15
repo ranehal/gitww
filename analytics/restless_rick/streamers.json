@@ -397,15 +397,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 57880,
-    "last_activity": 1797352991000,
-    "gain_24h": 2710,
-    "gain_total": 80250,
+    "points": 57890,
+    "last_activity": 1797353445000,
+    "gain_24h": 2720,
+    "gain_total": 80260,
     "start_points": 10,
-    "events_count": 100,
+    "events_count": 101,
     "active_today": true,
     "breakdown": {
-      "Watch": 85,
+      "Watch": 86,
       "Claim": 15,
       "Streak": 0,
       "Raid": 0,
@@ -1026,6 +1026,24 @@
     }
   },
   {
+    "name": "plaguejestersky",
+    "points": 25720,
+    "last_activity": 1797353365000,
+    "gain_24h": 460,
+    "gain_total": 25150,
+    "start_points": 570,
+    "events_count": 47,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 45,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "anonymousashlar",
     "points": 25540,
     "last_activity": 1797343565000,
@@ -1039,24 +1057,6 @@
       "Claim": 5,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "plaguejestersky",
-    "points": 25260,
-    "last_activity": 1797343903000,
-    "gain_24h": 0,
-    "gain_total": 24690,
-    "start_points": 570,
-    "events_count": 46,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 44,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -3150,6 +3150,24 @@
     }
   },
   {
+    "name": "joeycc_",
+    "points": 1050,
+    "last_activity": 1797353453000,
+    "gain_24h": 670,
+    "gain_total": 730,
+    "start_points": 320,
+    "events_count": 19,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 18,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "itszedar",
     "points": 980,
     "last_activity": 1793604229000,
@@ -3233,24 +3251,6 @@
     "breakdown": {
       "Watch": 17,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "joeycc_",
-    "points": 690,
-    "last_activity": 1797343681000,
-    "gain_24h": 310,
-    "gain_total": 370,
-    "start_points": 320,
-    "events_count": 18,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 17,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

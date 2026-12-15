@@ -109,16 +109,16 @@
   },
   {
     "name": "topshoter_no",
-    "points": 127660,
-    "last_activity": 1797351553000,
-    "gain_24h": 1420,
-    "gain_total": 20830,
+    "points": 127740,
+    "last_activity": 1797352451000,
+    "gain_24h": 1500,
+    "gain_total": 20910,
     "start_points": 106830,
-    "events_count": 49,
+    "events_count": 53,
     "active_today": true,
     "breakdown": {
-      "Watch": 39,
-      "Claim": 10,
+      "Watch": 42,
+      "Claim": 11,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -792,6 +792,24 @@
     }
   },
   {
+    "name": "mattlibra",
+    "points": 41330,
+    "last_activity": 1797352620000,
+    "gain_24h": 1170,
+    "gain_total": 41250,
+    "start_points": 80,
+    "events_count": 104,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 90,
+      "Claim": 14,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "beastnamedjon",
     "points": 41270,
     "last_activity": 1791985343000,
@@ -805,24 +823,6 @@
       "Claim": 9,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "mattlibra",
-    "points": 41240,
-    "last_activity": 1797351395000,
-    "gain_24h": 1080,
-    "gain_total": 41160,
-    "start_points": 80,
-    "events_count": 100,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 87,
-      "Claim": 13,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

@@ -3,11 +3,21 @@
     "id": "all",
     "name": "All Accounts (Combined)",
     "streamers_count": 195,
-    "total_points": 10236265,
-    "gain_24h": 252442,
+    "total_points": 10236325,
+    "gain_24h": 252502,
     "active_today_count": 112,
     "has_data": true,
     "is_current": false
+  },
+  {
+    "id": "dsa_hater",
+    "name": "dsa_hater",
+    "streamers_count": 189,
+    "total_points": 6368632,
+    "gain_24h": 97222,
+    "active_today_count": 113,
+    "has_data": true,
+    "is_current": true
   },
   {
     "id": "aethermain7",
@@ -17,7 +27,7 @@
     "gain_24h": 0,
     "active_today_count": 0,
     "has_data": true,
-    "is_current": true
+    "is_current": false
   },
   {
     "id": "aloneyexe",
@@ -55,16 +65,6 @@
     "streamers_count": 189,
     "total_points": 4668631,
     "gain_24h": 24118,
-    "active_today_count": 113,
-    "has_data": true,
-    "is_current": false
-  },
-  {
-    "id": "dsa_hater",
-    "name": "dsa_hater",
-    "streamers_count": 189,
-    "total_points": 6368632,
-    "gain_24h": 97222,
     "active_today_count": 113,
     "has_data": true,
     "is_current": false
@@ -113,8 +113,8 @@
     "id": "godzilloaa",
     "name": "godzilloaa",
     "streamers_count": 186,
-    "total_points": 3042096,
-    "gain_24h": 49400,
+    "total_points": 3042156,
+    "gain_24h": 49460,
     "active_today_count": 111,
     "has_data": true,
     "is_current": false
@@ -203,8 +203,8 @@
     "id": "mylyfe69",
     "name": "mylyfe69",
     "streamers_count": 188,
-    "total_points": 4509556,
-    "gain_24h": 51020,
+    "total_points": 4509566,
+    "gain_24h": 51030,
     "active_today_count": 112,
     "has_data": true,
     "is_current": false
@@ -313,8 +313,8 @@
     "id": "thomus_shebly",
     "name": "thomus_shebly",
     "streamers_count": 189,
-    "total_points": 5778787,
-    "gain_24h": 32712,
+    "total_points": 5778847,
+    "gain_24h": 32772,
     "active_today_count": 113,
     "has_data": true,
     "is_current": false
@@ -333,8 +333,8 @@
     "id": "Vodar_Jol",
     "name": "Vodar_Jol",
     "streamers_count": 188,
-    "total_points": 3934658,
-    "gain_24h": 30580,
+    "total_points": 3934668,
+    "gain_24h": 30590,
     "active_today_count": 112,
     "has_data": true,
     "is_current": false

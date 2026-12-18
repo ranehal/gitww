@@ -702,6 +702,24 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "points": 27810,
+    "last_activity": 1797632656000,
+    "gain_24h": 460,
+    "gain_total": 85300,
+    "start_points": 320,
+    "events_count": 53,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 50,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "r20cs",
     "points": 27590,
     "last_activity": 1791985738000,
@@ -715,24 +733,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "points": 27350,
-    "last_activity": 1797621582000,
-    "gain_24h": 0,
-    "gain_total": 84840,
-    "start_points": 320,
-    "events_count": 52,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 49,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -1603,18 +1603,18 @@
   },
   {
     "name": "jllei",
-    "points": 11200,
-    "last_activity": 1797624879000,
-    "gain_24h": 10,
-    "gain_total": 10930,
+    "points": 11450,
+    "last_activity": 1797632535000,
+    "gain_24h": 260,
+    "gain_total": 11180,
     "start_points": 270,
-    "events_count": 49,
+    "events_count": 50,
     "active_today": true,
     "breakdown": {
       "Watch": 49,
       "Claim": 0,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

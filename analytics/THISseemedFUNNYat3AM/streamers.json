@@ -684,6 +684,24 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "points": 48410,
+    "last_activity": 1797632677000,
+    "gain_24h": 460,
+    "gain_total": 125960,
+    "start_points": 10,
+    "events_count": 59,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 56,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "faded689",
     "points": 48360,
     "last_activity": 1797621828000,
@@ -695,24 +713,6 @@
     "breakdown": {
       "Watch": 83,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "points": 47950,
-    "last_activity": 1797621593000,
-    "gain_24h": 0,
-    "gain_total": 125500,
-    "start_points": 10,
-    "events_count": 58,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 55,
-      "Claim": 3,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1459,18 +1459,18 @@
   },
   {
     "name": "jllei",
-    "points": 24780,
-    "last_activity": 1797629925000,
-    "gain_24h": 530,
-    "gain_total": 36710,
+    "points": 25030,
+    "last_activity": 1797632535000,
+    "gain_24h": 780,
+    "gain_total": 36960,
     "start_points": 420,
-    "events_count": 63,
+    "events_count": 64,
     "active_today": true,
     "breakdown": {
       "Watch": 60,
       "Claim": 3,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1944,6 +1944,24 @@
     }
   },
   {
+    "name": "zobstan",
+    "points": 16570,
+    "last_activity": 1797632748000,
+    "gain_24h": 1040,
+    "gain_total": 15930,
+    "start_points": 640,
+    "events_count": 77,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 69,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "baconsbeta",
     "points": 16500,
     "last_activity": 1793604763000,
@@ -1955,24 +1973,6 @@
     "breakdown": {
       "Watch": 63,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "zobstan",
-    "points": 16500,
-    "last_activity": 1797632146000,
-    "gain_24h": 970,
-    "gain_total": 15860,
-    "start_points": 640,
-    "events_count": 75,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 68,
-      "Claim": 7,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

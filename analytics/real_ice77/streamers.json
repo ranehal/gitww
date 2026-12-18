@@ -613,15 +613,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 51680,
-    "last_activity": 1797621473000,
-    "gain_24h": 0,
-    "gain_total": 51670,
+    "points": 52140,
+    "last_activity": 1797632697000,
+    "gain_24h": 460,
+    "gain_total": 52130,
     "start_points": 10,
-    "events_count": 68,
+    "events_count": 69,
     "active_today": true,
     "breakdown": {
-      "Watch": 62,
+      "Watch": 63,
       "Claim": 6,
       "Streak": 0,
       "Raid": 0,
@@ -1332,6 +1332,24 @@
     }
   },
   {
+    "name": "jllei",
+    "points": 27300,
+    "last_activity": 1797632535000,
+    "gain_24h": 0,
+    "gain_total": 33370,
+    "start_points": 270,
+    "events_count": 92,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 76,
+      "Claim": 15,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "terraformer20",
     "points": 27250,
     "last_activity": 1797621350000,
@@ -1343,24 +1361,6 @@
     "breakdown": {
       "Watch": 54,
       "Claim": 4,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "jllei",
-    "points": 27050,
-    "last_activity": 1797632376000,
-    "gain_24h": 0,
-    "gain_total": 33120,
-    "start_points": 270,
-    "events_count": 91,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 76,
-      "Claim": 15,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

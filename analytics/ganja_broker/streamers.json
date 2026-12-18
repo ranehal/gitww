@@ -415,15 +415,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 64540,
-    "last_activity": 1797621477000,
-    "gain_24h": 0,
-    "gain_total": 64530,
+    "points": 65000,
+    "last_activity": 1797632695000,
+    "gain_24h": 460,
+    "gain_total": 64990,
     "start_points": 10,
-    "events_count": 110,
+    "events_count": 111,
     "active_today": true,
     "breakdown": {
-      "Watch": 94,
+      "Watch": 95,
       "Claim": 16,
       "Streak": 0,
       "Raid": 0,
@@ -1296,6 +1296,24 @@
     }
   },
   {
+    "name": "jllei",
+    "points": 26950,
+    "last_activity": 1797632536000,
+    "gain_24h": 890,
+    "gain_total": 26620,
+    "start_points": 330,
+    "events_count": 97,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 80,
+      "Claim": 16,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "anonymousashlar",
     "points": 26880,
     "last_activity": 1797621848000,
@@ -1327,24 +1345,6 @@
       "Claim": 11,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "jllei",
-    "points": 26690,
-    "last_activity": 1797632234000,
-    "gain_24h": 630,
-    "gain_total": 26360,
-    "start_points": 330,
-    "events_count": 95,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 79,
-      "Claim": 16,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

@@ -235,15 +235,15 @@
   },
   {
     "name": "emniag",
-    "points": 66880,
-    "last_activity": 1797627678000,
-    "gain_24h": 1330,
-    "gain_total": 115700,
+    "points": 66890,
+    "last_activity": 1797627972000,
+    "gain_24h": 1340,
+    "gain_total": 115710,
     "start_points": 250,
-    "events_count": 334,
+    "events_count": 335,
     "active_today": true,
     "breakdown": {
-      "Watch": 261,
+      "Watch": 262,
       "Claim": 73,
       "Streak": 0,
       "Raid": 0,
@@ -738,6 +738,24 @@
     }
   },
   {
+    "name": "abyzou",
+    "points": 13880,
+    "last_activity": 1797628305000,
+    "gain_24h": 640,
+    "gain_total": 28190,
+    "start_points": 10,
+    "events_count": 86,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 76,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "wockhardtxx",
     "points": 13830,
     "last_activity": 1793604535000,
@@ -756,34 +774,16 @@
     }
   },
   {
-    "name": "abyzou",
-    "points": 13810,
-    "last_activity": 1797627667000,
-    "gain_24h": 570,
-    "gain_total": 28120,
-    "start_points": 10,
-    "events_count": 83,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 74,
-      "Claim": 7,
-      "Streak": 0,
-      "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "shortysheriff",
-    "points": 12130,
-    "last_activity": 1797621446000,
-    "gain_24h": 0,
-    "gain_total": 42720,
+    "points": 12140,
+    "last_activity": 1797628275000,
+    "gain_24h": 10,
+    "gain_total": 42730,
     "start_points": 15970,
-    "events_count": 93,
+    "events_count": 94,
     "active_today": true,
     "breakdown": {
-      "Watch": 92,
+      "Watch": 93,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -3063,7 +3063,7 @@
     "name": "arv1xi",
     "points": 270,
     "last_activity": 1797621581000,
-    "gain_24h": 50,
+    "gain_24h": 0,
     "gain_total": 980,
     "start_points": 10,
     "events_count": 79,

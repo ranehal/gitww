@@ -757,15 +757,15 @@
   },
   {
     "name": "shortysheriff",
-    "points": 15530,
-    "last_activity": 1797621518000,
-    "gain_24h": 0,
-    "gain_total": 43690,
+    "points": 15540,
+    "last_activity": 1797628223000,
+    "gain_24h": 10,
+    "gain_total": 43700,
     "start_points": 15970,
-    "events_count": 103,
+    "events_count": 104,
     "active_today": true,
     "breakdown": {
-      "Watch": 103,
+      "Watch": 104,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -2520,6 +2520,24 @@
     }
   },
   {
+    "name": "zobstan",
+    "points": 2360,
+    "last_activity": 1797628100000,
+    "gain_24h": 310,
+    "gain_total": 2620,
+    "start_points": 300,
+    "events_count": 53,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 53,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "spitafexcs",
     "points": 2340,
     "last_activity": 1797622013000,
@@ -2620,24 +2638,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 53,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "zobstan",
-    "points": 2050,
-    "last_activity": 1797621968000,
-    "gain_24h": 0,
-    "gain_total": 2310,
-    "start_points": 300,
-    "events_count": 52,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 52,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -2955,7 +2955,7 @@
     "name": "arv1xi",
     "points": 750,
     "last_activity": 1797621673000,
-    "gain_24h": 20,
+    "gain_24h": 0,
     "gain_total": 15210,
     "start_points": 630,
     "events_count": 94,

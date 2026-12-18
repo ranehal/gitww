@@ -289,15 +289,15 @@
   },
   {
     "name": "emniag",
-    "points": 44480,
-    "last_activity": 1797627616000,
-    "gain_24h": 1260,
-    "gain_total": 79360,
+    "points": 44490,
+    "last_activity": 1797627926000,
+    "gain_24h": 1270,
+    "gain_total": 79370,
     "start_points": 10,
-    "events_count": 304,
+    "events_count": 305,
     "active_today": true,
     "breakdown": {
-      "Watch": 233,
+      "Watch": 234,
       "Claim": 71,
       "Streak": 0,
       "Raid": 0,
@@ -613,16 +613,16 @@
   },
   {
     "name": "abyzou",
-    "points": 17610,
-    "last_activity": 1797627794000,
-    "gain_24h": 17600,
-    "gain_total": 34780,
+    "points": 17680,
+    "last_activity": 1797628454000,
+    "gain_24h": 17670,
+    "gain_total": 34850,
     "start_points": 90,
-    "events_count": 112,
+    "events_count": 115,
     "active_today": true,
     "breakdown": {
-      "Watch": 99,
-      "Claim": 11,
+      "Watch": 101,
+      "Claim": 12,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -792,6 +792,24 @@
     }
   },
   {
+    "name": "shortysheriff",
+    "points": 10610,
+    "last_activity": 1797628404000,
+    "gain_24h": 370,
+    "gain_total": 45920,
+    "start_points": 15970,
+    "events_count": 102,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 99,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "sarconius",
     "points": 10580,
     "last_activity": 1797621746000,
@@ -805,24 +823,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "shortysheriff",
-    "points": 10300,
-    "last_activity": 1797621439000,
-    "gain_24h": 60,
-    "gain_total": 45610,
-    "start_points": 15970,
-    "events_count": 101,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 98,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -3063,7 +3063,7 @@
     "name": "arv1xi",
     "points": 200,
     "last_activity": 1797621585000,
-    "gain_24h": 70,
+    "gain_24h": 50,
     "gain_total": 190,
     "start_points": 10,
     "events_count": 88,

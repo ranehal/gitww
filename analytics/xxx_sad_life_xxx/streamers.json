@@ -847,15 +847,15 @@
   },
   {
     "name": "slayer_izaya",
-    "points": 21200,
-    "last_activity": 1797630235000,
-    "gain_24h": 920,
-    "gain_total": 20120,
+    "points": 21210,
+    "last_activity": 1797630517000,
+    "gain_24h": 930,
+    "gain_total": 20130,
     "start_points": 1080,
-    "events_count": 81,
+    "events_count": 82,
     "active_today": true,
     "breakdown": {
-      "Watch": 74,
+      "Watch": 75,
       "Claim": 7,
       "Streak": 0,
       "Raid": 0,
@@ -2322,6 +2322,24 @@
     }
   },
   {
+    "name": "outlawz_psycho",
+    "points": 4460,
+    "last_activity": 1797630588000,
+    "gain_24h": 360,
+    "gain_total": 4450,
+    "start_points": 10,
+    "events_count": 40,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 39,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "thegoldenboyshow_",
     "points": 4320,
     "last_activity": 1793604669000,
@@ -2407,24 +2425,6 @@
       "Claim": 4,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "outlawz_psycho",
-    "points": 4100,
-    "last_activity": 1797621941000,
-    "gain_24h": 0,
-    "gain_total": 4090,
-    "start_points": 10,
-    "events_count": 38,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 38,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

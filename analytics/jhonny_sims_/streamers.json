@@ -145,16 +145,16 @@
   },
   {
     "name": "duhsonva",
-    "points": 101220,
-    "last_activity": 1797629745000,
-    "gain_24h": 2670,
-    "gain_total": 89260,
+    "points": 101280,
+    "last_activity": 1797630057000,
+    "gain_24h": 2730,
+    "gain_total": 89320,
     "start_points": 37610,
-    "events_count": 251,
+    "events_count": 253,
     "active_today": true,
     "breakdown": {
-      "Watch": 197,
-      "Claim": 54,
+      "Watch": 198,
+      "Claim": 55,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1296,6 +1296,24 @@
     }
   },
   {
+    "name": "slayer_izaya",
+    "points": 15720,
+    "last_activity": 1797630019000,
+    "gain_24h": 620,
+    "gain_total": 32470,
+    "start_points": 590,
+    "events_count": 73,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 69,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "symc0e",
     "points": 15720,
     "last_activity": 1797621331000,
@@ -1309,24 +1327,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "slayer_izaya",
-    "points": 15710,
-    "last_activity": 1797629713000,
-    "gain_24h": 610,
-    "gain_total": 32460,
-    "start_points": 590,
-    "events_count": 72,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 68,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

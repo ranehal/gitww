@@ -829,15 +829,15 @@
   },
   {
     "name": "furi",
-    "points": 43780,
-    "last_activity": 1797628666000,
-    "gain_24h": 1080,
-    "gain_total": 9150,
+    "points": 43790,
+    "last_activity": 1797628966000,
+    "gain_24h": 1090,
+    "gain_total": 9160,
     "start_points": 34630,
-    "events_count": 43,
+    "events_count": 44,
     "active_today": true,
     "breakdown": {
-      "Watch": 39,
+      "Watch": 40,
       "Claim": 4,
       "Streak": 0,
       "Raid": 0,
@@ -1011,7 +1011,7 @@
     "name": "baddieblume",
     "points": 34720,
     "last_activity": 1797621884000,
-    "gain_24h": 250,
+    "gain_24h": 0,
     "gain_total": 34470,
     "start_points": 250,
     "events_count": 66,
@@ -1191,7 +1191,7 @@
     "name": "abyzou",
     "points": 30090,
     "last_activity": 1797625477000,
-    "gain_24h": 720,
+    "gain_24h": 470,
     "gain_total": 29830,
     "start_points": 260,
     "events_count": 67,
@@ -2088,6 +2088,24 @@
     }
   },
   {
+    "name": "zobstan",
+    "points": 14100,
+    "last_activity": 1797629115000,
+    "gain_24h": 600,
+    "gain_total": 13460,
+    "start_points": 640,
+    "events_count": 69,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 66,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "jsaxter",
     "points": 14080,
     "last_activity": 1797621822000,
@@ -2099,24 +2117,6 @@
     "breakdown": {
       "Watch": 117,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "zobstan",
-    "points": 14030,
-    "last_activity": 1797628516000,
-    "gain_24h": 530,
-    "gain_total": 13390,
-    "start_points": 640,
-    "events_count": 67,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 65,
-      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

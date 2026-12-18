@@ -235,16 +235,16 @@
   },
   {
     "name": "emniag",
-    "points": 59300,
-    "last_activity": 1797631818000,
-    "gain_24h": 2130,
-    "gain_total": 59120,
+    "points": 59360,
+    "last_activity": 1797632107000,
+    "gain_24h": 2190,
+    "gain_total": 59180,
     "start_points": 180,
-    "events_count": 251,
+    "events_count": 252,
     "active_today": true,
     "breakdown": {
       "Watch": 200,
-      "Claim": 51,
+      "Claim": 52,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -631,15 +631,15 @@
   },
   {
     "name": "abyzou",
-    "points": 17710,
-    "last_activity": 1797631666000,
-    "gain_24h": 950,
-    "gain_total": 24420,
+    "points": 17720,
+    "last_activity": 1797631955000,
+    "gain_24h": 960,
+    "gain_total": 24430,
     "start_points": 10,
-    "events_count": 96,
+    "events_count": 97,
     "active_today": true,
     "breakdown": {
-      "Watch": 86,
+      "Watch": 87,
       "Claim": 8,
       "Streak": 0,
       "Raid": 2,
@@ -1602,6 +1602,24 @@
     }
   },
   {
+    "name": "slayer_izaya",
+    "points": 6940,
+    "last_activity": 1797631986000,
+    "gain_24h": 560,
+    "gain_total": 6930,
+    "start_points": 10,
+    "events_count": 33,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 31,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "cato_cm",
     "points": 6910,
     "last_activity": 1797621911000,
@@ -1651,24 +1669,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "slayer_izaya",
-    "points": 6690,
-    "last_activity": 1797623437000,
-    "gain_24h": 310,
-    "gain_total": 6680,
-    "start_points": 10,
-    "events_count": 32,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 31,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

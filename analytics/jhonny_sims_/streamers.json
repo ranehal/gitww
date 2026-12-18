@@ -252,6 +252,24 @@
     }
   },
   {
+    "name": "flow1of1tv",
+    "points": 61130,
+    "last_activity": 1797633754000,
+    "gain_24h": 600,
+    "gain_total": 61120,
+    "start_points": 10,
+    "events_count": 135,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 112,
+      "Claim": 23,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "benolaie",
     "points": 61130,
     "last_activity": 1791985420000,
@@ -265,24 +283,6 @@
       "Claim": 22,
       "Streak": 0,
       "Raid": 3,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flow1of1tv",
-    "points": 61070,
-    "last_activity": 1797633461000,
-    "gain_24h": 540,
-    "gain_total": 61060,
-    "start_points": 10,
-    "events_count": 134,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 112,
-      "Claim": 22,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

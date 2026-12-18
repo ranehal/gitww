@@ -271,15 +271,15 @@
   },
   {
     "name": "goosebian",
-    "points": 91040,
-    "last_activity": 1797621838000,
-    "gain_24h": 10,
-    "gain_total": 40580,
+    "points": 91050,
+    "last_activity": 1797624916000,
+    "gain_24h": 20,
+    "gain_total": 40590,
     "start_points": 65040,
-    "events_count": 119,
+    "events_count": 120,
     "active_today": true,
     "breakdown": {
-      "Watch": 108,
+      "Watch": 109,
       "Claim": 9,
       "Streak": 0,
       "Raid": 2,
@@ -1260,6 +1260,24 @@
     }
   },
   {
+    "name": "emniag",
+    "points": 27580,
+    "last_activity": 1797624826000,
+    "gain_24h": 1480,
+    "gain_total": 37440,
+    "start_points": 10,
+    "events_count": 104,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 89,
+      "Claim": 15,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "abyzou",
     "points": 27140,
     "last_activity": 1797624651000,
@@ -1273,24 +1291,6 @@
       "Claim": 4,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "emniag",
-    "points": 27120,
-    "last_activity": 1797621814000,
-    "gain_24h": 1020,
-    "gain_total": 36980,
-    "start_points": 10,
-    "events_count": 103,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 88,
-      "Claim": 15,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

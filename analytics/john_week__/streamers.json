@@ -360,6 +360,24 @@
     }
   },
   {
+    "name": "estoniaman",
+    "points": 69222,
+    "last_activity": 1797627612000,
+    "gain_24h": 760,
+    "gain_total": 786482,
+    "start_points": 38902,
+    "events_count": 137,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 111,
+      "Claim": 24,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "king_munc",
     "points": 69220,
     "last_activity": 1791985327000,
@@ -378,28 +396,10 @@
     }
   },
   {
-    "name": "estoniaman",
-    "points": 69162,
-    "last_activity": 1797627310000,
-    "gain_24h": 700,
-    "gain_total": 786422,
-    "start_points": 38902,
-    "events_count": 135,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 110,
-      "Claim": 23,
-      "Streak": 0,
-      "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "spolli1_",
     "points": 62340,
     "last_activity": 1797621509000,
-    "gain_24h": 250,
+    "gain_24h": 0,
     "gain_total": 242310,
     "start_points": 21560,
     "events_count": 116,
@@ -1315,16 +1315,16 @@
   },
   {
     "name": "sloptv__",
-    "points": 24260,
-    "last_activity": 1797627377000,
-    "gain_24h": 1270,
-    "gain_total": 41890,
+    "points": 24320,
+    "last_activity": 1797627671000,
+    "gain_24h": 1330,
+    "gain_total": 41950,
     "start_points": 320,
-    "events_count": 118,
+    "events_count": 120,
     "active_today": true,
     "breakdown": {
-      "Watch": 100,
-      "Claim": 18,
+      "Watch": 101,
+      "Claim": 19,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

@@ -685,15 +685,15 @@
   },
   {
     "name": "adomhamez",
-    "points": 28110,
-    "last_activity": 1797633368000,
-    "gain_24h": 600,
-    "gain_total": 50000,
+    "points": 28120,
+    "last_activity": 1797633673000,
+    "gain_24h": 610,
+    "gain_total": 50010,
     "start_points": 250,
-    "events_count": 70,
+    "events_count": 71,
     "active_today": true,
     "breakdown": {
-      "Watch": 67,
+      "Watch": 68,
       "Claim": 3,
       "Streak": 0,
       "Raid": 0,
@@ -2538,6 +2538,24 @@
     }
   },
   {
+    "name": "furi",
+    "points": 5320,
+    "last_activity": 1797633691000,
+    "gain_24h": 770,
+    "gain_total": 3330,
+    "start_points": 1990,
+    "events_count": 31,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 29,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "beastnamedjon",
     "points": 5300,
     "last_activity": 1791944124000,
@@ -2587,24 +2605,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "furi",
-    "points": 5070,
-    "last_activity": 1797625980000,
-    "gain_24h": 520,
-    "gain_total": 3080,
-    "start_points": 1990,
-    "events_count": 30,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 29,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

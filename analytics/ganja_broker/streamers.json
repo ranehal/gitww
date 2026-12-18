@@ -631,18 +631,18 @@
   },
   {
     "name": "furi",
-    "points": 47610,
-    "last_activity": 1797622001000,
-    "gain_24h": 460,
-    "gain_total": 2310,
+    "points": 47860,
+    "last_activity": 1797633685000,
+    "gain_24h": 710,
+    "gain_total": 2560,
     "start_points": 45300,
-    "events_count": 25,
+    "events_count": 26,
     "active_today": true,
     "breakdown": {
       "Watch": 25,
       "Claim": 0,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -900,6 +900,24 @@
     }
   },
   {
+    "name": "adomhamez",
+    "points": 37370,
+    "last_activity": 1797633695000,
+    "gain_24h": 240,
+    "gain_total": 35890,
+    "start_points": 1480,
+    "events_count": 84,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 75,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "fermboss0",
     "points": 37330,
     "last_activity": 1793344153000,
@@ -913,24 +931,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "adomhamez",
-    "points": 37310,
-    "last_activity": 1797633407000,
-    "gain_24h": 180,
-    "gain_total": 35830,
-    "start_points": 1480,
-    "events_count": 83,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 75,
-      "Claim": 7,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

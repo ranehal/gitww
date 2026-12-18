@@ -613,16 +613,16 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 47030,
-    "last_activity": 1797635146000,
-    "gain_24h": 690,
-    "gain_total": 98112,
+    "points": 47090,
+    "last_activity": 1797635768000,
+    "gain_24h": 750,
+    "gain_total": 98172,
     "start_points": 10,
-    "events_count": 108,
+    "events_count": 110,
     "active_today": true,
     "breakdown": {
-      "Watch": 94,
-      "Claim": 14,
+      "Watch": 95,
+      "Claim": 15,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1026,6 +1026,24 @@
     }
   },
   {
+    "name": "baddieblume",
+    "points": 32470,
+    "last_activity": 1797635686000,
+    "gain_24h": 510,
+    "gain_total": 40930,
+    "start_points": 250,
+    "events_count": 79,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 70,
+      "Claim": 6,
+      "Streak": 0,
+      "Raid": 3,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "kurumichaos",
     "points": 32270,
     "last_activity": 1797621836000,
@@ -1039,24 +1057,6 @@
       "Claim": 6,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "baddieblume",
-    "points": 31960,
-    "last_activity": 1797621603000,
-    "gain_24h": 0,
-    "gain_total": 40420,
-    "start_points": 250,
-    "events_count": 77,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 69,
-      "Claim": 5,
-      "Streak": 0,
-      "Raid": 3,
       "Prediction": 0,
       "Other": 0
     }

@@ -414,24 +414,6 @@
     }
   },
   {
-    "name": "krumzzz",
-    "points": 102900,
-    "last_activity": 1797621526000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 102900,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "annyquilladora",
     "points": 102070,
     "last_activity": 1791985330000,
@@ -1147,6 +1129,24 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "krumzzz",
+    "points": 53830,
+    "last_activity": 1797650024000,
+    "gain_24h": 1270,
+    "gain_total": 65680,
+    "start_points": 660,
+    "events_count": 194,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 156,
+      "Claim": 37,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -2992,12 +2992,12 @@
     "points": 6580,
     "last_activity": 1790667359000,
     "gain_24h": 0,
-    "gain_total": 5980,
-    "start_points": 1440,
-    "events_count": 4,
+    "gain_total": 5140,
+    "start_points": 2300,
+    "events_count": 5,
     "active_today": false,
     "breakdown": {
-      "Watch": 4,
+      "Watch": 5,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

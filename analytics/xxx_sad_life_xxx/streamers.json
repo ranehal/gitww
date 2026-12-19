@@ -505,18 +505,36 @@
   },
   {
     "name": "vulture5x",
-    "points": 31550,
-    "last_activity": 1797621471000,
-    "gain_24h": 0,
-    "gain_total": 49600,
+    "points": 31860,
+    "last_activity": 1797639756000,
+    "gain_24h": 310,
+    "gain_total": 49910,
     "start_points": 10,
-    "events_count": 65,
+    "events_count": 66,
     "active_today": true,
     "breakdown": {
-      "Watch": 59,
+      "Watch": 60,
       "Claim": 6,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "the_office_nerd",
+    "points": 30510,
+    "last_activity": 1797640008000,
+    "gain_24h": 80,
+    "gain_total": 56630,
+    "start_points": 16960,
+    "events_count": 84,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 81,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -535,24 +553,6 @@
       "Claim": 7,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "the_office_nerd",
-    "points": 30450,
-    "last_activity": 1797639597000,
-    "gain_24h": 20,
-    "gain_total": 56570,
-    "start_points": 16960,
-    "events_count": 83,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 81,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -2214,6 +2214,24 @@
     }
   },
   {
+    "name": "flipnekotv",
+    "points": 5710,
+    "last_activity": 1797639940000,
+    "gain_24h": 410,
+    "gain_total": 5700,
+    "start_points": 10,
+    "events_count": 54,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 53,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "blamzzy",
     "points": 5630,
     "last_activity": 1793604340000,
@@ -2260,24 +2278,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 33,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flipnekotv",
-    "points": 5300,
-    "last_activity": 1797621959000,
-    "gain_24h": 0,
-    "gain_total": 5290,
-    "start_points": 10,
-    "events_count": 52,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 52,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

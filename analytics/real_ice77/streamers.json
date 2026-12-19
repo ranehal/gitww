@@ -631,15 +631,15 @@
   },
   {
     "name": "vulture5x",
-    "points": 50690,
-    "last_activity": 1797621713000,
-    "gain_24h": 510,
-    "gain_total": 50370,
+    "points": 51150,
+    "last_activity": 1797639945000,
+    "gain_24h": 970,
+    "gain_total": 50830,
     "start_points": 320,
-    "events_count": 57,
+    "events_count": 58,
     "active_today": true,
     "breakdown": {
-      "Watch": 55,
+      "Watch": 56,
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
@@ -2268,6 +2268,24 @@
     }
   },
   {
+    "name": "flipnekotv",
+    "points": 11200,
+    "last_activity": 1797639870000,
+    "gain_24h": 460,
+    "gain_total": 22900,
+    "start_points": 250,
+    "events_count": 108,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 105,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "kookiekiku",
     "points": 11010,
     "last_activity": 1793604780000,
@@ -2281,24 +2299,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "flipnekotv",
-    "points": 10740,
-    "last_activity": 1797621890000,
-    "gain_24h": 0,
-    "gain_total": 22440,
-    "start_points": 250,
-    "events_count": 107,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 104,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

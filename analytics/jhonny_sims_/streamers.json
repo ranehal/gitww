@@ -253,15 +253,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 61530,
-    "last_activity": 1797638898000,
-    "gain_24h": 1000,
-    "gain_total": 61520,
+    "points": 61540,
+    "last_activity": 1797639202000,
+    "gain_24h": 1010,
+    "gain_total": 61530,
     "start_points": 10,
-    "events_count": 151,
+    "events_count": 152,
     "active_today": true,
     "breakdown": {
-      "Watch": 123,
+      "Watch": 124,
       "Claim": 28,
       "Streak": 0,
       "Raid": 0,
@@ -504,6 +504,24 @@
     }
   },
   {
+    "name": "the_office_nerd",
+    "points": 32240,
+    "last_activity": 1797639253000,
+    "gain_24h": 460,
+    "gain_total": 97570,
+    "start_points": 16960,
+    "events_count": 102,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 99,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "sc4p3_fps",
     "points": 32040,
     "last_activity": 1797621507000,
@@ -517,24 +535,6 @@
       "Claim": 7,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "the_office_nerd",
-    "points": 31780,
-    "last_activity": 1797621391000,
-    "gain_24h": 0,
-    "gain_total": 97110,
-    "start_points": 16960,
-    "events_count": 101,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 98,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

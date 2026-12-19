@@ -883,15 +883,15 @@
   },
   {
     "name": "terraformer20",
-    "points": 38010,
-    "last_activity": 1797656560000,
-    "gain_24h": 990,
-    "gain_total": 37730,
+    "points": 38030,
+    "last_activity": 1797657151000,
+    "gain_24h": 1010,
+    "gain_total": 37750,
     "start_points": 280,
-    "events_count": 69,
+    "events_count": 71,
     "active_today": true,
     "breakdown": {
-      "Watch": 62,
+      "Watch": 64,
       "Claim": 7,
       "Streak": 0,
       "Raid": 0,
@@ -1710,6 +1710,24 @@
     }
   },
   {
+    "name": "artemiskp",
+    "points": 20100,
+    "last_activity": 1797656709000,
+    "gain_24h": 970,
+    "gain_total": 27870,
+    "start_points": 730,
+    "events_count": 45,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 45,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "demon1",
     "points": 20020,
     "last_activity": 1797621735000,
@@ -1723,24 +1741,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "artemiskp",
-    "points": 19640,
-    "last_activity": 1797621840000,
-    "gain_24h": 510,
-    "gain_total": 27410,
-    "start_points": 730,
-    "events_count": 44,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 44,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

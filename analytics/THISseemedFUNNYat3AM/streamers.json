@@ -1117,18 +1117,18 @@
   },
   {
     "name": "anonymousashlar",
-    "points": 32100,
-    "last_activity": 1797637243000,
-    "gain_24h": 11980,
-    "gain_total": 44060,
+    "points": 32350,
+    "last_activity": 1797655644000,
+    "gain_24h": 12230,
+    "gain_total": 44310,
     "start_points": 10,
-    "events_count": 101,
+    "events_count": 102,
     "active_today": true,
     "breakdown": {
       "Watch": 98,
       "Claim": 3,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1692,6 +1692,24 @@
     }
   },
   {
+    "name": "slayer_izaya",
+    "points": 21470,
+    "last_activity": 1797655764000,
+    "gain_24h": 1170,
+    "gain_total": 21210,
+    "start_points": 260,
+    "events_count": 51,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 49,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "888gut",
     "points": 21460,
     "last_activity": 1791985259000,
@@ -1723,24 +1741,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "slayer_izaya",
-    "points": 21010,
-    "last_activity": 1797631992000,
-    "gain_24h": 710,
-    "gain_total": 20750,
-    "start_points": 260,
-    "events_count": 50,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 48,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

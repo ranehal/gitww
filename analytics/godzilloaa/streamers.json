@@ -613,18 +613,18 @@
   },
   {
     "name": "anonymousashlar",
-    "points": 29450,
-    "last_activity": 1797637244000,
-    "gain_24h": 460,
-    "gain_total": 29440,
+    "points": 29700,
+    "last_activity": 1797655643000,
+    "gain_24h": 710,
+    "gain_total": 29690,
     "start_points": 10,
-    "events_count": 110,
+    "events_count": 111,
     "active_today": true,
     "breakdown": {
       "Watch": 109,
       "Claim": 1,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -954,6 +954,24 @@
     }
   },
   {
+    "name": "slayer_izaya",
+    "points": 23890,
+    "last_activity": 1797655759000,
+    "gain_24h": 1170,
+    "gain_total": 49970,
+    "start_points": 260,
+    "events_count": 58,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 57,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "therealkhilo",
     "points": 23700,
     "last_activity": 1797624105000,
@@ -1021,24 +1039,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 4,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "slayer_izaya",
-    "points": 23430,
-    "last_activity": 1797631986000,
-    "gain_24h": 710,
-    "gain_total": 49510,
-    "start_points": 260,
-    "events_count": 57,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 56,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

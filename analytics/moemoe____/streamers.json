@@ -1387,15 +1387,15 @@
   },
   {
     "name": "sc4p3_fps",
-    "points": 26500,
-    "last_activity": 1797787244000,
-    "gain_24h": 0,
-    "gain_total": 36740,
+    "points": 26510,
+    "last_activity": 1797791435000,
+    "gain_24h": 10,
+    "gain_total": 36750,
     "start_points": 10,
-    "events_count": 68,
+    "events_count": 69,
     "active_today": true,
     "breakdown": {
-      "Watch": 65,
+      "Watch": 66,
       "Claim": 3,
       "Streak": 0,
       "Raid": 0,
@@ -1782,6 +1782,24 @@
     }
   },
   {
+    "name": "joshltfc",
+    "points": 19280,
+    "last_activity": 1797791138000,
+    "gain_24h": 460,
+    "gain_total": 23810,
+    "start_points": 10,
+    "events_count": 67,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 65,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "bonda13",
     "points": 19280,
     "last_activity": 1797786783000,
@@ -1793,24 +1811,6 @@
     "breakdown": {
       "Watch": 83,
       "Claim": 4,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "joshltfc",
-    "points": 18820,
-    "last_activity": 1797787092000,
-    "gain_24h": 0,
-    "gain_total": 23350,
-    "start_points": 10,
-    "events_count": 66,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 64,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 1,
       "Prediction": 0,

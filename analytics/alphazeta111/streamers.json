@@ -37,15 +37,15 @@
   },
   {
     "name": "cojomocs",
-    "points": 343158,
-    "last_activity": 1797875166000,
-    "gain_24h": 310,
-    "gain_total": 245070,
+    "points": 343168,
+    "last_activity": 1797875466000,
+    "gain_24h": 320,
+    "gain_total": 245080,
     "start_points": 295944,
-    "events_count": 86,
+    "events_count": 87,
     "active_today": true,
     "breakdown": {
-      "Watch": 78,
+      "Watch": 79,
       "Claim": 7,
       "Streak": 0,
       "Raid": 1,
@@ -1206,6 +1206,24 @@
     }
   },
   {
+    "name": "abyzou",
+    "points": 26530,
+    "last_activity": 1797875335000,
+    "gain_24h": 460,
+    "gain_total": 45480,
+    "start_points": 260,
+    "events_count": 76,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 72,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "plaguejestersky",
     "points": 26300,
     "last_activity": 1797869882000,
@@ -1237,24 +1255,6 @@
       "Claim": 5,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "abyzou",
-    "points": 26070,
-    "last_activity": 1797869576000,
-    "gain_24h": 0,
-    "gain_total": 45020,
-    "start_points": 260,
-    "events_count": 75,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 71,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

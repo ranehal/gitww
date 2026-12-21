@@ -414,6 +414,24 @@
     }
   },
   {
+    "name": "sc4p3_fps",
+    "points": 27000,
+    "last_activity": 1797875345000,
+    "gain_24h": 760,
+    "gain_total": 29720,
+    "start_points": 10,
+    "events_count": 110,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 96,
+      "Claim": 14,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "topshoter_no",
     "points": 26990,
     "last_activity": 1797872265000,
@@ -427,24 +445,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 5,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sc4p3_fps",
-    "points": 26940,
-    "last_activity": 1797875044000,
-    "gain_24h": 700,
-    "gain_total": 29660,
-    "start_points": 10,
-    "events_count": 109,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 96,
-      "Claim": 13,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -649,15 +649,15 @@
   },
   {
     "name": "abyzou",
-    "points": 19030,
-    "last_activity": 1797875155000,
-    "gain_24h": 460,
-    "gain_total": 22940,
+    "points": 19040,
+    "last_activity": 1797875453000,
+    "gain_24h": 470,
+    "gain_total": 22950,
     "start_points": 10,
-    "events_count": 115,
+    "events_count": 116,
     "active_today": true,
     "breakdown": {
-      "Watch": 97,
+      "Watch": 98,
       "Claim": 16,
       "Streak": 0,
       "Raid": 2,

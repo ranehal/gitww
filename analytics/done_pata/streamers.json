@@ -109,15 +109,15 @@
   },
   {
     "name": "duhsonva",
-    "points": 134214,
-    "last_activity": 1797875079000,
-    "gain_24h": 4840,
-    "gain_total": 51140,
+    "points": 134224,
+    "last_activity": 1797875381000,
+    "gain_24h": 4850,
+    "gain_total": 51150,
     "start_points": 98834,
-    "events_count": 269,
+    "events_count": 270,
     "active_today": true,
     "breakdown": {
-      "Watch": 203,
+      "Watch": 204,
       "Claim": 66,
       "Streak": 0,
       "Raid": 0,
@@ -615,7 +615,7 @@
     "name": "flow1of1tv",
     "points": 31270,
     "last_activity": 1797869577000,
-    "gain_24h": 970,
+    "gain_24h": 510,
     "gain_total": 82720,
     "start_points": 20,
     "events_count": 65,
@@ -828,6 +828,24 @@
     }
   },
   {
+    "name": "abyzou",
+    "points": 24220,
+    "last_activity": 1797875403000,
+    "gain_24h": 460,
+    "gain_total": 39550,
+    "start_points": 260,
+    "events_count": 79,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 72,
+      "Claim": 5,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "denie",
     "points": 23820,
     "last_activity": 1797869629000,
@@ -841,24 +859,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "abyzou",
-    "points": 23760,
-    "last_activity": 1797869489000,
-    "gain_24h": 0,
-    "gain_total": 39090,
-    "start_points": 260,
-    "events_count": 78,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 71,
-      "Claim": 5,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -2703,7 +2703,7 @@
     "name": "nditto",
     "points": 3490,
     "last_activity": 1797869616000,
-    "gain_24h": 400,
+    "gain_24h": 0,
     "gain_total": 2430,
     "start_points": 1060,
     "events_count": 33,

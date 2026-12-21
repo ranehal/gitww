@@ -703,15 +703,15 @@
   },
   {
     "name": "sc4p3_fps",
-    "points": 17390,
-    "last_activity": 1797875165000,
-    "gain_24h": 470,
-    "gain_total": 17090,
+    "points": 17400,
+    "last_activity": 1797875465000,
+    "gain_24h": 480,
+    "gain_total": 17100,
     "start_points": 300,
-    "events_count": 132,
+    "events_count": 133,
     "active_today": true,
     "breakdown": {
-      "Watch": 132,
+      "Watch": 133,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -774,6 +774,24 @@
     }
   },
   {
+    "name": "abyzou",
+    "points": 15680,
+    "last_activity": 1797875394000,
+    "gain_24h": 460,
+    "gain_total": 28820,
+    "start_points": 300,
+    "events_count": 103,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 103,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "shortysheriff",
     "points": 15550,
     "last_activity": 1797869475000,
@@ -784,24 +802,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 108,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "abyzou",
-    "points": 15220,
-    "last_activity": 1797869331000,
-    "gain_24h": 0,
-    "gain_total": 28360,
-    "start_points": 300,
-    "events_count": 102,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 102,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

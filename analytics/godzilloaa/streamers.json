@@ -129,7 +129,7 @@
     "name": "flow1of1tv",
     "points": 53720,
     "last_activity": 1797869509000,
-    "gain_24h": 920,
+    "gain_24h": 0,
     "gain_total": 80390,
     "start_points": 10,
     "events_count": 76,
@@ -433,18 +433,36 @@
   },
   {
     "name": "itzmelloncs",
-    "points": 33520,
-    "last_activity": 1797875231000,
-    "gain_24h": 660,
-    "gain_total": 76040,
+    "points": 33580,
+    "last_activity": 1797875531000,
+    "gain_24h": 720,
+    "gain_total": 76100,
     "start_points": 11830,
-    "events_count": 111,
+    "events_count": 113,
     "active_today": true,
     "breakdown": {
-      "Watch": 105,
-      "Claim": 6,
+      "Watch": 106,
+      "Claim": 7,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "abyzou",
+    "points": 32390,
+    "last_activity": 1797875394000,
+    "gain_24h": 460,
+    "gain_total": 32130,
+    "start_points": 260,
+    "events_count": 69,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 65,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -463,24 +481,6 @@
       "Claim": 6,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "abyzou",
-    "points": 31930,
-    "last_activity": 1797869771000,
-    "gain_24h": 0,
-    "gain_total": 31670,
-    "start_points": 260,
-    "events_count": 67,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 63,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

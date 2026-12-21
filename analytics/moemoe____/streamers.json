@@ -199,15 +199,15 @@
   },
   {
     "name": "flxnked",
-    "points": 100720,
-    "last_activity": 1797869758000,
-    "gain_24h": 0,
-    "gain_total": 284348,
+    "points": 101180,
+    "last_activity": 1797877099000,
+    "gain_24h": 460,
+    "gain_total": 284808,
     "start_points": 67340,
-    "events_count": 248,
+    "events_count": 249,
     "active_today": true,
     "breakdown": {
-      "Watch": 212,
+      "Watch": 213,
       "Claim": 36,
       "Streak": 0,
       "Raid": 0,
@@ -579,7 +579,7 @@
     "name": "flow1of1tv",
     "points": 53250,
     "last_activity": 1797869485000,
-    "gain_24h": 970,
+    "gain_24h": 460,
     "gain_total": 55680,
     "start_points": 10,
     "events_count": 74,
@@ -587,6 +587,24 @@
     "breakdown": {
       "Watch": 71,
       "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "itzmelloncs",
+    "points": 52910,
+    "last_activity": 1797877093000,
+    "gain_24h": 880,
+    "gain_total": 54340,
+    "start_points": 11830,
+    "events_count": 134,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 124,
+      "Claim": 10,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -605,24 +623,6 @@
     "breakdown": {
       "Watch": 67,
       "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "itzmelloncs",
-    "points": 52840,
-    "last_activity": 1797876496000,
-    "gain_24h": 810,
-    "gain_total": 54270,
-    "start_points": 11830,
-    "events_count": 131,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 122,
-      "Claim": 9,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1728,6 +1728,24 @@
     }
   },
   {
+    "name": "bonda13",
+    "points": 19750,
+    "last_activity": 1797876669000,
+    "gain_24h": 470,
+    "gain_total": 52242,
+    "start_points": 11750,
+    "events_count": 92,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 86,
+      "Claim": 5,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "do_worrk",
     "points": 19750,
     "last_activity": 1797869893000,
@@ -1741,24 +1759,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bonda13",
-    "points": 19740,
-    "last_activity": 1797876366000,
-    "gain_24h": 460,
-    "gain_total": 52232,
-    "start_points": 11750,
-    "events_count": 91,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 85,
-      "Claim": 5,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

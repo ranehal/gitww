@@ -163,15 +163,15 @@
   },
   {
     "name": "flxnked",
-    "points": 98750,
-    "last_activity": 1797869746000,
-    "gain_24h": 0,
-    "gain_total": 0,
+    "points": 98760,
+    "last_activity": 1797877094000,
+    "gain_24h": 10,
+    "gain_total": 10,
     "start_points": 98750,
-    "events_count": 1,
+    "events_count": 2,
     "active_today": true,
     "breakdown": {
-      "Watch": 1,
+      "Watch": 2,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -219,7 +219,7 @@
     "name": "goosebian",
     "points": 91502,
     "last_activity": 1797869748000,
-    "gain_24h": 250,
+    "gain_24h": 0,
     "gain_total": 175662,
     "start_points": 65040,
     "events_count": 112,
@@ -486,6 +486,24 @@
     }
   },
   {
+    "name": "itzmelloncs",
+    "points": 56410,
+    "last_activity": 1797877100000,
+    "gain_24h": 870,
+    "gain_total": 50770,
+    "start_points": 11830,
+    "events_count": 126,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 117,
+      "Claim": 9,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "rayfulltilt",
     "points": 56370,
     "last_activity": 1793604479000,
@@ -499,24 +517,6 @@
       "Claim": 25,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "itzmelloncs",
-    "points": 56340,
-    "last_activity": 1797876496000,
-    "gain_24h": 800,
-    "gain_total": 50700,
-    "start_points": 11830,
-    "events_count": 123,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 115,
-      "Claim": 8,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -1173,7 +1173,7 @@
     "name": "emniag",
     "points": 28300,
     "last_activity": 1797871756000,
-    "gain_24h": 520,
+    "gain_24h": 470,
     "gain_total": 28290,
     "start_points": 10,
     "events_count": 48,
@@ -1693,16 +1693,16 @@
   },
   {
     "name": "bonda13",
-    "points": 19250,
-    "last_activity": 1797876434000,
-    "gain_24h": 460,
-    "gain_total": 21522,
+    "points": 19310,
+    "last_activity": 1797876735000,
+    "gain_24h": 520,
+    "gain_total": 21582,
     "start_points": 11750,
-    "events_count": 63,
+    "events_count": 65,
     "active_today": true,
     "breakdown": {
-      "Watch": 63,
-      "Claim": 0,
+      "Watch": 64,
+      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

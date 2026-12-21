@@ -259,7 +259,24 @@
       "x": 1797828314000,
       "y": 2020,
       "z": "Watch"
+    },
+    {
+      "x": 1797830055000,
+      "y": 2430,
+      "z": "Watch Streak"
     }
   ],
-  "annotations": []
+  "annotations": [
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+400 - WATCH_STREAK"
+      },
+      "x": 1797830055000
+    }
+  ]
 }

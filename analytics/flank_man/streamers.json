@@ -73,15 +73,15 @@
   },
   {
     "name": "cojomocs",
-    "points": 168572,
-    "last_activity": 1797876132000,
-    "gain_24h": 840,
-    "gain_total": 48602,
+    "points": 168582,
+    "last_activity": 1797876438000,
+    "gain_24h": 850,
+    "gain_total": 48612,
     "start_points": 159322,
-    "events_count": 169,
+    "events_count": 170,
     "active_today": true,
     "breakdown": {
-      "Watch": 137,
+      "Watch": 138,
       "Claim": 30,
       "Streak": 0,
       "Raid": 2,
@@ -201,7 +201,7 @@
     "name": "goosebian",
     "points": 71670,
     "last_activity": 1797869618000,
-    "gain_24h": 250,
+    "gain_24h": 0,
     "gain_total": 51550,
     "start_points": 65040,
     "events_count": 115,
@@ -1980,6 +1980,24 @@
     }
   },
   {
+    "name": "bonda13",
+    "points": 9550,
+    "last_activity": 1797876466000,
+    "gain_24h": 360,
+    "gain_total": 14592,
+    "start_points": 11750,
+    "events_count": 55,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 54,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "spysmily",
     "points": 9530,
     "last_activity": 1793604457000,
@@ -2029,24 +2047,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bonda13",
-    "points": 9190,
-    "last_activity": 1797869750000,
-    "gain_24h": 0,
-    "gain_total": 14232,
-    "start_points": 11750,
-    "events_count": 54,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 53,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

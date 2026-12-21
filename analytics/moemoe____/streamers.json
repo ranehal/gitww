@@ -255,7 +255,7 @@
     "name": "chawndo",
     "points": 85320,
     "last_activity": 1797869274000,
-    "gain_24h": 2060,
+    "gain_24h": 0,
     "gain_total": 202860,
     "start_points": 17740,
     "events_count": 298,
@@ -579,7 +579,7 @@
     "name": "flow1of1tv",
     "points": 53250,
     "last_activity": 1797869485000,
-    "gain_24h": 980,
+    "gain_24h": 970,
     "gain_total": 55680,
     "start_points": 10,
     "events_count": 74,
@@ -613,15 +613,15 @@
   },
   {
     "name": "itzmelloncs",
-    "points": 52830,
-    "last_activity": 1797876191000,
-    "gain_24h": 800,
-    "gain_total": 54260,
+    "points": 52840,
+    "last_activity": 1797876496000,
+    "gain_24h": 810,
+    "gain_total": 54270,
     "start_points": 11830,
-    "events_count": 130,
+    "events_count": 131,
     "active_today": true,
     "breakdown": {
-      "Watch": 121,
+      "Watch": 122,
       "Claim": 9,
       "Streak": 0,
       "Raid": 0,
@@ -1746,6 +1746,24 @@
     }
   },
   {
+    "name": "bonda13",
+    "points": 19740,
+    "last_activity": 1797876366000,
+    "gain_24h": 460,
+    "gain_total": 52232,
+    "start_points": 11750,
+    "events_count": 91,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 85,
+      "Claim": 5,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "joshltfc",
     "points": 19530,
     "last_activity": 1797869569000,
@@ -1757,24 +1775,6 @@
     "breakdown": {
       "Watch": 67,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bonda13",
-    "points": 19280,
-    "last_activity": 1797869330000,
-    "gain_24h": 0,
-    "gain_total": 51772,
-    "start_points": 11750,
-    "events_count": 90,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 85,
-      "Claim": 4,
       "Streak": 0,
       "Raid": 1,
       "Prediction": 0,

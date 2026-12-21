@@ -847,15 +847,15 @@
   },
   {
     "name": "abyzou",
-    "points": 24970,
-    "last_activity": 1797875955000,
-    "gain_24h": 530,
-    "gain_total": 60230,
+    "points": 24980,
+    "last_activity": 1797876457000,
+    "gain_24h": 540,
+    "gain_total": 60240,
     "start_points": 260,
-    "events_count": 74,
+    "events_count": 75,
     "active_today": true,
     "breakdown": {
-      "Watch": 68,
+      "Watch": 69,
       "Claim": 4,
       "Streak": 0,
       "Raid": 2,
@@ -1245,7 +1245,7 @@
     "name": "mattlibra",
     "points": 15150,
     "last_activity": 1797871537000,
-    "gain_24h": 710,
+    "gain_24h": 13820,
     "gain_total": 53460,
     "start_points": 10,
     "events_count": 65,
@@ -1461,7 +1461,7 @@
     "name": "jllei",
     "points": 12420,
     "last_activity": 1797869730000,
-    "gain_24h": 650,
+    "gain_24h": 0,
     "gain_total": 12150,
     "start_points": 270,
     "events_count": 57,
@@ -2124,6 +2124,24 @@
     }
   },
   {
+    "name": "bonda13",
+    "points": 7830,
+    "last_activity": 1797876447000,
+    "gain_24h": 360,
+    "gain_total": 17982,
+    "start_points": 11750,
+    "events_count": 56,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 55,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "kellenhossy",
     "points": 7700,
     "last_activity": 1797869315000,
@@ -2155,24 +2173,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bonda13",
-    "points": 7470,
-    "last_activity": 1797869736000,
-    "gain_24h": 0,
-    "gain_total": 17622,
-    "start_points": 11750,
-    "events_count": 55,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 54,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

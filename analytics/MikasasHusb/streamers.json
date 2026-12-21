@@ -343,15 +343,15 @@
   },
   {
     "name": "sc4p3_fps",
-    "points": 34030,
-    "last_activity": 1797876064000,
-    "gain_24h": 840,
-    "gain_total": 54230,
+    "points": 34040,
+    "last_activity": 1797876366000,
+    "gain_24h": 850,
+    "gain_total": 54240,
     "start_points": 10,
-    "events_count": 101,
+    "events_count": 102,
     "active_today": true,
     "breakdown": {
-      "Watch": 87,
+      "Watch": 88,
       "Claim": 14,
       "Streak": 0,
       "Raid": 0,
@@ -1281,7 +1281,7 @@
     "name": "jllei",
     "points": 10116,
     "last_activity": 1797869732000,
-    "gain_24h": 650,
+    "gain_24h": 0,
     "gain_total": 62590,
     "start_points": 260,
     "events_count": 57,
@@ -1731,7 +1731,7 @@
     "name": "wilsonnr1",
     "points": 6450,
     "last_activity": 1797872195000,
-    "gain_24h": 960,
+    "gain_24h": 460,
     "gain_total": 8680,
     "start_points": 11100,
     "events_count": 69,
@@ -2268,6 +2268,24 @@
     }
   },
   {
+    "name": "bonda13",
+    "points": 3410,
+    "last_activity": 1797876486000,
+    "gain_24h": 360,
+    "gain_total": 13752,
+    "start_points": 11750,
+    "events_count": 61,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 60,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "humzazx",
     "points": 3410,
     "last_activity": 1790667441000,
@@ -2317,24 +2335,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bonda13",
-    "points": 3050,
-    "last_activity": 1797869735000,
-    "gain_24h": 0,
-    "gain_total": 13392,
-    "start_points": 11750,
-    "events_count": 59,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 58,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

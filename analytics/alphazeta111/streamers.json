@@ -37,15 +37,15 @@
   },
   {
     "name": "cojomocs",
-    "points": 343238,
-    "last_activity": 1797876076000,
-    "gain_24h": 390,
-    "gain_total": 245150,
+    "points": 343248,
+    "last_activity": 1797876363000,
+    "gain_24h": 400,
+    "gain_total": 245160,
     "start_points": 295944,
-    "events_count": 90,
+    "events_count": 91,
     "active_today": true,
     "breakdown": {
-      "Watch": 81,
+      "Watch": 82,
       "Claim": 8,
       "Streak": 0,
       "Raid": 1,
@@ -273,7 +273,7 @@
     "name": "goosebian",
     "points": 93780,
     "last_activity": 1797869618000,
-    "gain_24h": 750,
+    "gain_24h": 0,
     "gain_total": 139250,
     "start_points": 64000,
     "events_count": 121,
@@ -2016,6 +2016,24 @@
     }
   },
   {
+    "name": "bonda13",
+    "points": 14750,
+    "last_activity": 1797876457000,
+    "gain_24h": 360,
+    "gain_total": 12612,
+    "start_points": 12630,
+    "events_count": 55,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 54,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "terraformer20",
     "points": 14730,
     "last_activity": 1797869703000,
@@ -2047,24 +2065,6 @@
       "Claim": 7,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bonda13",
-    "points": 14390,
-    "last_activity": 1797869745000,
-    "gain_24h": 0,
-    "gain_total": 12252,
-    "start_points": 12630,
-    "events_count": 54,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 53,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

@@ -145,18 +145,18 @@
   },
   {
     "name": "topshoter_no",
-    "points": 111890,
-    "last_activity": 1797870245000,
-    "gain_24h": 2210,
-    "gain_total": 6340,
+    "points": 112140,
+    "last_activity": 1797872265000,
+    "gain_24h": 2460,
+    "gain_total": 6590,
     "start_points": 106830,
-    "events_count": 30,
+    "events_count": 31,
     "active_today": true,
     "breakdown": {
       "Watch": 23,
       "Claim": 7,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -775,15 +775,15 @@
   },
   {
     "name": "itzmelloncs",
-    "points": 40720,
-    "last_activity": 1797870324000,
-    "gain_24h": 460,
-    "gain_total": 39560,
+    "points": 40740,
+    "last_activity": 1797872656000,
+    "gain_24h": 480,
+    "gain_total": 39580,
     "start_points": 11830,
-    "events_count": 105,
+    "events_count": 107,
     "active_today": true,
     "breakdown": {
-      "Watch": 102,
+      "Watch": 104,
       "Claim": 3,
       "Streak": 0,
       "Raid": 0,
@@ -955,15 +955,15 @@
   },
   {
     "name": "mattlibra",
-    "points": 35330,
-    "last_activity": 1797870481000,
-    "gain_24h": 530,
-    "gain_total": 35000,
+    "points": 35340,
+    "last_activity": 1797872645000,
+    "gain_24h": 540,
+    "gain_total": 35010,
     "start_points": 330,
-    "events_count": 103,
+    "events_count": 104,
     "active_today": true,
     "breakdown": {
-      "Watch": 90,
+      "Watch": 91,
       "Claim": 13,
       "Streak": 0,
       "Raid": 0,
@@ -1674,6 +1674,24 @@
     }
   },
   {
+    "name": "wilsonnr1",
+    "points": 20230,
+    "last_activity": 1797872194000,
+    "gain_24h": 530,
+    "gain_total": 26370,
+    "start_points": 11100,
+    "events_count": 73,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 71,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "betrigan",
     "points": 20220,
     "last_activity": 1797869383000,
@@ -1687,24 +1705,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "wilsonnr1",
-    "points": 20220,
-    "last_activity": 1797869896000,
-    "gain_24h": 520,
-    "gain_total": 26360,
-    "start_points": 11100,
-    "events_count": 72,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 70,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

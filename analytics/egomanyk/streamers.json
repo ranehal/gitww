@@ -543,7 +543,7 @@
     "name": "estoniaman",
     "points": 57260,
     "last_activity": 1797869444000,
-    "gain_24h": 50,
+    "gain_24h": 0,
     "gain_total": 674650,
     "start_points": 37530,
     "events_count": 144,
@@ -685,16 +685,16 @@
   },
   {
     "name": "itzmelloncs",
-    "points": 49510,
-    "last_activity": 1797874386000,
-    "gain_24h": 580,
-    "gain_total": 129670,
+    "points": 49570,
+    "last_activity": 1797874684000,
+    "gain_24h": 640,
+    "gain_total": 129730,
     "start_points": 11830,
-    "events_count": 119,
+    "events_count": 120,
     "active_today": true,
     "breakdown": {
       "Watch": 113,
-      "Claim": 6,
+      "Claim": 7,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -939,7 +939,7 @@
     "name": "sloptv__",
     "points": 42200,
     "last_activity": 1797869425000,
-    "gain_24h": 60,
+    "gain_24h": 50,
     "gain_total": 64910,
     "start_points": 980,
     "events_count": 102,
@@ -972,6 +972,24 @@
     }
   },
   {
+    "name": "mattlibra",
+    "points": 39390,
+    "last_activity": 1797874694000,
+    "gain_24h": 680,
+    "gain_total": 43190,
+    "start_points": 330,
+    "events_count": 121,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 103,
+      "Claim": 18,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "tdrizzzly",
     "points": 39390,
     "last_activity": 1793604110000,
@@ -985,24 +1003,6 @@
       "Claim": 13,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "mattlibra",
-    "points": 39380,
-    "last_activity": 1797874401000,
-    "gain_24h": 670,
-    "gain_total": 43180,
-    "start_points": 330,
-    "events_count": 120,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 102,
-      "Claim": 18,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

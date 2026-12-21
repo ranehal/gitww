@@ -129,7 +129,7 @@
     "name": "pbomba_",
     "points": 101354,
     "last_activity": 1797829693000,
-    "gain_24h": 870,
+    "gain_24h": 460,
     "gain_total": 26832,
     "start_points": 123042,
     "events_count": 162,
@@ -325,16 +325,16 @@
   },
   {
     "name": "emniag",
-    "points": 29830,
-    "last_activity": 1797828994000,
-    "gain_24h": 1210,
-    "gain_total": 29820,
+    "points": 29900,
+    "last_activity": 1797831745000,
+    "gain_24h": 1270,
+    "gain_total": 29890,
     "start_points": 10,
-    "events_count": 137,
+    "events_count": 140,
     "active_today": true,
     "breakdown": {
-      "Watch": 116,
-      "Claim": 21,
+      "Watch": 118,
+      "Claim": 22,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -613,15 +613,15 @@
   },
   {
     "name": "baddieblume",
-    "points": 13730,
-    "last_activity": 1797829132000,
-    "gain_24h": 830,
-    "gain_total": 13470,
+    "points": 13790,
+    "last_activity": 1797831556000,
+    "gain_24h": 880,
+    "gain_total": 13530,
     "start_points": 260,
-    "events_count": 79,
+    "events_count": 80,
     "active_today": true,
     "breakdown": {
-      "Watch": 73,
+      "Watch": 74,
       "Claim": 6,
       "Streak": 0,
       "Raid": 0,
@@ -633,7 +633,7 @@
     "name": "nickkehh",
     "points": 13030,
     "last_activity": 1797828121000,
-    "gain_24h": 12470,
+    "gain_24h": 0,
     "gain_total": 38002,
     "start_points": 240,
     "events_count": 76,
@@ -991,15 +991,15 @@
   },
   {
     "name": "denie",
-    "points": 6220,
-    "last_activity": 1797828501000,
-    "gain_24h": 0,
-    "gain_total": 8410,
+    "points": 6230,
+    "last_activity": 1797830626000,
+    "gain_24h": 10,
+    "gain_total": 8420,
     "start_points": 320,
-    "events_count": 78,
+    "events_count": 79,
     "active_today": true,
     "breakdown": {
-      "Watch": 78,
+      "Watch": 79,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -1073,24 +1073,6 @@
     "breakdown": {
       "Watch": 62,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sadgirlz_4life",
-    "points": 5440,
-    "last_activity": 1797828549000,
-    "gain_24h": 3620,
-    "gain_total": 5430,
-    "start_points": 10,
-    "events_count": 39,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 38,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1224,6 +1206,24 @@
     }
   },
   {
+    "name": "sarconius",
+    "points": 4940,
+    "last_activity": 1797831228000,
+    "gain_24h": 970,
+    "gain_total": 5580,
+    "start_points": 10,
+    "events_count": 57,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 55,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "ssjaymusic",
     "points": 4840,
     "last_activity": 1793604645000,
@@ -1325,24 +1325,6 @@
     "breakdown": {
       "Watch": 103,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sarconius",
-    "points": 4430,
-    "last_activity": 1797828594000,
-    "gain_24h": 460,
-    "gain_total": 5070,
-    "start_points": 10,
-    "events_count": 55,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 54,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1821,7 +1803,7 @@
     "name": "mrbunnyelite",
     "points": 2810,
     "last_activity": 1797828177000,
-    "gain_24h": 170,
+    "gain_24h": 0,
     "gain_total": 91150,
     "start_points": 25220,
     "events_count": 199,
@@ -1965,7 +1947,7 @@
     "name": "deardavi14",
     "points": 2540,
     "last_activity": 1797828183000,
-    "gain_24h": 70,
+    "gain_24h": 0,
     "gain_total": 660,
     "start_points": 1880,
     "events_count": 28,
@@ -1975,6 +1957,24 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sadgirlz_4life",
+    "points": 2540,
+    "last_activity": 1797831099000,
+    "gain_24h": 720,
+    "gain_total": 5430,
+    "start_points": 10,
+    "events_count": 40,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 38,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -3232,6 +3232,24 @@
     "active_today": false,
     "breakdown": {
       "Watch": 12,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "joeycc_",
+    "points": 10,
+    "last_activity": 1797830801000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 10,
+    "events_count": 1,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 1,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

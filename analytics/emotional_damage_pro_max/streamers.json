@@ -235,15 +235,15 @@
   },
   {
     "name": "emniag",
-    "points": 69860,
-    "last_activity": 1797875595000,
-    "gain_24h": 980,
-    "gain_total": 167480,
+    "points": 69880,
+    "last_activity": 1797876197000,
+    "gain_24h": 1000,
+    "gain_total": 167500,
     "start_points": 250,
-    "events_count": 373,
+    "events_count": 375,
     "active_today": true,
     "breakdown": {
-      "Watch": 291,
+      "Watch": 293,
       "Claim": 82,
       "Streak": 0,
       "Raid": 0,
@@ -525,7 +525,7 @@
     "name": "baddieblume",
     "points": 21030,
     "last_activity": 1797869278000,
-    "gain_24h": 1680,
+    "gain_24h": 1270,
     "gain_total": 28310,
     "start_points": 260,
     "events_count": 94,
@@ -703,16 +703,16 @@
   },
   {
     "name": "abyzou",
-    "points": 15510,
-    "last_activity": 1797875687000,
-    "gain_24h": 520,
-    "gain_total": 29820,
+    "points": 15580,
+    "last_activity": 1797876305000,
+    "gain_24h": 590,
+    "gain_total": 29890,
     "start_points": 10,
-    "events_count": 104,
+    "events_count": 106,
     "active_today": true,
     "breakdown": {
-      "Watch": 89,
-      "Claim": 13,
+      "Watch": 90,
+      "Claim": 14,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -1314,6 +1314,24 @@
     }
   },
   {
+    "name": "bonda13",
+    "points": 7090,
+    "last_activity": 1797876286000,
+    "gain_24h": 310,
+    "gain_total": 25562,
+    "start_points": 11750,
+    "events_count": 60,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 59,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "symc0e",
     "points": 6910,
     "last_activity": 1797869519000,
@@ -1363,24 +1381,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "bonda13",
-    "points": 6780,
-    "last_activity": 1797869742000,
-    "gain_24h": 0,
-    "gain_total": 25252,
-    "start_points": 11750,
-    "events_count": 58,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 57,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

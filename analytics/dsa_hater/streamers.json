@@ -453,7 +453,7 @@
     "name": "estoniaman",
     "points": 60760,
     "last_activity": 1797869376000,
-    "gain_24h": 10,
+    "gain_24h": 0,
     "gain_total": 747180,
     "start_points": 37530,
     "events_count": 168,
@@ -541,15 +541,15 @@
   },
   {
     "name": "itzmelloncs",
-    "points": 56530,
-    "last_activity": 1797874695000,
-    "gain_24h": 630,
-    "gain_total": 46700,
+    "points": 56540,
+    "last_activity": 1797874995000,
+    "gain_24h": 640,
+    "gain_total": 46710,
     "start_points": 11830,
-    "events_count": 118,
+    "events_count": 119,
     "active_today": true,
     "breakdown": {
-      "Watch": 112,
+      "Watch": 113,
       "Claim": 6,
       "Streak": 0,
       "Raid": 0,
@@ -667,15 +667,15 @@
   },
   {
     "name": "mattlibra",
-    "points": 46300,
-    "last_activity": 1797874645000,
-    "gain_24h": 840,
-    "gain_total": 63440,
+    "points": 46310,
+    "last_activity": 1797874944000,
+    "gain_24h": 850,
+    "gain_total": 63450,
     "start_points": 330,
-    "events_count": 107,
+    "events_count": 108,
     "active_today": true,
     "breakdown": {
-      "Watch": 92,
+      "Watch": 93,
       "Claim": 15,
       "Streak": 0,
       "Raid": 0,
@@ -1332,6 +1332,24 @@
     }
   },
   {
+    "name": "abyzou",
+    "points": 27780,
+    "last_activity": 1797875105000,
+    "gain_24h": 460,
+    "gain_total": 106770,
+    "start_points": 260,
+    "events_count": 63,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 57,
+      "Claim": 4,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "plaguejestersky",
     "points": 27630,
     "last_activity": 1797869879000,
@@ -1345,24 +1363,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "abyzou",
-    "points": 27320,
-    "last_activity": 1797869673000,
-    "gain_24h": 0,
-    "gain_total": 106310,
-    "start_points": 260,
-    "events_count": 62,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 56,
-      "Claim": 4,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

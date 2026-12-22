@@ -327,7 +327,7 @@
     "name": "emniag",
     "points": 40820,
     "last_activity": 1797910714000,
-    "gain_24h": 660,
+    "gain_24h": 200,
     "gain_total": 59630,
     "start_points": 300,
     "events_count": 311,
@@ -345,7 +345,7 @@
     "name": "baddieblume",
     "points": 40820,
     "last_activity": 1797910714000,
-    "gain_24h": 23670,
+    "gain_24h": 23660,
     "gain_total": 42470,
     "start_points": 300,
     "events_count": 85,
@@ -579,7 +579,7 @@
     "name": "vulture5x",
     "points": 22790,
     "last_activity": 1797910635000,
-    "gain_24h": 700,
+    "gain_24h": 380,
     "gain_total": 51460,
     "start_points": 300,
     "events_count": 91,
@@ -802,6 +802,24 @@
     "active_today": true,
     "breakdown": {
       "Watch": 109,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "denie",
+    "points": 15432,
+    "last_activity": 1797914401000,
+    "gain_24h": 320,
+    "gain_total": 25024,
+    "start_points": 4192,
+    "events_count": 89,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 89,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -1091,24 +1109,6 @@
     "breakdown": {
       "Watch": 96,
       "Claim": 1,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "denie",
-    "points": 10950,
-    "last_activity": 1797911121000,
-    "gain_24h": 0,
-    "gain_total": 20542,
-    "start_points": 4192,
-    "events_count": 88,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 88,
-      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1602,6 +1602,24 @@
     }
   },
   {
+    "name": "sadgirlz_4life",
+    "points": 6370,
+    "last_activity": 1797914696000,
+    "gain_24h": 770,
+    "gain_total": 10080,
+    "start_points": 10,
+    "events_count": 63,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 63,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "mavietoria",
     "points": 6350,
     "last_activity": 1797910773000,
@@ -1684,24 +1702,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 68,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sadgirlz_4life",
-    "points": 5960,
-    "last_activity": 1797911200000,
-    "gain_24h": 360,
-    "gain_total": 9670,
-    "start_points": 10,
-    "events_count": 61,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 61,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -2485,15 +2485,15 @@
   },
   {
     "name": "terraformer20",
-    "points": 2600,
-    "last_activity": 1797911196000,
-    "gain_24h": 0,
-    "gain_total": 17050,
+    "points": 2610,
+    "last_activity": 1797914708000,
+    "gain_24h": 10,
+    "gain_total": 17060,
     "start_points": 310,
-    "events_count": 58,
+    "events_count": 59,
     "active_today": true,
     "breakdown": {
-      "Watch": 58,
+      "Watch": 59,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3150,6 +3150,24 @@
     }
   },
   {
+    "name": "joeycc_",
+    "points": 350,
+    "last_activity": 1797914467000,
+    "gain_24h": 320,
+    "gain_total": 340,
+    "start_points": 10,
+    "events_count": 28,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 28,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "mimosa",
     "points": 340,
     "last_activity": 1797910689000,
@@ -3340,24 +3358,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 21,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "joeycc_",
-    "points": 40,
-    "last_activity": 1797911169000,
-    "gain_24h": 10,
-    "gain_total": 30,
-    "start_points": 10,
-    "events_count": 27,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 27,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

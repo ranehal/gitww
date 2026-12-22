@@ -451,16 +451,16 @@
   },
   {
     "name": "baddieblume",
-    "points": 22610,
-    "last_activity": 1797915554000,
-    "gain_24h": 1000,
-    "gain_total": 29860,
+    "points": 22690,
+    "last_activity": 1797916483000,
+    "gain_24h": 1080,
+    "gain_total": 29940,
     "start_points": 260,
-    "events_count": 120,
+    "events_count": 124,
     "active_today": true,
     "breakdown": {
-      "Watch": 103,
-      "Claim": 15,
+      "Watch": 106,
+      "Claim": 16,
       "Streak": 0,
       "Raid": 2,
       "Prediction": 0,
@@ -594,6 +594,24 @@
     }
   },
   {
+    "name": "vulture5x",
+    "points": 17690,
+    "last_activity": 1797916440000,
+    "gain_24h": 590,
+    "gain_total": 20360,
+    "start_points": 10,
+    "events_count": 114,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 100,
+      "Claim": 14,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "activelyboss",
     "points": 17630,
     "last_activity": 1797910752000,
@@ -605,24 +623,6 @@
     "breakdown": {
       "Watch": 103,
       "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "vulture5x",
-    "points": 17610,
-    "last_activity": 1797915525000,
-    "gain_24h": 510,
-    "gain_total": 20280,
-    "start_points": 10,
-    "events_count": 110,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 97,
-      "Claim": 13,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1893,7 +1893,7 @@
     "name": "slayer_izaya",
     "points": 3510,
     "last_activity": 1797910814000,
-    "gain_24h": 50,
+    "gain_24h": 0,
     "gain_total": 3500,
     "start_points": 10,
     "events_count": 68,

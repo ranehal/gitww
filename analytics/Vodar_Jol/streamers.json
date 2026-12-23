@@ -289,15 +289,15 @@
   },
   {
     "name": "rallencs2",
-    "points": 45310,
-    "last_activity": 1798064035000,
-    "gain_24h": 690,
-    "gain_total": 72530,
+    "points": 45320,
+    "last_activity": 1798064332000,
+    "gain_24h": 700,
+    "gain_total": 72540,
     "start_points": 38250,
-    "events_count": 152,
+    "events_count": 153,
     "active_today": true,
     "breakdown": {
-      "Watch": 126,
+      "Watch": 127,
       "Claim": 26,
       "Streak": 0,
       "Raid": 0,
@@ -397,16 +397,34 @@
   },
   {
     "name": "sammymedows",
-    "points": 39130,
-    "last_activity": 1798064045000,
-    "gain_24h": 570,
-    "gain_total": 39320,
+    "points": 39210,
+    "last_activity": 1798064984000,
+    "gain_24h": 650,
+    "gain_total": 39400,
     "start_points": 260,
-    "events_count": 210,
+    "events_count": 214,
     "active_today": true,
     "breakdown": {
-      "Watch": 170,
-      "Claim": 40,
+      "Watch": 173,
+      "Claim": 41,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "shortysheriff",
+    "points": 38440,
+    "last_activity": 1798065181000,
+    "gain_24h": 470,
+    "gain_total": 114580,
+    "start_points": 15970,
+    "events_count": 134,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 123,
+      "Claim": 11,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1561,24 +1579,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "shortysheriff",
-    "points": 11810,
-    "last_activity": 1798059090000,
-    "gain_24h": 0,
-    "gain_total": 87950,
-    "start_points": 15970,
-    "events_count": 132,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 121,
-      "Claim": 11,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

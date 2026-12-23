@@ -306,24 +306,6 @@
     }
   },
   {
-    "name": "betrigan",
-    "points": 90640,
-    "last_activity": 1798059033000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 90640,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sarconius",
     "points": 90640,
     "last_activity": 1798059033000,
@@ -1363,6 +1345,24 @@
       "Claim": 15,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "betrigan",
+    "points": 28410,
+    "last_activity": 1798068080000,
+    "gain_24h": 460,
+    "gain_total": 185424,
+    "start_points": 27180,
+    "events_count": 107,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 105,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

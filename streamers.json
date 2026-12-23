@@ -522,24 +522,6 @@
     }
   },
   {
-    "name": "betrigan",
-    "points": 90640,
-    "last_activity": 1798059033000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 90640,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "shortysheriff",
     "points": 90230,
     "last_activity": 1798064925000,
@@ -913,6 +895,24 @@
       "Claim": 5,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "betrigan",
+    "points": 68510,
+    "last_activity": 1798059531000,
+    "gain_24h": 44030,
+    "gain_total": 176960,
+    "start_points": 27180,
+    "events_count": 107,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 105,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

@@ -936,6 +936,24 @@
     }
   },
   {
+    "name": "sarconius",
+    "points": 10510,
+    "last_activity": 1797996847000,
+    "gain_24h": 970,
+    "gain_total": 17340,
+    "start_points": 10,
+    "events_count": 60,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 58,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "carno_asada",
     "points": 10270,
     "last_activity": 1797993432000,
@@ -947,24 +965,6 @@
     "breakdown": {
       "Watch": 76,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "sarconius",
-    "points": 10000,
-    "last_activity": 1797993689000,
-    "gain_24h": 460,
-    "gain_total": 16830,
-    "start_points": 10,
-    "events_count": 58,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 57,
-      "Claim": 1,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1206,6 +1206,24 @@
     }
   },
   {
+    "name": "chawndo",
+    "points": 8310,
+    "last_activity": 1797997007000,
+    "gain_24h": 70,
+    "gain_total": 13180,
+    "start_points": 17740,
+    "events_count": 94,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 89,
+      "Claim": 5,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "avieraptor",
     "points": 8270,
     "last_activity": 1797993528000,
@@ -1217,24 +1235,6 @@
     "breakdown": {
       "Watch": 94,
       "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "chawndo",
-    "points": 8250,
-    "last_activity": 1797996690000,
-    "gain_24h": 10,
-    "gain_total": 13120,
-    "start_points": 17740,
-    "events_count": 92,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 88,
-      "Claim": 4,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1803,7 +1803,7 @@
     "name": "pimpsofa",
     "points": 5770,
     "last_activity": 1797993194000,
-    "gain_24h": 870,
+    "gain_24h": 0,
     "gain_total": 6070,
     "start_points": 10,
     "events_count": 55,

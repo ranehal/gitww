@@ -1369,16 +1369,16 @@
   },
   {
     "name": "outlawz_psycho",
-    "points": 25310,
-    "last_activity": 1798066055000,
-    "gain_24h": 700,
-    "gain_total": 42220,
+    "points": 25370,
+    "last_activity": 1798066386000,
+    "gain_24h": 760,
+    "gain_total": 42280,
     "start_points": 80,
-    "events_count": 143,
+    "events_count": 145,
     "active_today": true,
     "breakdown": {
-      "Watch": 119,
-      "Claim": 24,
+      "Watch": 120,
+      "Claim": 25,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2520,6 +2520,24 @@
     }
   },
   {
+    "name": "kellenhossy",
+    "points": 7250,
+    "last_activity": 1798066419000,
+    "gain_24h": 460,
+    "gain_total": 5100,
+    "start_points": 2150,
+    "events_count": 34,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 31,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "cvrsify",
     "points": 7170,
     "last_activity": 1798059287000,
@@ -2551,24 +2569,6 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "kellenhossy",
-    "points": 6790,
-    "last_activity": 1798059471000,
-    "gain_24h": 0,
-    "gain_total": 4640,
-    "start_points": 2150,
-    "events_count": 32,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 29,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

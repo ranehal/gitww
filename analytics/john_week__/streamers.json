@@ -126,24 +126,6 @@
     }
   },
   {
-    "name": "kellenhossy",
-    "points": 118118,
-    "last_activity": 1798059275000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 118118,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "lilwunkrazy",
     "points": 118118,
     "last_activity": 1798059275000,
@@ -2515,6 +2497,24 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "kellenhossy",
+    "points": 8550,
+    "last_activity": 1798066422000,
+    "gain_24h": 460,
+    "gain_total": 7120,
+    "start_points": 1430,
+    "events_count": 40,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 38,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

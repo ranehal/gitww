@@ -235,16 +235,16 @@
   },
   {
     "name": "emniag",
-    "points": 67370,
-    "last_activity": 1798223477000,
-    "gain_24h": 1030,
-    "gain_total": 67190,
+    "points": 67460,
+    "last_activity": 1798224693000,
+    "gain_24h": 1120,
+    "gain_total": 67280,
     "start_points": 180,
-    "events_count": 303,
+    "events_count": 308,
     "active_today": true,
     "breakdown": {
-      "Watch": 240,
-      "Claim": 63,
+      "Watch": 244,
+      "Claim": 64,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -342,6 +342,24 @@
     }
   },
   {
+    "name": "activelyboss",
+    "points": 37320,
+    "last_activity": 1798224786000,
+    "gain_24h": 630,
+    "gain_total": 58850,
+    "start_points": 3880,
+    "events_count": 157,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 138,
+      "Claim": 19,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "duhsonva",
     "points": 37310,
     "last_activity": 1798221859000,
@@ -353,24 +371,6 @@
     "breakdown": {
       "Watch": 96,
       "Claim": 12,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "activelyboss",
-    "points": 37220,
-    "last_activity": 1798223298000,
-    "gain_24h": 530,
-    "gain_total": 58750,
-    "start_points": 3880,
-    "events_count": 151,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 133,
-      "Claim": 18,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

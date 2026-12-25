@@ -1098,24 +1098,6 @@
     }
   },
   {
-    "name": "anonymousashlar",
-    "points": 33080,
-    "last_activity": 1798230255000,
-    "gain_24h": 0,
-    "gain_total": 39710,
-    "start_points": 10,
-    "events_count": 146,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 140,
-      "Claim": 5,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "ironmancarter",
     "points": 33080,
     "last_activity": 1798230255000,
@@ -1129,6 +1111,24 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "anonymousashlar",
+    "points": 33080,
+    "last_activity": 1798230255000,
+    "gain_24h": 0,
+    "gain_total": 39710,
+    "start_points": 10,
+    "events_count": 146,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 140,
+      "Claim": 5,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1332,24 +1332,6 @@
     }
   },
   {
-    "name": "xcosmicvapez",
-    "points": 29410,
-    "last_activity": 1798229650000,
-    "gain_24h": 0,
-    "gain_total": 1050,
-    "start_points": 67100,
-    "events_count": 42,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 42,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "radiuss9",
     "points": 29410,
     "last_activity": 1798229650000,
@@ -1361,6 +1343,24 @@
     "breakdown": {
       "Watch": 133,
       "Claim": 10,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "xcosmicvapez",
+    "points": 29410,
+    "last_activity": 1798229650000,
+    "gain_24h": 0,
+    "gain_total": 1050,
+    "start_points": 67100,
+    "events_count": 42,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 42,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1732,13 +1732,13 @@
     "points": 20790,
     "last_activity": 1798229580000,
     "gain_24h": 7530,
-    "gain_total": 20210,
-    "start_points": 580,
-    "events_count": 24,
+    "gain_total": 7530,
+    "start_points": 13260,
+    "events_count": 2,
     "active_today": true,
     "breakdown": {
-      "Watch": 23,
-      "Claim": 1,
+      "Watch": 2,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

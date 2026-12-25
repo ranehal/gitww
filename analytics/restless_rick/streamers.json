@@ -328,15 +328,15 @@
     "points": 78670,
     "last_activity": 1798229575000,
     "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 78670,
-    "events_count": 2,
+    "gain_total": 298710,
+    "start_points": 51750,
+    "events_count": 184,
     "active_today": true,
     "breakdown": {
-      "Watch": 2,
-      "Claim": 0,
+      "Watch": 160,
+      "Claim": 20,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 4,
       "Prediction": 0,
       "Other": 0
     }
@@ -1242,24 +1242,6 @@
     }
   },
   {
-    "name": "reyou67",
-    "points": 23800,
-    "last_activity": 1798230061000,
-    "gain_24h": 0,
-    "gain_total": 78650,
-    "start_points": 12440,
-    "events_count": 102,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 100,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "ttvmayhemv",
     "points": 23800,
     "last_activity": 1798230061000,
@@ -1273,6 +1255,24 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "reyou67",
+    "points": 23800,
+    "last_activity": 1798230061000,
+    "gain_24h": 0,
+    "gain_total": 78650,
+    "start_points": 12440,
+    "events_count": 102,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 100,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1345,24 +1345,6 @@
       "Claim": 13,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "arv1xi",
-    "points": 22820,
-    "last_activity": 1798229644000,
-    "gain_24h": 13640,
-    "gain_total": 23350,
-    "start_points": 4570,
-    "events_count": 99,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 96,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -1494,6 +1476,24 @@
     }
   },
   {
+    "name": "betrigan",
+    "points": 20640,
+    "last_activity": 1798236123000,
+    "gain_24h": 460,
+    "gain_total": 128910,
+    "start_points": 27180,
+    "events_count": 106,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 102,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "puddin086",
     "points": 20640,
     "last_activity": 1798229651000,
@@ -1543,24 +1543,6 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "betrigan",
-    "points": 20180,
-    "last_activity": 1798230129000,
-    "gain_24h": 0,
-    "gain_total": 128450,
-    "start_points": 27180,
-    "events_count": 105,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 101,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -2304,6 +2286,24 @@
     }
   },
   {
+    "name": "arv1xi",
+    "points": 9590,
+    "last_activity": 1798236099000,
+    "gain_24h": 410,
+    "gain_total": 23350,
+    "start_points": 4570,
+    "events_count": 100,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 97,
+      "Claim": 3,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "outlawz_psycho",
     "points": 9340,
     "last_activity": 1798230284000,
@@ -2340,24 +2340,6 @@
     }
   },
   {
-    "name": "kookiekiku",
-    "points": 8790,
-    "last_activity": 1793604759000,
-    "gain_24h": 0,
-    "gain_total": 6620,
-    "start_points": 6210,
-    "events_count": 63,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 61,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "flapflap00",
     "points": 8790,
     "last_activity": 1791985581000,
@@ -2371,6 +2353,24 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "kookiekiku",
+    "points": 8790,
+    "last_activity": 1793604759000,
+    "gain_24h": 0,
+    "gain_total": 6620,
+    "start_points": 6210,
+    "events_count": 63,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 61,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -2448,24 +2448,6 @@
     }
   },
   {
-    "name": "doctahdray",
-    "points": 8260,
-    "last_activity": 1798229771000,
-    "gain_24h": 0,
-    "gain_total": 9170,
-    "start_points": 5820,
-    "events_count": 39,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 37,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "cobeano_",
     "points": 8260,
     "last_activity": 1798229771000,
@@ -2477,6 +2459,24 @@
     "breakdown": {
       "Watch": 63,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "doctahdray",
+    "points": 8260,
+    "last_activity": 1798229771000,
+    "gain_24h": 0,
+    "gain_total": 9170,
+    "start_points": 5820,
+    "events_count": 39,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 37,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -3258,6 +3258,24 @@
     }
   },
   {
+    "name": "cnrayy",
+    "points": 580,
+    "last_activity": 1793604455000,
+    "gain_24h": 0,
+    "gain_total": 500,
+    "start_points": 270,
+    "events_count": 26,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 26,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "saturn_720",
     "points": 580,
     "last_activity": 1793604506000,
@@ -3286,24 +3304,6 @@
     "active_today": true,
     "breakdown": {
       "Watch": 31,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cnrayy",
-    "points": 580,
-    "last_activity": 1793604455000,
-    "gain_24h": 0,
-    "gain_total": 500,
-    "start_points": 270,
-    "events_count": 26,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 26,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3348,17 +3348,17 @@
     }
   },
   {
-    "name": "advrse_",
+    "name": "jdukes",
     "points": 10,
     "last_activity": 1798230258000,
     "gain_24h": 0,
-    "gain_total": 197080,
-    "start_points": 16070,
-    "events_count": 110,
+    "gain_total": 0,
+    "start_points": 10,
+    "events_count": 60,
     "active_today": true,
     "breakdown": {
-      "Watch": 105,
-      "Claim": 5,
+      "Watch": 60,
+      "Claim": 0,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -3384,17 +3384,17 @@
     }
   },
   {
-    "name": "jdukes",
+    "name": "advrse_",
     "points": 10,
     "last_activity": 1798230258000,
     "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 10,
-    "events_count": 60,
+    "gain_total": 197080,
+    "start_points": 16070,
+    "events_count": 110,
     "active_today": true,
     "breakdown": {
-      "Watch": 60,
-      "Claim": 0,
+      "Watch": 105,
+      "Claim": 5,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

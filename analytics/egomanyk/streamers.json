@@ -54,24 +54,6 @@
     }
   },
   {
-    "name": "sc4p3_fps",
-    "points": 192752,
-    "last_activity": 1798230142000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 192752,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "pbomba_",
     "points": 192752,
     "last_activity": 1798230142000,
@@ -85,6 +67,24 @@
       "Claim": 21,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sc4p3_fps",
+    "points": 192752,
+    "last_activity": 1798230142000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 192752,
+    "events_count": 1,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 1,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -721,15 +721,15 @@
   },
   {
     "name": "betrigan",
-    "points": 50250,
-    "last_activity": 1798229649000,
-    "gain_24h": 0,
-    "gain_total": 52220,
+    "points": 50710,
+    "last_activity": 1798236089000,
+    "gain_24h": 460,
+    "gain_total": 52680,
     "start_points": 27180,
-    "events_count": 113,
+    "events_count": 114,
     "active_today": true,
     "breakdown": {
-      "Watch": 108,
+      "Watch": 109,
       "Claim": 4,
       "Streak": 0,
       "Raid": 1,
@@ -1044,24 +1044,6 @@
     }
   },
   {
-    "name": "puddin086",
-    "points": 37474,
-    "last_activity": 1798229932000,
-    "gain_24h": 23924,
-    "gain_total": 37464,
-    "start_points": 10,
-    "events_count": 66,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 66,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "carno_asada",
     "points": 37474,
     "last_activity": 1798229932000,
@@ -1072,6 +1054,24 @@
     "active_today": true,
     "breakdown": {
       "Watch": 101,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "puddin086",
+    "points": 37474,
+    "last_activity": 1798229932000,
+    "gain_24h": 23924,
+    "gain_total": 37464,
+    "start_points": 10,
+    "events_count": 66,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 66,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -2646,6 +2646,24 @@
     }
   },
   {
+    "name": "arv1xi",
+    "points": 7210,
+    "last_activity": 1798236059000,
+    "gain_24h": 310,
+    "gain_total": 5100,
+    "start_points": 2110,
+    "events_count": 115,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 113,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "techsavvycs",
     "points": 7170,
     "last_activity": 1798229718000,
@@ -2693,24 +2711,6 @@
     "breakdown": {
       "Watch": 58,
       "Claim": 10,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "arv1xi",
-    "points": 6900,
-    "last_activity": 1798229927000,
-    "gain_24h": 0,
-    "gain_total": 4790,
-    "start_points": 2110,
-    "events_count": 114,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 112,
-      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,

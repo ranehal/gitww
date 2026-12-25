@@ -469,16 +469,16 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 57270,
-    "last_activity": 1798225394000,
-    "gain_24h": 920,
-    "gain_total": 108352,
+    "points": 57350,
+    "last_activity": 1798226404000,
+    "gain_24h": 1000,
+    "gain_total": 108432,
     "start_points": 10,
-    "events_count": 149,
+    "events_count": 153,
     "active_today": true,
     "breakdown": {
-      "Watch": 127,
-      "Claim": 22,
+      "Watch": 130,
+      "Claim": 23,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -810,6 +810,24 @@
     }
   },
   {
+    "name": "adomhamez",
+    "points": 37580,
+    "last_activity": 1798226467000,
+    "gain_24h": 1910,
+    "gain_total": 59670,
+    "start_points": 10,
+    "events_count": 187,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 150,
+      "Claim": 35,
+      "Streak": 0,
+      "Raid": 2,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "itstrunksz",
     "points": 37580,
     "last_activity": 1798219994000,
@@ -823,24 +841,6 @@
       "Claim": 18,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "adomhamez",
-    "points": 37500,
-    "last_activity": 1798225537000,
-    "gain_24h": 1830,
-    "gain_total": 59590,
-    "start_points": 10,
-    "events_count": 184,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 148,
-      "Claim": 34,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

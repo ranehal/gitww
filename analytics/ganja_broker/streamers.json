@@ -361,15 +361,15 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 72920,
-    "last_activity": 1798220874000,
-    "gain_24h": 60,
-    "gain_total": 60,
+    "points": 72940,
+    "last_activity": 1798231541000,
+    "gain_24h": 80,
+    "gain_total": 80,
     "start_points": 94702,
-    "events_count": 4,
+    "events_count": 6,
     "active_today": true,
     "breakdown": {
-      "Watch": 3,
+      "Watch": 5,
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
@@ -757,16 +757,16 @@
   },
   {
     "name": "mattlibra",
-    "points": 47070,
-    "last_activity": 1798230161000,
-    "gain_24h": 2360,
-    "gain_total": 46800,
+    "points": 47150,
+    "last_activity": 1798231064000,
+    "gain_24h": 2440,
+    "gain_total": 46880,
     "start_points": 270,
-    "events_count": 201,
+    "events_count": 204,
     "active_today": true,
     "breakdown": {
-      "Watch": 163,
-      "Claim": 38,
+      "Watch": 165,
+      "Claim": 39,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -793,15 +793,15 @@
   },
   {
     "name": "adomhamez",
-    "points": 44590,
-    "last_activity": 1798230051000,
-    "gain_24h": 1730,
-    "gain_total": 80690,
+    "points": 44610,
+    "last_activity": 1798231115000,
+    "gain_24h": 1750,
+    "gain_total": 80710,
     "start_points": 1480,
-    "events_count": 165,
+    "events_count": 167,
     "active_today": true,
     "breakdown": {
-      "Watch": 136,
+      "Watch": 138,
       "Claim": 27,
       "Streak": 0,
       "Raid": 2,
@@ -1044,6 +1044,24 @@
     }
   },
   {
+    "name": "krumzzz",
+    "points": 37230,
+    "last_activity": 1798231365000,
+    "gain_24h": 510,
+    "gain_total": 37140,
+    "start_points": 90,
+    "events_count": 163,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 136,
+      "Claim": 26,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "advrse_",
     "points": 36880,
     "last_activity": 1798219925000,
@@ -1057,24 +1075,6 @@
       "Claim": 6,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "krumzzz",
-    "points": 36720,
-    "last_activity": 1798219501000,
-    "gain_24h": 0,
-    "gain_total": 36630,
-    "start_points": 90,
-    "events_count": 162,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 136,
-      "Claim": 25,
-      "Streak": 0,
-      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }

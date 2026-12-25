@@ -307,16 +307,16 @@
   },
   {
     "name": "flow1of1tv",
-    "points": 74570,
-    "last_activity": 1798229569000,
-    "gain_24h": 1530,
-    "gain_total": 3330,
+    "points": 74630,
+    "last_activity": 1798229871000,
+    "gain_24h": 1590,
+    "gain_total": 3390,
     "start_points": 71240,
-    "events_count": 28,
+    "events_count": 30,
     "active_today": true,
     "breakdown": {
-      "Watch": 22,
-      "Claim": 6,
+      "Watch": 23,
+      "Claim": 7,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -486,6 +486,24 @@
     }
   },
   {
+    "name": "avieraptor",
+    "points": 51720,
+    "last_activity": 1798229760000,
+    "gain_24h": 1860,
+    "gain_total": 154480,
+    "start_points": 17390,
+    "events_count": 184,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 163,
+      "Claim": 21,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "skytookie",
     "points": 51670,
     "last_activity": 1793604035000,
@@ -499,24 +517,6 @@
       "Claim": 3,
       "Streak": 0,
       "Raid": 2,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "avieraptor",
-    "points": 51660,
-    "last_activity": 1798229458000,
-    "gain_24h": 1800,
-    "gain_total": 154420,
-    "start_points": 17390,
-    "events_count": 183,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 163,
-      "Claim": 20,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

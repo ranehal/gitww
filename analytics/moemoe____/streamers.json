@@ -1387,18 +1387,36 @@
   },
   {
     "name": "krumzzz",
-    "points": 27680,
-    "last_activity": 1798236938000,
-    "gain_24h": 770,
-    "gain_total": 91540,
+    "points": 27820,
+    "last_activity": 1798238151000,
+    "gain_24h": 910,
+    "gain_total": 91680,
     "start_points": 90,
-    "events_count": 119,
+    "events_count": 124,
     "active_today": true,
     "breakdown": {
-      "Watch": 104,
-      "Claim": 14,
+      "Watch": 107,
+      "Claim": 16,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "betrigan",
+    "points": 26950,
+    "last_activity": 1798237984000,
+    "gain_24h": 460,
+    "gain_total": 132610,
+    "start_points": 27180,
+    "events_count": 118,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 114,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -1417,24 +1435,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "betrigan",
-    "points": 26860,
-    "last_activity": 1798236766000,
-    "gain_24h": 370,
-    "gain_total": 132520,
-    "start_points": 27180,
-    "events_count": 114,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 111,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }

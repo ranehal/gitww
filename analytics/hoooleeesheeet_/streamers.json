@@ -865,16 +865,16 @@
   },
   {
     "name": "wilsonnr1",
-    "points": 40170,
-    "last_activity": 1798229780000,
-    "gain_24h": 1760,
-    "gain_total": 39350,
+    "points": 40230,
+    "last_activity": 1798230079000,
+    "gain_24h": 1820,
+    "gain_total": 39410,
     "start_points": 11100,
-    "events_count": 201,
+    "events_count": 202,
     "active_today": true,
     "breakdown": {
       "Watch": 169,
-      "Claim": 32,
+      "Claim": 33,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1746,6 +1746,24 @@
     }
   },
   {
+    "name": "zobstan",
+    "points": 18280,
+    "last_activity": 1798230051000,
+    "gain_24h": 710,
+    "gain_total": 17640,
+    "start_points": 640,
+    "events_count": 146,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 125,
+      "Claim": 21,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "bonda13",
     "points": 18220,
     "last_activity": 1798219601000,
@@ -1759,24 +1777,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "zobstan",
-    "points": 18220,
-    "last_activity": 1798229750000,
-    "gain_24h": 650,
-    "gain_total": 17580,
-    "start_points": 640,
-    "events_count": 144,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 124,
-      "Claim": 20,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

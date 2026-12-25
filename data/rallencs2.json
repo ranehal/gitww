@@ -1,77 +1,40 @@
 {
   "series": [
     {
-      "x": 1798202807000,
-      "y": 103920,
+      "x": 1790585113000,
+      "y": 38250,
+      "z": "Watch"
+    },
+    {
+      "x": 1790585115000,
+      "y": 37190,
+      "z": "Watch"
+    },
+    {
+      "x": 1790626258000,
+      "y": 38250,
+      "z": "Watch"
+    },
+    {
+      "x": 1790626261000,
+      "y": 36940,
+      "z": "Watch"
+    },
+    {
+      "x": 1790667357000,
+      "y": 59160,
+      "z": "Watch"
+    },
+    {
+      "x": 1790746750000,
+      "y": 59160,
+      "z": "Watch"
+    },
+    {
+      "x": 1790828986000,
+      "y": 60520,
       "z": "Watch"
     }
   ],
-  "annotations": [
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+300 - WATCH_STREAK"
-      },
-      "x": 1791492063000
-    },
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+300 - WATCH_STREAK"
-      },
-      "x": 1795985720000
-    },
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+400 - WATCH_STREAK"
-      },
-      "x": 1796157170000
-    },
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+350 - WATCH_STREAK"
-      },
-      "x": 1797350499000
-    },
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+300 - WATCH_STREAK"
-      },
-      "x": 1797877654000
-    },
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+400 - WATCH_STREAK"
-      },
-      "x": 1798061150000
-    }
-  ]
+  "annotations": []
 }

@@ -162,24 +162,6 @@
     }
   },
   {
-    "name": "pbomba_",
-    "points": 192752,
-    "last_activity": 1798230142000,
-    "gain_24h": 0,
-    "gain_total": 111912,
-    "start_points": 123042,
-    "events_count": 178,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 156,
-      "Claim": 21,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "sc4p3_fps",
     "points": 192752,
     "last_activity": 1798230142000,
@@ -193,6 +175,24 @@
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "pbomba_",
+    "points": 192752,
+    "last_activity": 1798230142000,
+    "gain_24h": 0,
+    "gain_total": 111912,
+    "start_points": 123042,
+    "events_count": 178,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 156,
+      "Claim": 21,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1658,14 +1658,14 @@
   {
     "name": "crxdaniiel",
     "points": 40540,
-    "last_activity": 1790667360000,
+    "last_activity": 1793302112000,
     "gain_24h": 0,
-    "gain_total": 25780,
-    "start_points": 16110,
-    "events_count": 4,
+    "gain_total": 71500,
+    "start_points": 40540,
+    "events_count": 56,
     "active_today": false,
     "breakdown": {
-      "Watch": 4,
+      "Watch": 56,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

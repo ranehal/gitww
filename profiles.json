@@ -10,6 +10,16 @@
     "is_current": false
   },
   {
+    "id": "restless_rick",
+    "name": "restless_rick",
+    "streamers_count": 189,
+    "total_points": 6257952,
+    "gain_24h": 70530,
+    "active_today_count": 113,
+    "has_data": true,
+    "is_current": true
+  },
+  {
     "id": "aethermain7",
     "name": "aethermain7",
     "streamers_count": 87,
@@ -17,7 +27,7 @@
     "gain_24h": 0,
     "active_today_count": 0,
     "has_data": true,
-    "is_current": true
+    "is_current": false
   },
   {
     "id": "aloneyexe",
@@ -245,16 +255,6 @@
     "streamers_count": 189,
     "total_points": 6979822,
     "gain_24h": 67110,
-    "active_today_count": 113,
-    "has_data": true,
-    "is_current": false
-  },
-  {
-    "id": "restless_rick",
-    "name": "restless_rick",
-    "streamers_count": 189,
-    "total_points": 6257952,
-    "gain_24h": 70530,
     "active_today_count": 113,
     "has_data": true,
     "is_current": false

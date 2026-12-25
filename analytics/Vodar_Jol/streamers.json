@@ -235,16 +235,16 @@
   },
   {
     "name": "emniag",
-    "points": 65710,
-    "last_activity": 1798226362000,
-    "gain_24h": 1190,
-    "gain_total": 136760,
+    "points": 65780,
+    "last_activity": 1798227109000,
+    "gain_24h": 1260,
+    "gain_total": 136830,
     "start_points": 160,
-    "events_count": 248,
+    "events_count": 251,
     "active_today": true,
     "breakdown": {
-      "Watch": 201,
-      "Claim": 47,
+      "Watch": 203,
+      "Claim": 48,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -361,16 +361,16 @@
   },
   {
     "name": "activelyboss",
-    "points": 43750,
-    "last_activity": 1798226578000,
-    "gain_24h": 1190,
-    "gain_total": 71860,
+    "points": 43810,
+    "last_activity": 1798227183000,
+    "gain_24h": 1250,
+    "gain_total": 71920,
     "start_points": 13520,
-    "events_count": 176,
+    "events_count": 178,
     "active_today": true,
     "breakdown": {
-      "Watch": 151,
-      "Claim": 25,
+      "Watch": 152,
+      "Claim": 26,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2214,6 +2214,24 @@
     }
   },
   {
+    "name": "zobstan",
+    "points": 6580,
+    "last_activity": 1798226802000,
+    "gain_24h": 460,
+    "gain_total": 6310,
+    "start_points": 270,
+    "events_count": 62,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 60,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "jetersold",
     "points": 6580,
     "last_activity": 1790667359000,
@@ -2245,24 +2263,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "zobstan",
-    "points": 6120,
-    "last_activity": 1798219977000,
-    "gain_24h": 0,
-    "gain_total": 5850,
-    "start_points": 270,
-    "events_count": 61,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 59,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

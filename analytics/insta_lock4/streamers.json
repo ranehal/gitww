@@ -235,16 +235,16 @@
   },
   {
     "name": "emniag",
-    "points": 67620,
-    "last_activity": 1798226536000,
-    "gain_24h": 1280,
-    "gain_total": 67440,
+    "points": 67690,
+    "last_activity": 1798227356000,
+    "gain_24h": 1350,
+    "gain_total": 67510,
     "start_points": 180,
-    "events_count": 316,
+    "events_count": 318,
     "active_today": true,
     "breakdown": {
-      "Watch": 250,
-      "Claim": 66,
+      "Watch": 251,
+      "Claim": 67,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -343,16 +343,16 @@
   },
   {
     "name": "activelyboss",
-    "points": 37480,
-    "last_activity": 1798226648000,
-    "gain_24h": 790,
-    "gain_total": 59010,
+    "points": 37550,
+    "last_activity": 1798227256000,
+    "gain_24h": 860,
+    "gain_total": 59080,
     "start_points": 3880,
-    "events_count": 165,
+    "events_count": 167,
     "active_today": true,
     "breakdown": {
-      "Watch": 144,
-      "Claim": 21,
+      "Watch": 145,
+      "Claim": 22,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2124,6 +2124,24 @@
     }
   },
   {
+    "name": "zobstan",
+    "points": 3410,
+    "last_activity": 1798226858000,
+    "gain_24h": 460,
+    "gain_total": 3150,
+    "start_points": 260,
+    "events_count": 65,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 64,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "cheapgp",
     "points": 3332,
     "last_activity": 1791985382000,
@@ -2209,24 +2227,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "zobstan",
-    "points": 2950,
-    "last_activity": 1798219971000,
-    "gain_24h": 0,
-    "gain_total": 2690,
-    "start_points": 260,
-    "events_count": 63,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 63,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

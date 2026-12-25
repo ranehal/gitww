@@ -162,24 +162,6 @@
     }
   },
   {
-    "name": "sc4p3_fps",
-    "points": 192752,
-    "last_activity": 1798230142000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 192752,
-    "events_count": 1,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "pbomba_",
     "points": 192752,
     "last_activity": 1798230142000,
@@ -193,6 +175,24 @@
       "Claim": 21,
       "Streak": 0,
       "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "sc4p3_fps",
+    "points": 192752,
+    "last_activity": 1798230142000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 192752,
+    "events_count": 1,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 1,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
@@ -974,14 +974,14 @@
   {
     "name": "sgtfresh",
     "points": 62320,
-    "last_activity": 1793604565000,
+    "last_activity": 1790828995000,
     "gain_24h": 0,
-    "gain_total": 37276,
+    "gain_total": 2680,
     "start_points": 60810,
-    "events_count": 58,
+    "events_count": 6,
     "active_today": false,
     "breakdown": {
-      "Watch": 58,
+      "Watch": 6,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -1135,15 +1135,15 @@
   },
   {
     "name": "mattlibra",
-    "points": 57070,
-    "last_activity": 1798233221000,
-    "gain_24h": 2440,
-    "gain_total": 84520,
+    "points": 57080,
+    "last_activity": 1798233494000,
+    "gain_24h": 2450,
+    "gain_total": 84530,
     "start_points": 80,
-    "events_count": 214,
+    "events_count": 215,
     "active_today": true,
     "breakdown": {
-      "Watch": 175,
+      "Watch": 176,
       "Claim": 39,
       "Streak": 0,
       "Raid": 0,
@@ -1549,16 +1549,16 @@
   },
   {
     "name": "wilsonnr1",
-    "points": 44120,
-    "last_activity": 1798233227000,
-    "gain_24h": 2230,
-    "gain_total": 75960,
+    "points": 44180,
+    "last_activity": 1798233527000,
+    "gain_24h": 2290,
+    "gain_total": 76020,
     "start_points": 11100,
-    "events_count": 204,
+    "events_count": 206,
     "active_today": true,
     "breakdown": {
-      "Watch": 169,
-      "Claim": 35,
+      "Watch": 170,
+      "Claim": 36,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -2774,14 +2774,14 @@
   {
     "name": "flapflap00",
     "points": 10580,
-    "last_activity": 1791985589000,
+    "last_activity": 1790829061000,
     "gain_24h": 0,
-    "gain_total": 160,
+    "gain_total": 140,
     "start_points": 10500,
-    "events_count": 33,
+    "events_count": 6,
     "active_today": false,
     "breakdown": {
-      "Watch": 33,
+      "Watch": 6,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

@@ -1,23 +1,12 @@
 {
   "series": [
     {
-      "x": 1798219779000,
-      "y": 166954,
+      "x": 1798229715000,
+      "y": 322552,
       "z": "Watch"
     }
   ],
   "annotations": [
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+450 - WATCH_STREAK"
-      },
-      "x": 1790613627000
-    },
     {
       "borderColor": "#45c1ff",
       "label": {
@@ -38,6 +27,17 @@
         },
         "text": "+450 - WATCH_STREAK"
       },
+      "x": 1790613686000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+450 - WATCH_STREAK"
+      },
       "x": 1790670517000
     },
     {
@@ -47,9 +47,9 @@
           "color": "#000",
           "background": "#45c1ff"
         },
-        "text": "+300 - WATCH_STREAK"
+        "text": "+450 - WATCH_STREAK"
       },
-      "x": 1791533230000
+      "x": 1790670529000
     },
     {
       "borderColor": "#45c1ff",
@@ -58,31 +58,9 @@
           "color": "#000",
           "background": "#45c1ff"
         },
-        "text": "+300 - WATCH_STREAK"
+        "text": "+450 - WATCH_STREAK"
       },
-      "x": 1796149805000
-    },
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+300 - WATCH_STREAK"
-      },
-      "x": 1797789164000
-    },
-    {
-      "borderColor": "#45c1ff",
-      "label": {
-        "style": {
-          "color": "#000",
-          "background": "#45c1ff"
-        },
-        "text": "+350 - WATCH_STREAK"
-      },
-      "x": 1798204121000
+      "x": 1798204011000
     }
   ]
 }

@@ -274,15 +274,15 @@
     "points": 92930,
     "last_activity": 1798261036000,
     "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 92930,
-    "events_count": 1,
+    "gain_total": 44970,
+    "start_points": 65040,
+    "events_count": 105,
     "active_today": true,
     "breakdown": {
-      "Watch": 1,
-      "Claim": 0,
+      "Watch": 95,
+      "Claim": 8,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 2,
       "Prediction": 0,
       "Other": 0
     }
@@ -1188,24 +1188,6 @@
     }
   },
   {
-    "name": "jllei",
-    "points": 30920,
-    "last_activity": 1798260598000,
-    "gain_24h": 0,
-    "gain_total": 57940,
-    "start_points": 330,
-    "events_count": 107,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 92,
-      "Claim": 14,
-      "Streak": 0,
-      "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "emniag",
     "points": 30920,
     "last_activity": 1798261007000,
@@ -1219,6 +1201,24 @@
       "Claim": 17,
       "Streak": 0,
       "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "jllei",
+    "points": 30920,
+    "last_activity": 1798260598000,
+    "gain_24h": 0,
+    "gain_total": 57940,
+    "start_points": 330,
+    "events_count": 107,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 92,
+      "Claim": 14,
+      "Streak": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -2376,24 +2376,6 @@
     }
   },
   {
-    "name": "arv1xi",
-    "points": 9080,
-    "last_activity": 1798260815000,
-    "gain_24h": 460,
-    "gain_total": 44780,
-    "start_points": 2110,
-    "events_count": 119,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 116,
-      "Claim": 3,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "symc0e",
     "points": 9080,
     "last_activity": 1798260768000,
@@ -2405,6 +2387,24 @@
     "breakdown": {
       "Watch": 109,
       "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "arv1xi",
+    "points": 9080,
+    "last_activity": 1798260815000,
+    "gain_24h": 460,
+    "gain_total": 44780,
+    "start_points": 2110,
+    "events_count": 119,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 116,
+      "Claim": 3,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -3312,24 +3312,6 @@
     }
   },
   {
-    "name": "jdukes",
-    "points": 320,
-    "last_activity": 1798261121000,
-    "gain_24h": 0,
-    "gain_total": 0,
-    "start_points": 320,
-    "events_count": 70,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 70,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "ispinsytv",
     "points": 320,
     "last_activity": 1793604083000,
@@ -3340,6 +3322,24 @@
     "active_today": false,
     "breakdown": {
       "Watch": 30,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "jdukes",
+    "points": 320,
+    "last_activity": 1798261121000,
+    "gain_24h": 0,
+    "gain_total": 0,
+    "start_points": 320,
+    "events_count": 70,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 70,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3366,11 +3366,11 @@
     }
   },
   {
-    "name": "timegamer1211",
+    "name": "xxtopher_",
     "points": 10,
-    "last_activity": 1798260757000,
+    "last_activity": 1798260761000,
     "gain_24h": 0,
-    "gain_total": 31010,
+    "gain_total": 0,
     "start_points": 10,
     "events_count": 37,
     "active_today": true,
@@ -3384,11 +3384,11 @@
     }
   },
   {
-    "name": "xxtopher_",
+    "name": "timegamer1211",
     "points": 10,
-    "last_activity": 1798260761000,
+    "last_activity": 1798260757000,
     "gain_24h": 0,
-    "gain_total": 0,
+    "gain_total": 31010,
     "start_points": 10,
     "events_count": 37,
     "active_today": true,

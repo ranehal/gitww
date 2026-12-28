@@ -1,8 +1,13 @@
 {
   "series": [
     {
-      "x": 1798313040000,
-      "y": 173090,
+      "x": 1798312326000,
+      "y": 87970,
+      "z": "Watch"
+    },
+    {
+      "x": 1798499791000,
+      "y": 90870,
       "z": "Watch"
     }
   ],
@@ -16,7 +21,7 @@
         },
         "text": "+450 - WATCH_STREAK"
       },
-      "x": 1793223606000
+      "x": 1793305571000
     },
     {
       "borderColor": "#45c1ff",
@@ -27,7 +32,7 @@
         },
         "text": "+450 - WATCH_STREAK"
       },
-      "x": 1793305537000
+      "x": 1793387052000
     },
     {
       "borderColor": "#45c1ff",
@@ -38,7 +43,18 @@
         },
         "text": "+450 - WATCH_STREAK"
       },
-      "x": 1796159688000
+      "x": 1796159569000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+300 - WATCH_STREAK"
+      },
+      "x": 1796777611000
     },
     {
       "borderColor": "#45c1ff",
@@ -49,7 +65,29 @@
         },
         "text": "+350 - WATCH_STREAK"
       },
-      "x": 1797996695000
+      "x": 1796856858000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+450 - WATCH_STREAK"
+      },
+      "x": 1797194299000
+    },
+    {
+      "borderColor": "#45c1ff",
+      "label": {
+        "style": {
+          "color": "#000",
+          "background": "#45c1ff"
+        },
+        "text": "+450 - WATCH_STREAK"
+      },
+      "x": 1797353319000
     }
   ]
 }

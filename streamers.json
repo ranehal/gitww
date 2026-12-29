@@ -577,15 +577,15 @@
   },
   {
     "name": "plaguejestersky",
-    "points": 91430,
-    "last_activity": 1798511461000,
-    "gain_24h": 560,
-    "gain_total": 3460,
+    "points": 91440,
+    "last_activity": 1798511765000,
+    "gain_24h": 570,
+    "gain_total": 3470,
     "start_points": 87970,
-    "events_count": 28,
+    "events_count": 29,
     "active_today": true,
     "breakdown": {
-      "Watch": 21,
+      "Watch": 22,
       "Claim": 7,
       "Streak": 0,
       "Raid": 0,
@@ -2790,24 +2790,6 @@
     }
   },
   {
-    "name": "dirkdontlose",
-    "points": 9000,
-    "last_activity": 1793604054000,
-    "gain_24h": 0,
-    "gain_total": 8990,
-    "start_points": 10,
-    "events_count": 30,
-    "active_today": false,
-    "breakdown": {
-      "Watch": 30,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "b7nnzy",
     "points": 9000,
     "last_activity": 1793604054000,
@@ -2818,6 +2800,24 @@
     "active_today": false,
     "breakdown": {
       "Watch": 31,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
+    "name": "dirkdontlose",
+    "points": 9000,
+    "last_activity": 1793604054000,
+    "gain_24h": 0,
+    "gain_total": 8990,
+    "start_points": 10,
+    "events_count": 30,
+    "active_today": false,
+    "breakdown": {
+      "Watch": 30,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3010,12 +3010,12 @@
     "points": 6580,
     "last_activity": 1790667359000,
     "gain_24h": 0,
-    "gain_total": 5980,
-    "start_points": 1440,
-    "events_count": 4,
+    "gain_total": 5140,
+    "start_points": 2300,
+    "events_count": 5,
     "active_today": false,
     "breakdown": {
-      "Watch": 4,
+      "Watch": 5,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3368,14 +3368,14 @@
   {
     "name": "synergy1017",
     "points": 990,
-    "last_activity": 1798500316000,
+    "last_activity": 1798500263000,
     "gain_24h": 0,
-    "gain_total": 360,
+    "gain_total": 79540,
     "start_points": 630,
-    "events_count": 36,
+    "events_count": 39,
     "active_today": true,
     "breakdown": {
-      "Watch": 36,
+      "Watch": 39,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,
@@ -3509,4 +3509,5 @@
       "Other": 0
     }
   }
+]
 ]

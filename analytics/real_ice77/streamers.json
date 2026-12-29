@@ -487,15 +487,15 @@
   },
   {
     "name": "wesleytw_",
-    "points": 64370,
-    "last_activity": 1798519003000,
-    "gain_24h": 860,
-    "gain_total": 92890,
+    "points": 64380,
+    "last_activity": 1798519303000,
+    "gain_24h": 870,
+    "gain_total": 92900,
     "start_points": 12150,
-    "events_count": 155,
+    "events_count": 156,
     "active_today": true,
     "breakdown": {
-      "Watch": 140,
+      "Watch": 141,
       "Claim": 14,
       "Streak": 0,
       "Raid": 1,
@@ -1044,6 +1044,24 @@
     }
   },
   {
+    "name": "terraformer20",
+    "points": 35070,
+    "last_activity": 1798519362000,
+    "gain_24h": 840,
+    "gain_total": 35050,
+    "start_points": 20,
+    "events_count": 130,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 109,
+      "Claim": 21,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "betrigan",
     "points": 35030,
     "last_activity": 1798499816000,
@@ -1057,24 +1075,6 @@
       "Claim": 8,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "terraformer20",
-    "points": 35010,
-    "last_activity": 1798519060000,
-    "gain_24h": 780,
-    "gain_total": 34990,
-    "start_points": 20,
-    "events_count": 128,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 108,
-      "Claim": 20,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

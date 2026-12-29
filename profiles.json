@@ -10,6 +10,16 @@
     "is_current": false
   },
   {
+    "id": "flank_man",
+    "name": "flank_man",
+    "streamers_count": 188,
+    "total_points": 4904960,
+    "gain_24h": 22820,
+    "active_today_count": 112,
+    "has_data": true,
+    "is_current": true
+  },
+  {
     "id": "aethermain7",
     "name": "aethermain7",
     "streamers_count": 87,
@@ -17,7 +27,7 @@
     "gain_24h": 0,
     "active_today_count": 0,
     "has_data": true,
-    "is_current": true
+    "is_current": false
   },
   {
     "id": "aloneyexe",
@@ -86,16 +96,6 @@
     "total_points": 3477900,
     "gain_24h": 4200,
     "active_today_count": 111,
-    "has_data": true,
-    "is_current": false
-  },
-  {
-    "id": "flank_man",
-    "name": "flank_man",
-    "streamers_count": 188,
-    "total_points": 4904960,
-    "gain_24h": 22820,
-    "active_today_count": 112,
     "has_data": true,
     "is_current": false
   },
@@ -193,8 +193,8 @@
     "id": "moemoe____",
     "name": "moemoe____",
     "streamers_count": 188,
-    "total_points": 6749810,
-    "gain_24h": 55610,
+    "total_points": 6750270,
+    "gain_24h": 56070,
     "active_today_count": 112,
     "has_data": true,
     "is_current": false

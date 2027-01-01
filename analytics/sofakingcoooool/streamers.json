@@ -1,18 +1,18 @@
 [
   {
     "name": "frizzercs",
-    "points": 241970,
-    "last_activity": 1798803246000,
-    "gain_24h": 460,
-    "gain_total": 58480,
+    "points": 242290,
+    "last_activity": 1798806094000,
+    "gain_24h": 780,
+    "gain_total": 58800,
     "start_points": 194270,
-    "events_count": 78,
+    "events_count": 82,
     "active_today": true,
     "breakdown": {
-      "Watch": 77,
-      "Claim": 1,
+      "Watch": 79,
+      "Claim": 2,
       "Streak": 0,
-      "Raid": 0,
+      "Raid": 1,
       "Prediction": 0,
       "Other": 0
     }
@@ -1080,6 +1080,24 @@
     }
   },
   {
+    "name": "sc4p3_fps",
+    "points": 32830,
+    "last_activity": 1798805952000,
+    "gain_24h": 460,
+    "gain_total": 32820,
+    "start_points": 10,
+    "events_count": 65,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 63,
+      "Claim": 2,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "adomhamez",
     "points": 32470,
     "last_activity": 1798805360000,
@@ -1116,37 +1134,19 @@
     }
   },
   {
-    "name": "sc4p3_fps",
-    "points": 32370,
-    "last_activity": 1798802769000,
-    "gain_24h": 0,
-    "gain_total": 32360,
-    "start_points": 10,
-    "events_count": 64,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 62,
-      "Claim": 2,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
     "name": "anonymousashlar",
-    "points": 32080,
-    "last_activity": 1798805392000,
-    "gain_24h": 470,
-    "gain_total": 44090,
+    "points": 32330,
+    "last_activity": 1798805843000,
+    "gain_24h": 720,
+    "gain_total": 44340,
     "start_points": 10,
-    "events_count": 122,
+    "events_count": 123,
     "active_today": true,
     "breakdown": {
       "Watch": 116,
       "Claim": 4,
       "Streak": 0,
-      "Raid": 2,
+      "Raid": 3,
       "Prediction": 0,
       "Other": 0
     }
@@ -2016,6 +2016,24 @@
     }
   },
   {
+    "name": "cato_cm",
+    "points": 15750,
+    "last_activity": 1798805602000,
+    "gain_24h": 460,
+    "gain_total": 13660,
+    "start_points": 2090,
+    "events_count": 57,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 57,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "cobeano_",
     "points": 15670,
     "last_activity": 1798802740000,
@@ -2044,24 +2062,6 @@
     "active_today": false,
     "breakdown": {
       "Watch": 54,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "cato_cm",
-    "points": 15290,
-    "last_activity": 1798803011000,
-    "gain_24h": 0,
-    "gain_total": 13200,
-    "start_points": 2090,
-    "events_count": 55,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 55,
       "Claim": 0,
       "Streak": 0,
       "Raid": 0,

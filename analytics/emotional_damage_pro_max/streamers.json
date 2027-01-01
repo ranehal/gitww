@@ -180,6 +180,24 @@
     }
   },
   {
+    "name": "emniag",
+    "points": 80860,
+    "last_activity": 1798807274000,
+    "gain_24h": 550,
+    "gain_total": 178480,
+    "start_points": 250,
+    "events_count": 481,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 374,
+      "Claim": 107,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "ksfoster",
     "points": 80500,
     "last_activity": 1791985295000,
@@ -191,24 +209,6 @@
     "breakdown": {
       "Watch": 27,
       "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "emniag",
-    "points": 80310,
-    "last_activity": 1798802247000,
-    "gain_24h": 0,
-    "gain_total": 177930,
-    "start_points": 250,
-    "events_count": 476,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 370,
-      "Claim": 106,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -595,16 +595,16 @@
   },
   {
     "name": "vulture5x",
-    "points": 20980,
-    "last_activity": 1798802264000,
-    "gain_24h": 0,
-    "gain_total": 47880,
+    "points": 21140,
+    "last_activity": 1798807427000,
+    "gain_24h": 160,
+    "gain_total": 48040,
     "start_points": 10,
-    "events_count": 100,
+    "events_count": 106,
     "active_today": true,
     "breakdown": {
-      "Watch": 94,
-      "Claim": 6,
+      "Watch": 98,
+      "Claim": 8,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1638,6 +1638,24 @@
     }
   },
   {
+    "name": "nbkguapo",
+    "points": 5990,
+    "last_activity": 1798806208000,
+    "gain_24h": 250,
+    "gain_total": 11810,
+    "start_points": 8430,
+    "events_count": 99,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 94,
+      "Claim": 1,
+      "Streak": 0,
+      "Raid": 4,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "kopykev",
     "points": 5940,
     "last_activity": 1798802318000,
@@ -1651,24 +1669,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 0,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "nbkguapo",
-    "points": 5740,
-    "last_activity": 1798802901000,
-    "gain_24h": 0,
-    "gain_total": 11560,
-    "start_points": 8430,
-    "events_count": 98,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 94,
-      "Claim": 1,
-      "Streak": 0,
-      "Raid": 3,
       "Prediction": 0,
       "Other": 0
     }

@@ -379,16 +379,16 @@
   },
   {
     "name": "sc4p3_fps",
-    "points": 39220,
-    "last_activity": 1798805866000,
-    "gain_24h": 410,
-    "gain_total": 39210,
+    "points": 39370,
+    "last_activity": 1798807550000,
+    "gain_24h": 560,
+    "gain_total": 39360,
     "start_points": 10,
-    "events_count": 43,
+    "events_count": 50,
     "active_today": true,
     "breakdown": {
-      "Watch": 43,
-      "Claim": 0,
+      "Watch": 48,
+      "Claim": 2,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -487,16 +487,16 @@
   },
   {
     "name": "vulture5x",
-    "points": 25980,
-    "last_activity": 1798803325000,
-    "gain_24h": 10,
-    "gain_total": 25970,
+    "points": 26130,
+    "last_activity": 1798807564000,
+    "gain_24h": 160,
+    "gain_total": 26120,
     "start_points": 10,
-    "events_count": 103,
+    "events_count": 110,
     "active_today": true,
     "breakdown": {
-      "Watch": 95,
-      "Claim": 8,
+      "Watch": 100,
+      "Claim": 10,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -1224,6 +1224,24 @@
     }
   },
   {
+    "name": "nbkguapo",
+    "points": 9110,
+    "last_activity": 1798806215000,
+    "gain_24h": 250,
+    "gain_total": 8290,
+    "start_points": 820,
+    "events_count": 80,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 79,
+      "Claim": 0,
+      "Streak": 0,
+      "Raid": 1,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "sadgirlz_4life",
     "points": 9040,
     "last_activity": 1798802688000,
@@ -1255,24 +1273,6 @@
       "Claim": 2,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "nbkguapo",
-    "points": 8860,
-    "last_activity": 1798802897000,
-    "gain_24h": 0,
-    "gain_total": 8040,
-    "start_points": 820,
-    "events_count": 79,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 79,
-      "Claim": 0,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }

@@ -379,16 +379,16 @@
   },
   {
     "name": "sc4p3_fps",
-    "points": 30230,
-    "last_activity": 1798809256000,
-    "gain_24h": 550,
-    "gain_total": 32950,
+    "points": 30290,
+    "last_activity": 1798809569000,
+    "gain_24h": 610,
+    "gain_total": 33010,
     "start_points": 10,
-    "events_count": 148,
+    "events_count": 150,
     "active_today": true,
     "breakdown": {
-      "Watch": 128,
-      "Claim": 20,
+      "Watch": 129,
+      "Claim": 21,
       "Streak": 0,
       "Raid": 0,
       "Prediction": 0,
@@ -540,6 +540,24 @@
     }
   },
   {
+    "name": "vulture5x",
+    "points": 24130,
+    "last_activity": 1798809732000,
+    "gain_24h": 190,
+    "gain_total": 24120,
+    "start_points": 10,
+    "events_count": 94,
+    "active_today": true,
+    "breakdown": {
+      "Watch": 86,
+      "Claim": 8,
+      "Streak": 0,
+      "Raid": 0,
+      "Prediction": 0,
+      "Other": 0
+    }
+  },
+  {
     "name": "estoniaman",
     "points": 24120,
     "last_activity": 1798802656000,
@@ -553,24 +571,6 @@
       "Claim": 1,
       "Streak": 0,
       "Raid": 1,
-      "Prediction": 0,
-      "Other": 0
-    }
-  },
-  {
-    "name": "vulture5x",
-    "points": 24120,
-    "last_activity": 1798808982000,
-    "gain_24h": 180,
-    "gain_total": 24110,
-    "start_points": 10,
-    "events_count": 93,
-    "active_today": true,
-    "breakdown": {
-      "Watch": 85,
-      "Claim": 8,
-      "Streak": 0,
-      "Raid": 0,
       "Prediction": 0,
       "Other": 0
     }
